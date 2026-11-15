@@ -1,0 +1,2497 @@
+sheet,dataset,condition,replicate,cell,value
+Source Data 2,Data 1,Without transfer learning,1,B3,0.715735280726492
+Source Data 2,Data 1,Without transfer learning,2,B4,0.780996661776579
+Source Data 2,Data 1,Without transfer learning,3,B5,0.709505149950067
+Source Data 2,Data 1,Without transfer learning,4,B6,0.769529488561887
+Source Data 2,Data 1,Without transfer learning,5,B7,0.746312009982611
+Source Data 2,Data 1,Without transfer learning,6,B8,0.782895275257475
+Source Data 2,Data 1,Without transfer learning,7,B9,0.794430584653982
+Source Data 2,Data 1,Without transfer learning,8,B10,0.795905623287872
+Source Data 2,Data 1,Without transfer learning,9,B11,0.845581731735704
+Source Data 2,Data 1,Without transfer learning,10,B12,0.804786005248563
+Source Data 2,Data 1,Without transfer learning,11,B13,0.697953211307512
+Source Data 2,Data 1,Without transfer learning,12,B14,0.794542367312095
+Source Data 2,Data 1,Without transfer learning,13,B15,0.693177979308223
+Source Data 2,Data 1,Without transfer learning,14,B16,0.767026158643403
+Source Data 2,Data 1,Without transfer learning,15,B17,0.761154982706353
+Source Data 2,Data 1,Without transfer learning,16,B18,0.759360414717089
+Source Data 2,Data 1,Without transfer learning,17,B19,0.824000111231306
+Source Data 2,Data 1,Without transfer learning,18,B20,0.746881893781851
+Source Data 2,Data 1,Without transfer learning,19,B21,0.7224417252098
+Source Data 2,Data 1,Without transfer learning,20,B22,0.677545943545665
+Source Data 2,Data 1,Without transfer learning,21,B23,0.732484716039638
+Source Data 2,Data 1,Without transfer learning,22,B24,0.76682936761779
+Source Data 2,Data 1,Without transfer learning,23,B25,0.839941501871416
+Source Data 2,Data 1,Without transfer learning,24,B26,0.796430592215088
+Source Data 2,Data 1,Without transfer learning,25,B27,0.832655104404455
+Source Data 2,Data 1,Without transfer learning,26,B28,0.740967234879059
+Source Data 2,Data 1,Without transfer learning,27,B29,0.767962815587536
+Source Data 2,Data 1,Without transfer learning,28,B30,0.689436540310993
+Source Data 2,Data 1,Without transfer learning,29,B31,0.687372843734556
+Source Data 2,Data 1,Without transfer learning,30,B32,0.735722695341
+Source Data 2,Data 1,Without transfer learning,31,B33,0.846540800499889
+Source Data 2,Data 1,Without transfer learning,32,B34,0.799524293548393
+Source Data 2,Data 1,Without transfer learning,33,B35,0.732731024763464
+Source Data 2,Data 1,Without transfer learning,34,B36,0.798482754004344
+Source Data 2,Data 1,Without transfer learning,35,B37,0.749707181020787
+Source Data 2,Data 1,Without transfer learning,36,B38,0.666999824393988
+Source Data 2,Data 1,Without transfer learning,37,B39,0.806873556088462
+Source Data 2,Data 1,Without transfer learning,38,B40,0.754779601566562
+Source Data 2,Data 1,Without transfer learning,39,B41,0.755201270078362
+Source Data 2,Data 1,Without transfer learning,40,B42,0.716247743924627
+Source Data 2,Data 1,Without transfer learning,41,B43,0.691882158155791
+Source Data 2,Data 1,Without transfer learning,42,B44,0.731030842662047
+Source Data 2,Data 1,Without transfer learning,43,B45,0.691053076475743
+Source Data 2,Data 1,Without transfer learning,44,B46,0.752550160026489
+Source Data 2,Data 1,Without transfer learning,45,B47,0.77594563914615
+Source Data 2,Data 1,Without transfer learning,46,B48,0.859271034967756
+Source Data 2,Data 1,Without transfer learning,47,B49,0.745752551977648
+Source Data 2,Data 1,Without transfer learning,48,B50,0.7442498012194
+Source Data 2,Data 1,Without transfer learning,49,B51,0.68744952294403
+Source Data 2,Data 1,Without transfer learning,50,B52,0.926571589316199
+Source Data 2,Data 1,Without transfer learning,Mean,B53,0.7602482087545235
+Source Data 2,Data 1,Without transfer learning,SD,B54,0.05342484051261387
+Source Data 2,Data 1,With transfer learning,1,C3,0.880453452029401
+Source Data 2,Data 1,With transfer learning,2,C4,0.906875553062032
+Source Data 2,Data 1,With transfer learning,3,C5,0.886311942830341
+Source Data 2,Data 1,With transfer learning,4,C6,0.961866521245739
+Source Data 2,Data 1,With transfer learning,5,C7,0.908123781025903
+Source Data 2,Data 1,With transfer learning,6,C8,0.961897847638557
+Source Data 2,Data 1,With transfer learning,7,C9,0.941103851477926
+Source Data 2,Data 1,With transfer learning,8,C10,0.925955743768261
+Source Data 2,Data 1,With transfer learning,9,C11,0.923362124837815
+Source Data 2,Data 1,With transfer learning,10,C12,0.946955296875754
+Source Data 2,Data 1,With transfer learning,11,C13,0.936411091644683
+Source Data 2,Data 1,With transfer learning,12,C14,0.940535213144986
+Source Data 2,Data 1,With transfer learning,13,C15,0.948654508371638
+Source Data 2,Data 1,With transfer learning,14,C16,0.94728325232015
+Source Data 2,Data 1,With transfer learning,15,C17,0.925281963234082
+Source Data 2,Data 1,With transfer learning,16,C18,0.87343353325774
+Source Data 2,Data 1,With transfer learning,17,C19,0.913796274550323
+Source Data 2,Data 1,With transfer learning,18,C20,0.932394138285858
+Source Data 2,Data 1,With transfer learning,19,C21,0.92738981461916
+Source Data 2,Data 1,With transfer learning,20,C22,0.931322016473574
+Source Data 2,Data 1,With transfer learning,21,C23,0.93447182531711
+Source Data 2,Data 1,With transfer learning,22,C24,0.940483723386688
+Source Data 2,Data 1,With transfer learning,23,C25,0.902127622834724
+Source Data 2,Data 1,With transfer learning,24,C26,0.945547205084648
+Source Data 2,Data 1,With transfer learning,25,C27,0.923734837650938
+Source Data 2,Data 1,With transfer learning,26,C28,0.869565530170272
+Source Data 2,Data 1,With transfer learning,27,C29,0.934260779724796
+Source Data 2,Data 1,With transfer learning,28,C30,0.918155260299976
+Source Data 2,Data 1,With transfer learning,29,C31,0.945462408673413
+Source Data 2,Data 1,With transfer learning,30,C32,0.975236256258767
+Source Data 2,Data 1,With transfer learning,31,C33,0.933375977583485
+Source Data 2,Data 1,With transfer learning,32,C34,0.908127308047356
+Source Data 2,Data 1,With transfer learning,33,C35,0.909929794543985
+Source Data 2,Data 1,With transfer learning,34,C36,0.906045958909995
+Source Data 2,Data 1,With transfer learning,35,C37,0.914126949472538
+Source Data 2,Data 1,With transfer learning,36,C38,0.895439690004882
+Source Data 2,Data 1,With transfer learning,37,C39,0.927062188965417
+Source Data 2,Data 1,With transfer learning,38,C40,0.973255681393053
+Source Data 2,Data 1,With transfer learning,39,C41,0.918334677055674
+Source Data 2,Data 1,With transfer learning,40,C42,0.886582139711572
+Source Data 2,Data 1,With transfer learning,41,C43,0.909103609269128
+Source Data 2,Data 1,With transfer learning,42,C44,0.886324175199817
+Source Data 2,Data 1,With transfer learning,43,C45,0.960767265170651
+Source Data 2,Data 1,With transfer learning,44,C46,0.915393750482856
+Source Data 2,Data 1,With transfer learning,45,C47,0.890538368000884
+Source Data 2,Data 1,With transfer learning,46,C48,0.953344826148052
+Source Data 2,Data 1,With transfer learning,47,C49,0.938316124120037
+Source Data 2,Data 1,With transfer learning,48,C50,0.919902597718526
+Source Data 2,Data 1,With transfer learning,49,C51,0.839208921516597
+Source Data 2,Data 1,With transfer learning,50,C52,0.911677208933784
+Source Data 2,Data 1,With transfer learning,Mean,C53,0.922106211646871
+Source Data 2,Data 1,With transfer learning,SD,C54,0.027392295276074653
+Source Data 2,Data2,Without transfer learning,1,D3,0.840386605172937
+Source Data 2,Data2,Without transfer learning,2,D4,0.697911311514367
+Source Data 2,Data2,Without transfer learning,3,D5,0.708942996588731
+Source Data 2,Data2,Without transfer learning,4,D6,0.770811995380871
+Source Data 2,Data2,Without transfer learning,5,D7,0.593810898250123
+Source Data 2,Data2,Without transfer learning,6,D8,0.680921497602744
+Source Data 2,Data2,Without transfer learning,7,D9,0.721676812837011
+Source Data 2,Data2,Without transfer learning,8,D10,0.894570961184146
+Source Data 2,Data2,Without transfer learning,9,D11,0.54897284274478
+Source Data 2,Data2,Without transfer learning,10,D12,0.659357798461074
+Source Data 2,Data2,Without transfer learning,11,D13,0.689527238899201
+Source Data 2,Data2,Without transfer learning,12,D14,0.858307862068062
+Source Data 2,Data2,Without transfer learning,13,D15,0.815115016230946
+Source Data 2,Data2,Without transfer learning,14,D16,0.679680871057137
+Source Data 2,Data2,Without transfer learning,15,D17,0.80275735522899
+Source Data 2,Data2,Without transfer learning,16,D18,0.721806541542182
+Source Data 2,Data2,Without transfer learning,17,D19,0.860376826793318
+Source Data 2,Data2,Without transfer learning,18,D20,0.684564462048027
+Source Data 2,Data2,Without transfer learning,19,D21,0.784933226627768
+Source Data 2,Data2,Without transfer learning,20,D22,0.725892155614478
+Source Data 2,Data2,Without transfer learning,21,D23,0.913279254880909
+Source Data 2,Data2,Without transfer learning,22,D24,0.772948389467296
+Source Data 2,Data2,Without transfer learning,23,D25,0.846396114238077
+Source Data 2,Data2,Without transfer learning,24,D26,0.813279728837408
+Source Data 2,Data2,Without transfer learning,25,D27,0.711762495287345
+Source Data 2,Data2,Without transfer learning,26,D28,0.70257907443256
+Source Data 2,Data2,Without transfer learning,27,D29,0.610535307436936
+Source Data 2,Data2,Without transfer learning,28,D30,0.665850097078846
+Source Data 2,Data2,Without transfer learning,29,D31,0.640198102190969
+Source Data 2,Data2,Without transfer learning,30,D32,0.82657835838119
+Source Data 2,Data2,Without transfer learning,31,D33,0.696910925410105
+Source Data 2,Data2,Without transfer learning,32,D34,0.854556516067468
+Source Data 2,Data2,Without transfer learning,33,D35,0.736482396615371
+Source Data 2,Data2,Without transfer learning,34,D36,0.694296417786258
+Source Data 2,Data2,Without transfer learning,35,D37,0.740967173764375
+Source Data 2,Data2,Without transfer learning,36,D38,0.785165806155128
+Source Data 2,Data2,Without transfer learning,37,D39,0.639173565004723
+Source Data 2,Data2,Without transfer learning,38,D40,0.865054078678752
+Source Data 2,Data2,Without transfer learning,39,D41,0.828474805651499
+Source Data 2,Data2,Without transfer learning,40,D42,0.703427200762347
+Source Data 2,Data2,Without transfer learning,41,D43,0.787801334545663
+Source Data 2,Data2,Without transfer learning,42,D44,0.604847356372816
+Source Data 2,Data2,Without transfer learning,43,D45,0.859470109823406
+Source Data 2,Data2,Without transfer learning,44,D46,0.697576252771903
+Source Data 2,Data2,Without transfer learning,45,D47,0.78034300453145
+Source Data 2,Data2,Without transfer learning,46,D48,0.725941354461076
+Source Data 2,Data2,Without transfer learning,47,D49,0.73296459710544
+Source Data 2,Data2,Without transfer learning,48,D50,0.751071567367824
+Source Data 2,Data2,Without transfer learning,49,D51,0.692995512329628
+Source Data 2,Data2,Without transfer learning,50,D52,0.749315805889771
+Source Data 2,Data2,Without transfer learning,Mean,D53,0.7434113595834689
+Source Data 2,Data2,Without transfer learning,SD,D54,0.082445740661362
+Source Data 2,Data2,With transfer learning,1,E3,0.870037233480767
+Source Data 2,Data2,With transfer learning,2,E4,0.856963186551213
+Source Data 2,Data2,With transfer learning,3,E5,0.880542340238976
+Source Data 2,Data2,With transfer learning,4,E6,0.800606057889941
+Source Data 2,Data2,With transfer learning,5,E7,0.864377304188236
+Source Data 2,Data2,With transfer learning,6,E8,0.807084150382602
+Source Data 2,Data2,With transfer learning,7,E9,0.891295666585906
+Source Data 2,Data2,With transfer learning,8,E10,0.840094444025591
+Source Data 2,Data2,With transfer learning,9,E11,0.873133682238688
+Source Data 2,Data2,With transfer learning,10,E12,0.883897322846565
+Source Data 2,Data2,With transfer learning,11,E13,0.793523386995607
+Source Data 2,Data2,With transfer learning,12,E14,0.839695451694666
+Source Data 2,Data2,With transfer learning,13,E15,0.886306869010666
+Source Data 2,Data2,With transfer learning,14,E16,0.929890082966903
+Source Data 2,Data2,With transfer learning,15,E17,0.901407301853541
+Source Data 2,Data2,With transfer learning,16,E18,0.82315472790677
+Source Data 2,Data2,With transfer learning,17,E19,0.876693722707719
+Source Data 2,Data2,With transfer learning,18,E20,0.899216516072251
+Source Data 2,Data2,With transfer learning,19,E21,0.802193952244959
+Source Data 2,Data2,With transfer learning,20,E22,0.90485381238636
+Source Data 2,Data2,With transfer learning,21,E23,0.837071305532171
+Source Data 2,Data2,With transfer learning,22,E24,0.84652421203857
+Source Data 2,Data2,With transfer learning,23,E25,0.84486766030665
+Source Data 2,Data2,With transfer learning,24,E26,0.854762110179743
+Source Data 2,Data2,With transfer learning,25,E27,0.845764035669815
+Source Data 2,Data2,With transfer learning,26,E28,0.86416355354243
+Source Data 2,Data2,With transfer learning,27,E29,0.866116445218202
+Source Data 2,Data2,With transfer learning,28,E30,0.860432077915077
+Source Data 2,Data2,With transfer learning,29,E31,0.874229320886549
+Source Data 2,Data2,With transfer learning,30,E32,0.873734462988809
+Source Data 2,Data2,With transfer learning,31,E33,0.863765589028707
+Source Data 2,Data2,With transfer learning,32,E34,0.8630852878287
+Source Data 2,Data2,With transfer learning,33,E35,0.857433716072084
+Source Data 2,Data2,With transfer learning,34,E36,0.884180486355185
+Source Data 2,Data2,With transfer learning,35,E37,0.86291622522919
+Source Data 2,Data2,With transfer learning,36,E38,0.855250278038803
+Source Data 2,Data2,With transfer learning,37,E39,0.881951615508275
+Source Data 2,Data2,With transfer learning,38,E40,0.837301862056304
+Source Data 2,Data2,With transfer learning,39,E41,0.804560432408931
+Source Data 2,Data2,With transfer learning,40,E42,0.870906569766062
+Source Data 2,Data2,With transfer learning,41,E43,0.916334006040175
+Source Data 2,Data2,With transfer learning,42,E44,0.862527068752368
+Source Data 2,Data2,With transfer learning,43,E45,0.890411081488077
+Source Data 2,Data2,With transfer learning,44,E46,0.906422154263373
+Source Data 2,Data2,With transfer learning,45,E47,0.896839463049892
+Source Data 2,Data2,With transfer learning,46,E48,0.854099351699413
+Source Data 2,Data2,With transfer learning,47,E49,0.884306116875274
+Source Data 2,Data2,With transfer learning,48,E50,0.886316284295888
+Source Data 2,Data2,With transfer learning,49,E51,0.866315999585565
+Source Data 2,Data2,With transfer learning,50,E52,0.886538633030767
+Source Data 2,Data2,With transfer learning,Mean,E53,0.8644818923583796
+Source Data 2,Data2,With transfer learning,SD,E54,0.029923658514524828
+Source Data 2,Data3,Without transfer learning,1,F3,0.359041024050281
+Source Data 2,Data3,Without transfer learning,2,F4,0.50504837280979
+Source Data 2,Data3,Without transfer learning,3,F5,0.396613880269232
+Source Data 2,Data3,Without transfer learning,4,F6,0.613876670589456
+Source Data 2,Data3,Without transfer learning,5,F7,0.579644836068495
+Source Data 2,Data3,Without transfer learning,6,F8,0.584804455353578
+Source Data 2,Data3,Without transfer learning,7,F9,0.77494982072756
+Source Data 2,Data3,Without transfer learning,8,F10,0.572480906350088
+Source Data 2,Data3,Without transfer learning,9,F11,0.623748253944912
+Source Data 2,Data3,Without transfer learning,10,F12,0.652160967986294
+Source Data 2,Data3,Without transfer learning,11,F13,0.487549571066393
+Source Data 2,Data3,Without transfer learning,12,F14,0.635744762287911
+Source Data 2,Data3,Without transfer learning,13,F15,0.582787340519481
+Source Data 2,Data3,Without transfer learning,14,F16,0.263812507573112
+Source Data 2,Data3,Without transfer learning,15,F17,0.812044392786076
+Source Data 2,Data3,Without transfer learning,16,F18,0.537035758414751
+Source Data 2,Data3,Without transfer learning,17,F19,0.280774097106247
+Source Data 2,Data3,Without transfer learning,18,F20,0.684146400230037
+Source Data 2,Data3,Without transfer learning,19,F21,0.398211706304215
+Source Data 2,Data3,Without transfer learning,20,F22,0.450512874401556
+Source Data 2,Data3,Without transfer learning,21,F23,0.285220579954572
+Source Data 2,Data3,Without transfer learning,22,F24,0.675853821359054
+Source Data 2,Data3,Without transfer learning,23,F25,0.667744873334488
+Source Data 2,Data3,Without transfer learning,24,F26,0.351337438139714
+Source Data 2,Data3,Without transfer learning,25,F27,0.502820671064748
+Source Data 2,Data3,Without transfer learning,26,F28,0.578073936287689
+Source Data 2,Data3,Without transfer learning,27,F29,0.949086308217686
+Source Data 2,Data3,Without transfer learning,28,F30,0.784212761653629
+Source Data 2,Data3,Without transfer learning,29,F31,0.324761506503545
+Source Data 2,Data3,Without transfer learning,30,F32,0.464782576816686
+Source Data 2,Data3,Without transfer learning,31,F33,0.677321296306077
+Source Data 2,Data3,Without transfer learning,32,F34,0.637014393582117
+Source Data 2,Data3,Without transfer learning,33,F35,0.563285991364425
+Source Data 2,Data3,Without transfer learning,34,F36,0.482766535655119
+Source Data 2,Data3,Without transfer learning,35,F37,0.679176951612039
+Source Data 2,Data3,Without transfer learning,36,F38,0.624834779385099
+Source Data 2,Data3,Without transfer learning,37,F39,0.531240557146719
+Source Data 2,Data3,Without transfer learning,38,F40,0.555741629394003
+Source Data 2,Data3,Without transfer learning,39,F41,0.61986877801633
+Source Data 2,Data3,Without transfer learning,40,F42,0.636495520824079
+Source Data 2,Data3,Without transfer learning,41,F43,0.778052840858765
+Source Data 2,Data3,Without transfer learning,42,F44,0.642109468272346
+Source Data 2,Data3,Without transfer learning,43,F45,0.572519078973403
+Source Data 2,Data3,Without transfer learning,44,F46,0.520445826370869
+Source Data 2,Data3,Without transfer learning,45,F47,0.595578854622458
+Source Data 2,Data3,Without transfer learning,46,F48,0.754737450010235
+Source Data 2,Data3,Without transfer learning,47,F49,0.60761159313285
+Source Data 2,Data3,Without transfer learning,48,F50,0.743597852683857
+Source Data 2,Data3,Without transfer learning,49,F51,0.38769518682165
+Source Data 2,Data3,Without transfer learning,50,F52,0.457728941784091
+Source Data 2,Data3,Without transfer learning,Mean,F53,0.5689341319797562
+Source Data 2,Data3,Without transfer learning,SD,F54,0.14581994157964537
+Source Data 2,Data3,With transfer learning,1,G3,0.852416038119386
+Source Data 2,Data3,With transfer learning,2,G4,0.71894110310244
+Source Data 2,Data3,With transfer learning,3,G5,0.781306852666663
+Source Data 2,Data3,With transfer learning,4,G6,0.773523823578518
+Source Data 2,Data3,With transfer learning,5,G7,0.775260520426145
+Source Data 2,Data3,With transfer learning,6,G8,0.84603375174785
+Source Data 2,Data3,With transfer learning,7,G9,0.716064790786506
+Source Data 2,Data3,With transfer learning,8,G10,0.859961120922532
+Source Data 2,Data3,With transfer learning,9,G11,0.664872630157562
+Source Data 2,Data3,With transfer learning,10,G12,0.784368220204228
+Source Data 2,Data3,With transfer learning,11,G13,0.843164307979036
+Source Data 2,Data3,With transfer learning,12,G14,0.782956628301991
+Source Data 2,Data3,With transfer learning,13,G15,0.723950403045923
+Source Data 2,Data3,With transfer learning,14,G16,0.774162170101235
+Source Data 2,Data3,With transfer learning,15,G17,0.803124077347015
+Source Data 2,Data3,With transfer learning,16,G18,0.799096353901055
+Source Data 2,Data3,With transfer learning,17,G19,0.70373570403324
+Source Data 2,Data3,With transfer learning,18,G20,0.755106704007994
+Source Data 2,Data3,With transfer learning,19,G21,0.824400121116646
+Source Data 2,Data3,With transfer learning,20,G22,0.725614733119232
+Source Data 2,Data3,With transfer learning,21,G23,0.768442901557533
+Source Data 2,Data3,With transfer learning,22,G24,0.769260876872863
+Source Data 2,Data3,With transfer learning,23,G25,0.75358164576276
+Source Data 2,Data3,With transfer learning,24,G26,0.808344517555587
+Source Data 2,Data3,With transfer learning,25,G27,0.785395326596789
+Source Data 2,Data3,With transfer learning,26,G28,0.725518752027949
+Source Data 2,Data3,With transfer learning,27,G29,0.773102858740159
+Source Data 2,Data3,With transfer learning,28,G30,0.756641047506496
+Source Data 2,Data3,With transfer learning,29,G31,0.822623743945476
+Source Data 2,Data3,With transfer learning,30,G32,0.627215207245554
+Source Data 2,Data3,With transfer learning,31,G33,0.753240400379492
+Source Data 2,Data3,With transfer learning,32,G34,0.781255775747995
+Source Data 2,Data3,With transfer learning,33,G35,0.851165990293637
+Source Data 2,Data3,With transfer learning,34,G36,0.698969119163398
+Source Data 2,Data3,With transfer learning,35,G37,0.819614583359438
+Source Data 2,Data3,With transfer learning,36,G38,0.814291497283996
+Source Data 2,Data3,With transfer learning,37,G39,0.709568378650153
+Source Data 2,Data3,With transfer learning,38,G40,0.729394239739441
+Source Data 2,Data3,With transfer learning,39,G41,0.691497914961001
+Source Data 2,Data3,With transfer learning,40,G42,0.750267196487218
+Source Data 2,Data3,With transfer learning,41,G43,0.752671001560609
+Source Data 2,Data3,With transfer learning,42,G44,0.740655844789451
+Source Data 2,Data3,With transfer learning,43,G45,0.817989171488763
+Source Data 2,Data3,With transfer learning,44,G46,0.666815159081797
+Source Data 2,Data3,With transfer learning,45,G47,0.85608301722503
+Source Data 2,Data3,With transfer learning,46,G48,0.721699153836755
+Source Data 2,Data3,With transfer learning,47,G49,0.750415257814971
+Source Data 2,Data3,With transfer learning,48,G50,0.706732738814031
+Source Data 2,Data3,With transfer learning,49,G51,0.764991825970863
+Source Data 2,Data3,With transfer learning,50,G52,0.783844209932386
+Source Data 2,Data3,With transfer learning,Mean,G53,0.7651869881811356
+Source Data 2,Data3,With transfer learning,SD,G54,0.05285323970970431
+Source Data 2,Data4,Without transfer learning,1,H3,0.787236662671988
+Source Data 2,Data4,Without transfer learning,2,H4,0.584469225261651
+Source Data 2,Data4,Without transfer learning,3,H5,0.622365488660635
+Source Data 2,Data4,Without transfer learning,4,H6,0.61959299921837
+Source Data 2,Data4,Without transfer learning,5,H7,0.635620987390235
+Source Data 2,Data4,Without transfer learning,6,H8,0.744774602220891
+Source Data 2,Data4,Without transfer learning,7,H9,0.681937505468088
+Source Data 2,Data4,Without transfer learning,8,H10,0.665789381672495
+Source Data 2,Data4,Without transfer learning,9,H11,0.745035315335371
+Source Data 2,Data4,Without transfer learning,10,H12,0.796113672851381
+Source Data 2,Data4,Without transfer learning,11,H13,0.617661494346181
+Source Data 2,Data4,Without transfer learning,12,H14,0.705949840765388
+Source Data 2,Data4,Without transfer learning,13,H15,0.81081770583251
+Source Data 2,Data4,Without transfer learning,14,H16,0.761699036024136
+Source Data 2,Data4,Without transfer learning,15,H17,0.653254702087098
+Source Data 2,Data4,Without transfer learning,16,H18,0.736664711054943
+Source Data 2,Data4,Without transfer learning,17,H19,0.619382051752629
+Source Data 2,Data4,Without transfer learning,18,H20,0.755230308535401
+Source Data 2,Data4,Without transfer learning,19,H21,0.566780189784088
+Source Data 2,Data4,Without transfer learning,20,H22,0.810623678330557
+Source Data 2,Data4,Without transfer learning,21,H23,0.650417798074176
+Source Data 2,Data4,Without transfer learning,22,H24,0.760220536127384
+Source Data 2,Data4,Without transfer learning,23,H25,0.72218062753379
+Source Data 2,Data4,Without transfer learning,24,H26,0.80003548327653
+Source Data 2,Data4,Without transfer learning,25,H27,0.675867600672497
+Source Data 2,Data4,Without transfer learning,26,H28,0.771622750917486
+Source Data 2,Data4,Without transfer learning,27,H29,0.739462455750269
+Source Data 2,Data4,Without transfer learning,28,H30,0.736974307035907
+Source Data 2,Data4,Without transfer learning,29,H31,0.479760630015764
+Source Data 2,Data4,Without transfer learning,30,H32,0.376656709489436
+Source Data 2,Data4,Without transfer learning,31,H33,0.767077331258508
+Source Data 2,Data4,Without transfer learning,32,H34,0.73522205601094
+Source Data 2,Data4,Without transfer learning,33,H35,0.705926717232226
+Source Data 2,Data4,Without transfer learning,34,H36,0.693211332813606
+Source Data 2,Data4,Without transfer learning,35,H37,0.663652664744267
+Source Data 2,Data4,Without transfer learning,36,H38,0.667215165158198
+Source Data 2,Data4,Without transfer learning,37,H39,0.587377515882185
+Source Data 2,Data4,Without transfer learning,38,H40,0.710468176937351
+Source Data 2,Data4,Without transfer learning,39,H41,0.755258267203177
+Source Data 2,Data4,Without transfer learning,40,H42,0.901930068340845
+Source Data 2,Data4,Without transfer learning,41,H43,0.679125193009394
+Source Data 2,Data4,Without transfer learning,42,H44,0.582010558059388
+Source Data 2,Data4,Without transfer learning,43,H45,0.632486725926588
+Source Data 2,Data4,Without transfer learning,44,H46,0.703662905396708
+Source Data 2,Data4,Without transfer learning,45,H47,0.658905481076462
+Source Data 2,Data4,Without transfer learning,46,H48,0.648615463397538
+Source Data 2,Data4,Without transfer learning,47,H49,0.680925371794056
+Source Data 2,Data4,Without transfer learning,48,H50,0.608946761833332
+Source Data 2,Data4,Without transfer learning,49,H51,0.699746932324692
+Source Data 2,Data4,Without transfer learning,50,H52,0.699122251432826
+Source Data 2,Data4,Without transfer learning,Mean,H53,0.6883017079597913
+Source Data 2,Data4,Without transfer learning,SD,H54,0.08792223085148683
+Source Data 2,Data4,With transfer learning,1,I3,0.737414826186998
+Source Data 2,Data4,With transfer learning,2,I4,0.662740374524818
+Source Data 2,Data4,With transfer learning,3,I5,0.769223228148068
+Source Data 2,Data4,With transfer learning,4,I6,0.684545360136632
+Source Data 2,Data4,With transfer learning,5,I7,0.750776949061508
+Source Data 2,Data4,With transfer learning,6,I8,0.663902278209664
+Source Data 2,Data4,With transfer learning,7,I9,0.697611862061079
+Source Data 2,Data4,With transfer learning,8,I10,0.687126632083147
+Source Data 2,Data4,With transfer learning,9,I11,0.724692765520685
+Source Data 2,Data4,With transfer learning,10,I12,0.606632864103598
+Source Data 2,Data4,With transfer learning,11,I13,0.735157182749674
+Source Data 2,Data4,With transfer learning,12,I14,0.650103168761903
+Source Data 2,Data4,With transfer learning,13,I15,0.669384970761524
+Source Data 2,Data4,With transfer learning,14,I16,0.766051751360454
+Source Data 2,Data4,With transfer learning,15,I17,0.69289854724839
+Source Data 2,Data4,With transfer learning,16,I18,0.756840220743374
+Source Data 2,Data4,With transfer learning,17,I19,0.698825882030878
+Source Data 2,Data4,With transfer learning,18,I20,0.76919973201619
+Source Data 2,Data4,With transfer learning,19,I21,0.732188816245126
+Source Data 2,Data4,With transfer learning,20,I22,0.657856516407489
+Source Data 2,Data4,With transfer learning,21,I23,0.741131497586791
+Source Data 2,Data4,With transfer learning,22,I24,0.649855975667926
+Source Data 2,Data4,With transfer learning,23,I25,0.749397314653868
+Source Data 2,Data4,With transfer learning,24,I26,0.682215161037169
+Source Data 2,Data4,With transfer learning,25,I27,0.64026802251073
+Source Data 2,Data4,With transfer learning,26,I28,0.668157942215966
+Source Data 2,Data4,With transfer learning,27,I29,0.728683717914873
+Source Data 2,Data4,With transfer learning,28,I30,0.64437985829083
+Source Data 2,Data4,With transfer learning,29,I31,0.735730226222997
+Source Data 2,Data4,With transfer learning,30,I32,0.713006838164404
+Source Data 2,Data4,With transfer learning,31,I33,0.66616416185194
+Source Data 2,Data4,With transfer learning,32,I34,0.661078309463452
+Source Data 2,Data4,With transfer learning,33,I35,0.67271964773985
+Source Data 2,Data4,With transfer learning,34,I36,0.714817521286874
+Source Data 2,Data4,With transfer learning,35,I37,0.700189232279418
+Source Data 2,Data4,With transfer learning,36,I38,0.690962689004841
+Source Data 2,Data4,With transfer learning,37,I39,0.784476485328461
+Source Data 2,Data4,With transfer learning,38,I40,0.63674286980581
+Source Data 2,Data4,With transfer learning,39,I41,0.72496764443619
+Source Data 2,Data4,With transfer learning,40,I42,0.641774611027317
+Source Data 2,Data4,With transfer learning,41,I43,0.704333155051538
+Source Data 2,Data4,With transfer learning,42,I44,0.662659046762345
+Source Data 2,Data4,With transfer learning,43,I45,0.765300630984586
+Source Data 2,Data4,With transfer learning,44,I46,0.72158458172096
+Source Data 2,Data4,With transfer learning,45,I47,0.708365791399558
+Source Data 2,Data4,With transfer learning,46,I48,0.705959108969992
+Source Data 2,Data4,With transfer learning,47,I49,0.692002087010179
+Source Data 2,Data4,With transfer learning,48,I50,0.731548998831296
+Source Data 2,Data4,With transfer learning,49,I51,0.734673910865881
+Source Data 2,Data4,With transfer learning,50,I52,0.65498553760264
+Source Data 2,Data4,With transfer learning,Mean,I53,0.7008261300809977
+Source Data 2,Data4,With transfer learning,SD,I54,0.04180279217354429
+Source Data 2,Data 5,Without transfer learning,1,J3,0.735157731741385
+Source Data 2,Data 5,Without transfer learning,2,J4,0.766661867115966
+Source Data 2,Data 5,Without transfer learning,3,J5,0.743637703310514
+Source Data 2,Data 5,Without transfer learning,4,J6,0.737365992416431
+Source Data 2,Data 5,Without transfer learning,5,J7,0.750140443141576
+Source Data 2,Data 5,Without transfer learning,6,J8,0.758800797887347
+Source Data 2,Data 5,Without transfer learning,7,J9,0.717501109506159
+Source Data 2,Data 5,Without transfer learning,8,J10,0.764267961020243
+Source Data 2,Data 5,Without transfer learning,9,J11,0.733485100910013
+Source Data 2,Data 5,Without transfer learning,10,J12,0.754606790889021
+Source Data 2,Data 5,Without transfer learning,11,J13,0.75378116097096
+Source Data 2,Data 5,Without transfer learning,12,J14,0.791531889584292
+Source Data 2,Data 5,Without transfer learning,13,J15,0.754890917747966
+Source Data 2,Data 5,Without transfer learning,14,J16,0.750115389604328
+Source Data 2,Data 5,Without transfer learning,15,J17,0.773544735103913
+Source Data 2,Data 5,Without transfer learning,16,J18,0.767634329168955
+Source Data 2,Data 5,Without transfer learning,17,J19,0.762016286322315
+Source Data 2,Data 5,Without transfer learning,18,J20,0.792894378259467
+Source Data 2,Data 5,Without transfer learning,19,J21,0.710548879397862
+Source Data 2,Data 5,Without transfer learning,20,J22,0.781415710068169
+Source Data 2,Data 5,Without transfer learning,21,J23,0.743990228645819
+Source Data 2,Data 5,Without transfer learning,22,J24,0.720824081796523
+Source Data 2,Data 5,Without transfer learning,23,J25,0.774620447254105
+Source Data 2,Data 5,Without transfer learning,24,J26,0.725726834804802
+Source Data 2,Data 5,Without transfer learning,25,J27,0.727160102018124
+Source Data 2,Data 5,Without transfer learning,26,J28,0.764812583048116
+Source Data 2,Data 5,Without transfer learning,27,J29,0.75580851481493
+Source Data 2,Data 5,Without transfer learning,28,J30,0.746627289162933
+Source Data 2,Data 5,Without transfer learning,29,J31,0.773653829193702
+Source Data 2,Data 5,Without transfer learning,30,J32,0.75348610804109
+Source Data 2,Data 5,Without transfer learning,31,J33,0.743470772771305
+Source Data 2,Data 5,Without transfer learning,32,J34,0.773721904884962
+Source Data 2,Data 5,Without transfer learning,33,J35,0.794617871504379
+Source Data 2,Data 5,Without transfer learning,34,J36,0.732063643889166
+Source Data 2,Data 5,Without transfer learning,35,J37,0.750328035414054
+Source Data 2,Data 5,Without transfer learning,36,J38,0.705577561300984
+Source Data 2,Data 5,Without transfer learning,37,J39,0.743522479715023
+Source Data 2,Data 5,Without transfer learning,38,J40,0.767689751565016
+Source Data 2,Data 5,Without transfer learning,39,J41,0.728649913151924
+Source Data 2,Data 5,Without transfer learning,40,J42,0.704111240145527
+Source Data 2,Data 5,Without transfer learning,41,J43,0.729543192911598
+Source Data 2,Data 5,Without transfer learning,42,J44,0.789036476919035
+Source Data 2,Data 5,Without transfer learning,43,J45,0.756688294833935
+Source Data 2,Data 5,Without transfer learning,44,J46,0.783989065938896
+Source Data 2,Data 5,Without transfer learning,45,J47,0.741479612446141
+Source Data 2,Data 5,Without transfer learning,46,J48,0.749400077558036
+Source Data 2,Data 5,Without transfer learning,47,J49,0.759538329047703
+Source Data 2,Data 5,Without transfer learning,48,J50,0.758229211089267
+Source Data 2,Data 5,Without transfer learning,49,J51,0.783293005256755
+Source Data 2,Data 5,Without transfer learning,50,J52,0.784857596989945
+Source Data 2,Data 5,Without transfer learning,Mean,J53,0.7533303446056132
+Source Data 2,Data 5,Without transfer learning,SD,J54,0.022749296855156104
+Source Data 2,Data 5,With transfer learning,1,K3,0.941364752632471
+Source Data 2,Data 5,With transfer learning,2,K4,0.942012477911087
+Source Data 2,Data 5,With transfer learning,3,K5,0.941233217398005
+Source Data 2,Data 5,With transfer learning,4,K6,0.929238986835807
+Source Data 2,Data 5,With transfer learning,5,K7,0.950141191690289
+Source Data 2,Data 5,With transfer learning,6,K8,0.937678293108175
+Source Data 2,Data 5,With transfer learning,7,K9,0.945473915676555
+Source Data 2,Data 5,With transfer learning,8,K10,0.940475830583889
+Source Data 2,Data 5,With transfer learning,9,K11,0.934223963586696
+Source Data 2,Data 5,With transfer learning,10,K12,0.936973758370807
+Source Data 2,Data 5,With transfer learning,11,K13,0.934042678321053
+Source Data 2,Data 5,With transfer learning,12,K14,0.943306191337721
+Source Data 2,Data 5,With transfer learning,13,K15,0.934110314160473
+Source Data 2,Data 5,With transfer learning,14,K16,0.943482598532375
+Source Data 2,Data 5,With transfer learning,15,K17,0.933988827036699
+Source Data 2,Data 5,With transfer learning,16,K18,0.94154608862508
+Source Data 2,Data 5,With transfer learning,17,K19,0.93626407025697
+Source Data 2,Data 5,With transfer learning,18,K20,0.935724191621453
+Source Data 2,Data 5,With transfer learning,19,K21,0.930164737862747
+Source Data 2,Data 5,With transfer learning,20,K22,0.938134177459031
+Source Data 2,Data 5,With transfer learning,21,K23,0.942867463674344
+Source Data 2,Data 5,With transfer learning,22,K24,0.927617105405562
+Source Data 2,Data 5,With transfer learning,23,K25,0.928532566924449
+Source Data 2,Data 5,With transfer learning,24,K26,0.935167631880693
+Source Data 2,Data 5,With transfer learning,25,K27,0.930330690074525
+Source Data 2,Data 5,With transfer learning,26,K28,0.934526264139254
+Source Data 2,Data 5,With transfer learning,27,K29,0.93770236328361
+Source Data 2,Data 5,With transfer learning,28,K30,0.935175030777387
+Source Data 2,Data 5,With transfer learning,29,K31,0.936458711041895
+Source Data 2,Data 5,With transfer learning,30,K32,0.928358339659643
+Source Data 2,Data 5,With transfer learning,31,K33,0.938393802437439
+Source Data 2,Data 5,With transfer learning,32,K34,0.938035054797229
+Source Data 2,Data 5,With transfer learning,33,K35,0.927007100138383
+Source Data 2,Data 5,With transfer learning,34,K36,0.934067301342912
+Source Data 2,Data 5,With transfer learning,35,K37,0.934760844384606
+Source Data 2,Data 5,With transfer learning,36,K38,0.932911007387917
+Source Data 2,Data 5,With transfer learning,37,K39,0.934229989779453
+Source Data 2,Data 5,With transfer learning,38,K40,0.934962961797033
+Source Data 2,Data 5,With transfer learning,39,K41,0.945189636723652
+Source Data 2,Data 5,With transfer learning,40,K42,0.944310048291278
+Source Data 2,Data 5,With transfer learning,41,K43,0.943700102837478
+Source Data 2,Data 5,With transfer learning,42,K44,0.938462453181128
+Source Data 2,Data 5,With transfer learning,43,K45,0.937685912427276
+Source Data 2,Data 5,With transfer learning,44,K46,0.933379284833032
+Source Data 2,Data 5,With transfer learning,45,K47,0.929466254328436
+Source Data 2,Data 5,With transfer learning,46,K48,0.948040908416207
+Source Data 2,Data 5,With transfer learning,47,K49,0.941972648724257
+Source Data 2,Data 5,With transfer learning,48,K50,0.948268451886037
+Source Data 2,Data 5,With transfer learning,49,K51,0.927549291407586
+Source Data 2,Data 5,With transfer learning,50,K52,0.93388549587168
+Source Data 2,Data 5,With transfer learning,Mean,K53,0.9370518996172353
+Source Data 2,Data 5,With transfer learning,SD,K54,0.00574139628997025
+Source Data 2,Data 6,Without transfer learning,1,L3,0.610511121474106
+Source Data 2,Data 6,Without transfer learning,2,L4,0.804105445167849
+Source Data 2,Data 6,Without transfer learning,3,L5,0.676883945345685
+Source Data 2,Data 6,Without transfer learning,4,L6,0.711573965659549
+Source Data 2,Data 6,Without transfer learning,5,L7,0.60901093447178
+Source Data 2,Data 6,Without transfer learning,6,L8,0.50731807428889
+Source Data 2,Data 6,Without transfer learning,7,L9,0.675621460287247
+Source Data 2,Data 6,Without transfer learning,8,L10,0.66801044093577
+Source Data 2,Data 6,Without transfer learning,9,L11,0.724978399494476
+Source Data 2,Data 6,Without transfer learning,10,L12,0.611341018481784
+Source Data 2,Data 6,Without transfer learning,11,L13,0.617648528537445
+Source Data 2,Data 6,Without transfer learning,12,L14,0.696645766700183
+Source Data 2,Data 6,Without transfer learning,13,L15,0.66528776223458
+Source Data 2,Data 6,Without transfer learning,14,L16,0.831830552107178
+Source Data 2,Data 6,Without transfer learning,15,L17,0.600788757315853
+Source Data 2,Data 6,Without transfer learning,16,L18,0.681616147550891
+Source Data 2,Data 6,Without transfer learning,17,L19,0.767475734599794
+Source Data 2,Data 6,Without transfer learning,18,L20,0.738010454987054
+Source Data 2,Data 6,Without transfer learning,19,L21,0.620800005063009
+Source Data 2,Data 6,Without transfer learning,20,L22,0.910170068861412
+Source Data 2,Data 6,Without transfer learning,21,L23,0.717892051297402
+Source Data 2,Data 6,Without transfer learning,22,L24,0.738591468623899
+Source Data 2,Data 6,Without transfer learning,23,L25,0.797850793005255
+Source Data 2,Data 6,Without transfer learning,24,L26,0.856002022861355
+Source Data 2,Data 6,Without transfer learning,25,L27,0.649718947087916
+Source Data 2,Data 6,Without transfer learning,26,L28,0.731400143895282
+Source Data 2,Data 6,Without transfer learning,27,L29,0.627987185955472
+Source Data 2,Data 6,Without transfer learning,28,L30,0.573922323918496
+Source Data 2,Data 6,Without transfer learning,29,L31,0.479955249397819
+Source Data 2,Data 6,Without transfer learning,30,L32,0.654633405252251
+Source Data 2,Data 6,Without transfer learning,31,L33,0.562827800289693
+Source Data 2,Data 6,Without transfer learning,32,L34,0.732718211997871
+Source Data 2,Data 6,Without transfer learning,33,L35,0.45194291424519
+Source Data 2,Data 6,Without transfer learning,34,L36,0.661229138797772
+Source Data 2,Data 6,Without transfer learning,35,L37,0.909805893697739
+Source Data 2,Data 6,Without transfer learning,36,L38,0.637205045304761
+Source Data 2,Data 6,Without transfer learning,37,L39,0.624389238598741
+Source Data 2,Data 6,Without transfer learning,38,L40,0.927557286854498
+Source Data 2,Data 6,Without transfer learning,39,L41,0.697473193502294
+Source Data 2,Data 6,Without transfer learning,40,L42,0.659298118039108
+Source Data 2,Data 6,Without transfer learning,41,L43,0.720417516326398
+Source Data 2,Data 6,Without transfer learning,42,L44,0.474465956613548
+Source Data 2,Data 6,Without transfer learning,43,L45,0.537056908237768
+Source Data 2,Data 6,Without transfer learning,44,L46,0.813969047253245
+Source Data 2,Data 6,Without transfer learning,45,L47,0.635277523871623
+Source Data 2,Data 6,Without transfer learning,46,L48,0.800090203930911
+Source Data 2,Data 6,Without transfer learning,47,L49,0.776561890651596
+Source Data 2,Data 6,Without transfer learning,48,L50,0.711194133492834
+Source Data 2,Data 6,Without transfer learning,49,L51,0.693087093294207
+Source Data 2,Data 6,Without transfer learning,50,L52,0.695603269609829
+Source Data 2,Data 6,Without transfer learning,Mean,L53,0.685595051189386
+Source Data 2,Data 6,Without transfer learning,SD,L54,0.10663678591410934
+Source Data 2,Data 6,With transfer learning,1,M3,0.802977696445972
+Source Data 2,Data 6,With transfer learning,2,M4,0.802361707784073
+Source Data 2,Data 6,With transfer learning,3,M5,0.826547083574524
+Source Data 2,Data 6,With transfer learning,4,M6,0.774847023317532
+Source Data 2,Data 6,With transfer learning,5,M7,0.833637958614061
+Source Data 2,Data 6,With transfer learning,6,M8,0.816064305296938
+Source Data 2,Data 6,With transfer learning,7,M9,0.822251645078039
+Source Data 2,Data 6,With transfer learning,8,M10,0.817911162607293
+Source Data 2,Data 6,With transfer learning,9,M11,0.831669443013492
+Source Data 2,Data 6,With transfer learning,10,M12,0.825517352933729
+Source Data 2,Data 6,With transfer learning,11,M13,0.831016890379551
+Source Data 2,Data 6,With transfer learning,12,M14,0.807581180816549
+Source Data 2,Data 6,With transfer learning,13,M15,0.813425714757716
+Source Data 2,Data 6,With transfer learning,14,M16,0.803209182906
+Source Data 2,Data 6,With transfer learning,15,M17,0.802759775226518
+Source Data 2,Data 6,With transfer learning,16,M18,0.829657049297534
+Source Data 2,Data 6,With transfer learning,17,M19,0.794792752676627
+Source Data 2,Data 6,With transfer learning,18,M20,0.786973855726581
+Source Data 2,Data 6,With transfer learning,19,M21,0.792659255563765
+Source Data 2,Data 6,With transfer learning,20,M22,0.791160183721894
+Source Data 2,Data 6,With transfer learning,21,M23,0.802436932458676
+Source Data 2,Data 6,With transfer learning,22,M24,0.78398242773128
+Source Data 2,Data 6,With transfer learning,23,M25,0.800542606266789
+Source Data 2,Data 6,With transfer learning,24,M26,0.815925104366143
+Source Data 2,Data 6,With transfer learning,25,M27,0.80368967740904
+Source Data 2,Data 6,With transfer learning,26,M28,0.80472761276453
+Source Data 2,Data 6,With transfer learning,27,M29,0.839946900705399
+Source Data 2,Data 6,With transfer learning,28,M30,0.810608645963681
+Source Data 2,Data 6,With transfer learning,29,M31,0.807414329905761
+Source Data 2,Data 6,With transfer learning,30,M32,0.790252956151126
+Source Data 2,Data 6,With transfer learning,31,M33,0.798746553300137
+Source Data 2,Data 6,With transfer learning,32,M34,0.799532424268311
+Source Data 2,Data 6,With transfer learning,33,M35,0.798699633333072
+Source Data 2,Data 6,With transfer learning,34,M36,0.870424574310063
+Source Data 2,Data 6,With transfer learning,35,M37,0.806727048287384
+Source Data 2,Data 6,With transfer learning,36,M38,0.794137079891274
+Source Data 2,Data 6,With transfer learning,37,M39,0.782476024117898
+Source Data 2,Data 6,With transfer learning,38,M40,0.820096157303346
+Source Data 2,Data 6,With transfer learning,39,M41,0.819393665155552
+Source Data 2,Data 6,With transfer learning,40,M42,0.792479045504864
+Source Data 2,Data 6,With transfer learning,41,M43,0.790201469123473
+Source Data 2,Data 6,With transfer learning,42,M44,0.831621657249621
+Source Data 2,Data 6,With transfer learning,43,M45,0.791203090326052
+Source Data 2,Data 6,With transfer learning,44,M46,0.799865590773202
+Source Data 2,Data 6,With transfer learning,45,M47,0.822691942164174
+Source Data 2,Data 6,With transfer learning,46,M48,0.836937884470708
+Source Data 2,Data 6,With transfer learning,47,M49,0.803508396801749
+Source Data 2,Data 6,With transfer learning,48,M50,0.828610149953309
+Source Data 2,Data 6,With transfer learning,49,M51,0.843345191853133
+Source Data 2,Data 6,With transfer learning,50,M52,0.849954634432811
+Source Data 2,Data 6,With transfer learning,Mean,M53,0.8109440125216189
+Source Data 2,Data 6,With transfer learning,SD,M54,0.019237332175026774
+Source Data 3,Data 1,Use GDSC only,1,B3,0.458046961335662
+Source Data 3,Data 1,Use GDSC only,2,B4,0.527785797964679
+Source Data 3,Data 1,Use GDSC only,3,B5,0.50489313296995
+Source Data 3,Data 1,Use GDSC only,4,B6,0.532314726273164
+Source Data 3,Data 1,Use GDSC only,5,B7,0.524915874671719
+Source Data 3,Data 1,Use GDSC only,6,B8,0.516669410963392
+Source Data 3,Data 1,Use GDSC only,7,B9,0.489528723593409
+Source Data 3,Data 1,Use GDSC only,8,B10,0.520673591326443
+Source Data 3,Data 1,Use GDSC only,9,B11,0.557268323799828
+Source Data 3,Data 1,Use GDSC only,10,B12,0.467535885465256
+Source Data 3,Data 1,Use GDSC only,11,B13,0.438105686759691
+Source Data 3,Data 1,Use GDSC only,12,B14,0.464361714339644
+Source Data 3,Data 1,Use GDSC only,13,B15,0.454842476161647
+Source Data 3,Data 1,Use GDSC only,14,B16,0.459413442513069
+Source Data 3,Data 1,Use GDSC only,15,B17,0.476530569944951
+Source Data 3,Data 1,Use GDSC only,16,B18,0.568264819550909
+Source Data 3,Data 1,Use GDSC only,17,B19,0.452709542008862
+Source Data 3,Data 1,Use GDSC only,18,B20,0.498418707529804
+Source Data 3,Data 1,Use GDSC only,19,B21,0.507286287114854
+Source Data 3,Data 1,Use GDSC only,20,B22,0.514417495238612
+Source Data 3,Data 1,Use GDSC only,21,B23,0.491351758981707
+Source Data 3,Data 1,Use GDSC only,22,B24,0.388972231336485
+Source Data 3,Data 1,Use GDSC only,23,B25,0.503598476093302
+Source Data 3,Data 1,Use GDSC only,24,B26,0.571325250163849
+Source Data 3,Data 1,Use GDSC only,25,B27,0.400677287457798
+Source Data 3,Data 1,Use GDSC only,26,B28,0.464660676796984
+Source Data 3,Data 1,Use GDSC only,27,B29,0.431449305928799
+Source Data 3,Data 1,Use GDSC only,28,B30,0.418012623749981
+Source Data 3,Data 1,Use GDSC only,29,B31,0.414155547328021
+Source Data 3,Data 1,Use GDSC only,30,B32,0.453785309461554
+Source Data 3,Data 1,Use GDSC only,31,B33,0.4329077088991
+Source Data 3,Data 1,Use GDSC only,32,B34,0.463245370434895
+Source Data 3,Data 1,Use GDSC only,33,B35,0.475463132094705
+Source Data 3,Data 1,Use GDSC only,34,B36,0.428680533022982
+Source Data 3,Data 1,Use GDSC only,35,B37,0.529749029649213
+Source Data 3,Data 1,Use GDSC only,36,B38,0.406862248709054
+Source Data 3,Data 1,Use GDSC only,37,B39,0.545625985507174
+Source Data 3,Data 1,Use GDSC only,38,B40,0.523390555738035
+Source Data 3,Data 1,Use GDSC only,39,B41,0.54755799582506
+Source Data 3,Data 1,Use GDSC only,40,B42,0.464131723364697
+Source Data 3,Data 1,Use GDSC only,41,B43,0.486074805209145
+Source Data 3,Data 1,Use GDSC only,42,B44,0.429292461110056
+Source Data 3,Data 1,Use GDSC only,43,B45,0.498309664022796
+Source Data 3,Data 1,Use GDSC only,44,B46,0.436950242041065
+Source Data 3,Data 1,Use GDSC only,45,B47,0.501923240529826
+Source Data 3,Data 1,Use GDSC only,46,B48,0.422894800677141
+Source Data 3,Data 1,Use GDSC only,47,B49,0.43186730322018
+Source Data 3,Data 1,Use GDSC only,48,B50,0.415301071222668
+Source Data 3,Data 1,Use GDSC only,49,B51,0.524285201538121
+Source Data 3,Data 1,Use GDSC only,50,B52,0.597116417694694
+Source Data 3,Data 1,Use GDSC only,Mean,B53,0.4806720225466926
+Source Data 3,Data 1,Use GDSC only,SD,B54,0.049186779041475476
+Source Data 3,Data 1,Use CCLE only,1,C3,0.394657446465184
+Source Data 3,Data 1,Use CCLE only,2,C4,0.420359360476764
+Source Data 3,Data 1,Use CCLE only,3,C5,0.395168652681135
+Source Data 3,Data 1,Use CCLE only,4,C6,0.408510343602134
+Source Data 3,Data 1,Use CCLE only,5,C7,0.403859441917767
+Source Data 3,Data 1,Use CCLE only,6,C8,0.415795032073457
+Source Data 3,Data 1,Use CCLE only,7,C9,0.36384211257018
+Source Data 3,Data 1,Use CCLE only,8,C10,0.422155621586173
+Source Data 3,Data 1,Use CCLE only,9,C11,0.393932594774649
+Source Data 3,Data 1,Use CCLE only,10,C12,0.40946985743442
+Source Data 3,Data 1,Use CCLE only,11,C13,0.389659170149495
+Source Data 3,Data 1,Use CCLE only,12,C14,0.387849879258917
+Source Data 3,Data 1,Use CCLE only,13,C15,0.37163267145167
+Source Data 3,Data 1,Use CCLE only,14,C16,0.392939638529188
+Source Data 3,Data 1,Use CCLE only,15,C17,0.4130346989086
+Source Data 3,Data 1,Use CCLE only,16,C18,0.391579485780148
+Source Data 3,Data 1,Use CCLE only,17,C19,0.419803214179993
+Source Data 3,Data 1,Use CCLE only,18,C20,0.443340766811234
+Source Data 3,Data 1,Use CCLE only,19,C21,0.435740372339678
+Source Data 3,Data 1,Use CCLE only,20,C22,0.425298349390398
+Source Data 3,Data 1,Use CCLE only,21,C23,0.389015269293611
+Source Data 3,Data 1,Use CCLE only,22,C24,0.45359946820347
+Source Data 3,Data 1,Use CCLE only,23,C25,0.401048225971309
+Source Data 3,Data 1,Use CCLE only,24,C26,0.391874828753735
+Source Data 3,Data 1,Use CCLE only,25,C27,0.453397690963414
+Source Data 3,Data 1,Use CCLE only,26,C28,0.378206407969304
+Source Data 3,Data 1,Use CCLE only,27,C29,0.419481762084175
+Source Data 3,Data 1,Use CCLE only,28,C30,0.367334229794641
+Source Data 3,Data 1,Use CCLE only,29,C31,0.455105774979244
+Source Data 3,Data 1,Use CCLE only,30,C32,0.400290004357523
+Source Data 3,Data 1,Use CCLE only,31,C33,0.373604877020175
+Source Data 3,Data 1,Use CCLE only,32,C34,0.394554603479819
+Source Data 3,Data 1,Use CCLE only,33,C35,0.408485975239121
+Source Data 3,Data 1,Use CCLE only,34,C36,0.45989434026696
+Source Data 3,Data 1,Use CCLE only,35,C37,0.375552850982864
+Source Data 3,Data 1,Use CCLE only,36,C38,0.373440726404051
+Source Data 3,Data 1,Use CCLE only,37,C39,0.422619085068368
+Source Data 3,Data 1,Use CCLE only,38,C40,0.384929869222978
+Source Data 3,Data 1,Use CCLE only,39,C41,0.38109161127865
+Source Data 3,Data 1,Use CCLE only,40,C42,0.38379349069878
+Source Data 3,Data 1,Use CCLE only,41,C43,0.410505098883999
+Source Data 3,Data 1,Use CCLE only,42,C44,0.440192138209718
+Source Data 3,Data 1,Use CCLE only,43,C45,0.407335372278324
+Source Data 3,Data 1,Use CCLE only,44,C46,0.393792704962075
+Source Data 3,Data 1,Use CCLE only,45,C47,0.391848047950506
+Source Data 3,Data 1,Use CCLE only,46,C48,0.413664937650296
+Source Data 3,Data 1,Use CCLE only,47,C49,0.429464395977573
+Source Data 3,Data 1,Use CCLE only,48,C50,0.40137339077704
+Source Data 3,Data 1,Use CCLE only,49,C51,0.383692194010651
+Source Data 3,Data 1,Use CCLE only,50,C52,0.402323591358455
+Source Data 3,Data 1,Use CCLE only,Mean,C53,0.4048028334894401
+Source Data 3,Data 1,Use CCLE only,SD,C54,0.0237668234364229
+Source Data 3,Data 1,Use combined GDSC and CCLE,1,D3,0.880453452029401
+Source Data 3,Data 1,Use combined GDSC and CCLE,2,D4,0.906875553062032
+Source Data 3,Data 1,Use combined GDSC and CCLE,3,D5,0.886311942830341
+Source Data 3,Data 1,Use combined GDSC and CCLE,4,D6,0.961866521245739
+Source Data 3,Data 1,Use combined GDSC and CCLE,5,D7,0.908123781025903
+Source Data 3,Data 1,Use combined GDSC and CCLE,6,D8,0.961897847638557
+Source Data 3,Data 1,Use combined GDSC and CCLE,7,D9,0.941103851477926
+Source Data 3,Data 1,Use combined GDSC and CCLE,8,D10,0.925955743768261
+Source Data 3,Data 1,Use combined GDSC and CCLE,9,D11,0.923362124837815
+Source Data 3,Data 1,Use combined GDSC and CCLE,10,D12,0.946955296875754
+Source Data 3,Data 1,Use combined GDSC and CCLE,11,D13,0.936411091644683
+Source Data 3,Data 1,Use combined GDSC and CCLE,12,D14,0.940535213144986
+Source Data 3,Data 1,Use combined GDSC and CCLE,13,D15,0.948654508371638
+Source Data 3,Data 1,Use combined GDSC and CCLE,14,D16,0.94728325232015
+Source Data 3,Data 1,Use combined GDSC and CCLE,15,D17,0.925281963234082
+Source Data 3,Data 1,Use combined GDSC and CCLE,16,D18,0.87343353325774
+Source Data 3,Data 1,Use combined GDSC and CCLE,17,D19,0.913796274550323
+Source Data 3,Data 1,Use combined GDSC and CCLE,18,D20,0.932394138285858
+Source Data 3,Data 1,Use combined GDSC and CCLE,19,D21,0.92738981461916
+Source Data 3,Data 1,Use combined GDSC and CCLE,20,D22,0.931322016473574
+Source Data 3,Data 1,Use combined GDSC and CCLE,21,D23,0.93447182531711
+Source Data 3,Data 1,Use combined GDSC and CCLE,22,D24,0.940483723386688
+Source Data 3,Data 1,Use combined GDSC and CCLE,23,D25,0.902127622834724
+Source Data 3,Data 1,Use combined GDSC and CCLE,24,D26,0.945547205084648
+Source Data 3,Data 1,Use combined GDSC and CCLE,25,D27,0.923734837650938
+Source Data 3,Data 1,Use combined GDSC and CCLE,26,D28,0.869565530170272
+Source Data 3,Data 1,Use combined GDSC and CCLE,27,D29,0.934260779724796
+Source Data 3,Data 1,Use combined GDSC and CCLE,28,D30,0.918155260299976
+Source Data 3,Data 1,Use combined GDSC and CCLE,29,D31,0.945462408673413
+Source Data 3,Data 1,Use combined GDSC and CCLE,30,D32,0.975236256258767
+Source Data 3,Data 1,Use combined GDSC and CCLE,31,D33,0.933375977583485
+Source Data 3,Data 1,Use combined GDSC and CCLE,32,D34,0.908127308047356
+Source Data 3,Data 1,Use combined GDSC and CCLE,33,D35,0.909929794543985
+Source Data 3,Data 1,Use combined GDSC and CCLE,34,D36,0.906045958909995
+Source Data 3,Data 1,Use combined GDSC and CCLE,35,D37,0.914126949472538
+Source Data 3,Data 1,Use combined GDSC and CCLE,36,D38,0.895439690004882
+Source Data 3,Data 1,Use combined GDSC and CCLE,37,D39,0.927062188965417
+Source Data 3,Data 1,Use combined GDSC and CCLE,38,D40,0.973255681393053
+Source Data 3,Data 1,Use combined GDSC and CCLE,39,D41,0.918334677055674
+Source Data 3,Data 1,Use combined GDSC and CCLE,40,D42,0.886582139711572
+Source Data 3,Data 1,Use combined GDSC and CCLE,41,D43,0.909103609269128
+Source Data 3,Data 1,Use combined GDSC and CCLE,42,D44,0.886324175199817
+Source Data 3,Data 1,Use combined GDSC and CCLE,43,D45,0.960767265170651
+Source Data 3,Data 1,Use combined GDSC and CCLE,44,D46,0.915393750482856
+Source Data 3,Data 1,Use combined GDSC and CCLE,45,D47,0.890538368000884
+Source Data 3,Data 1,Use combined GDSC and CCLE,46,D48,0.953344826148052
+Source Data 3,Data 1,Use combined GDSC and CCLE,47,D49,0.938316124120037
+Source Data 3,Data 1,Use combined GDSC and CCLE,48,D50,0.919902597718526
+Source Data 3,Data 1,Use combined GDSC and CCLE,49,D51,0.839208921516597
+Source Data 3,Data 1,Use combined GDSC and CCLE,50,D52,0.911677208933784
+Source Data 3,Data 1,Use combined GDSC and CCLE,Mean,D53,0.922106211646871
+Source Data 3,Data 1,Use combined GDSC and CCLE,SD,D54,0.027392295276074653
+Source Data 3,Data2,Use GDSC only,1,E3,0.716686653416728
+Source Data 3,Data2,Use GDSC only,2,E4,0.705999626307874
+Source Data 3,Data2,Use GDSC only,3,E5,0.766115815162185
+Source Data 3,Data2,Use GDSC only,4,E6,0.663736984390756
+Source Data 3,Data2,Use GDSC only,5,E7,0.74091582631157
+Source Data 3,Data2,Use GDSC only,6,E8,0.744447868213414
+Source Data 3,Data2,Use GDSC only,7,E9,0.701630693732362
+Source Data 3,Data2,Use GDSC only,8,E10,0.727898405673036
+Source Data 3,Data2,Use GDSC only,9,E11,0.767595153569493
+Source Data 3,Data2,Use GDSC only,10,E12,0.725876183856039
+Source Data 3,Data2,Use GDSC only,11,E13,0.752668439883613
+Source Data 3,Data2,Use GDSC only,12,E14,0.738388148365762
+Source Data 3,Data2,Use GDSC only,13,E15,0.780645137213889
+Source Data 3,Data2,Use GDSC only,14,E16,0.811254015299858
+Source Data 3,Data2,Use GDSC only,15,E17,0.713005195381306
+Source Data 3,Data2,Use GDSC only,16,E18,0.739366769693936
+Source Data 3,Data2,Use GDSC only,17,E19,0.684910868316157
+Source Data 3,Data2,Use GDSC only,18,E20,0.780087447415377
+Source Data 3,Data2,Use GDSC only,19,E21,0.772470784984602
+Source Data 3,Data2,Use GDSC only,20,E22,0.748958879921705
+Source Data 3,Data2,Use GDSC only,21,E23,0.702268696613093
+Source Data 3,Data2,Use GDSC only,22,E24,0.773136150206125
+Source Data 3,Data2,Use GDSC only,23,E25,0.75163113354317
+Source Data 3,Data2,Use GDSC only,24,E26,0.708875965567889
+Source Data 3,Data2,Use GDSC only,25,E27,0.708343613835947
+Source Data 3,Data2,Use GDSC only,26,E28,0.722474174177948
+Source Data 3,Data2,Use GDSC only,27,E29,0.670813687174854
+Source Data 3,Data2,Use GDSC only,28,E30,0.752433159586859
+Source Data 3,Data2,Use GDSC only,29,E31,0.707219512729872
+Source Data 3,Data2,Use GDSC only,30,E32,0.7563282249057
+Source Data 3,Data2,Use GDSC only,31,E33,0.746750061441314
+Source Data 3,Data2,Use GDSC only,32,E34,0.660544955818524
+Source Data 3,Data2,Use GDSC only,33,E35,0.709562873802337
+Source Data 3,Data2,Use GDSC only,34,E36,0.741407935245127
+Source Data 3,Data2,Use GDSC only,35,E37,0.761976141203762
+Source Data 3,Data2,Use GDSC only,36,E38,0.717411917649835
+Source Data 3,Data2,Use GDSC only,37,E39,0.713764218895407
+Source Data 3,Data2,Use GDSC only,38,E40,0.766440298110226
+Source Data 3,Data2,Use GDSC only,39,E41,0.754549371743208
+Source Data 3,Data2,Use GDSC only,40,E42,0.778444626088985
+Source Data 3,Data2,Use GDSC only,41,E43,0.735090801834215
+Source Data 3,Data2,Use GDSC only,42,E44,0.766512871808548
+Source Data 3,Data2,Use GDSC only,43,E45,0.641489887310209
+Source Data 3,Data2,Use GDSC only,44,E46,0.724803154183138
+Source Data 3,Data2,Use GDSC only,45,E47,0.775839593719314
+Source Data 3,Data2,Use GDSC only,46,E48,0.780801413097215
+Source Data 3,Data2,Use GDSC only,47,E49,0.768634892919511
+Source Data 3,Data2,Use GDSC only,48,E50,0.73577807302277
+Source Data 3,Data2,Use GDSC only,49,E51,0.764232644283725
+Source Data 3,Data2,Use GDSC only,50,E52,0.667182885123695
+Source Data 3,Data2,Use GDSC only,Mean,E53,0.7349480366550434
+Source Data 3,Data2,Use GDSC only,SD,E54,0.03628583315261538
+Source Data 3,Data2,Use CCLE only,1,F3,0.65542002093192
+Source Data 3,Data2,Use CCLE only,2,F4,0.679762295296602
+Source Data 3,Data2,Use CCLE only,3,F5,0.582680050211474
+Source Data 3,Data2,Use CCLE only,4,F6,0.622760583144553
+Source Data 3,Data2,Use CCLE only,5,F7,0.59905834230615
+Source Data 3,Data2,Use CCLE only,6,F8,0.64067672678491
+Source Data 3,Data2,Use CCLE only,7,F9,0.669527857531373
+Source Data 3,Data2,Use CCLE only,8,F10,0.616055846853383
+Source Data 3,Data2,Use CCLE only,9,F11,0.618492476437776
+Source Data 3,Data2,Use CCLE only,10,F12,0.616407991701204
+Source Data 3,Data2,Use CCLE only,11,F13,0.633041312299068
+Source Data 3,Data2,Use CCLE only,12,F14,0.570820389629823
+Source Data 3,Data2,Use CCLE only,13,F15,0.559934951996491
+Source Data 3,Data2,Use CCLE only,14,F16,0.649416186768008
+Source Data 3,Data2,Use CCLE only,15,F17,0.649689735367927
+Source Data 3,Data2,Use CCLE only,16,F18,0.611172677966858
+Source Data 3,Data2,Use CCLE only,17,F19,0.626824433236022
+Source Data 3,Data2,Use CCLE only,18,F20,0.64425930857191
+Source Data 3,Data2,Use CCLE only,19,F21,0.709699190388612
+Source Data 3,Data2,Use CCLE only,20,F22,0.713161533987108
+Source Data 3,Data2,Use CCLE only,21,F23,0.678449385616029
+Source Data 3,Data2,Use CCLE only,22,F24,0.589457969373749
+Source Data 3,Data2,Use CCLE only,23,F25,0.678854939691295
+Source Data 3,Data2,Use CCLE only,24,F26,0.659316122174842
+Source Data 3,Data2,Use CCLE only,25,F27,0.741714265492091
+Source Data 3,Data2,Use CCLE only,26,F28,0.599697519861509
+Source Data 3,Data2,Use CCLE only,27,F29,0.601014440798425
+Source Data 3,Data2,Use CCLE only,28,F30,0.68043613338606
+Source Data 3,Data2,Use CCLE only,29,F31,0.592847837562272
+Source Data 3,Data2,Use CCLE only,30,F32,0.568221249649433
+Source Data 3,Data2,Use CCLE only,31,F33,0.66259854389301
+Source Data 3,Data2,Use CCLE only,32,F34,0.653359789964528
+Source Data 3,Data2,Use CCLE only,33,F35,0.588281396954648
+Source Data 3,Data2,Use CCLE only,34,F36,0.663478340893846
+Source Data 3,Data2,Use CCLE only,35,F37,0.592106374997244
+Source Data 3,Data2,Use CCLE only,36,F38,0.647191094361106
+Source Data 3,Data2,Use CCLE only,37,F39,0.594251632571983
+Source Data 3,Data2,Use CCLE only,38,F40,0.516794505448313
+Source Data 3,Data2,Use CCLE only,39,F41,0.621590068146117
+Source Data 3,Data2,Use CCLE only,40,F42,0.57715296863178
+Source Data 3,Data2,Use CCLE only,41,F43,0.582945524754078
+Source Data 3,Data2,Use CCLE only,42,F44,0.636831610234994
+Source Data 3,Data2,Use CCLE only,43,F45,0.622834400612154
+Source Data 3,Data2,Use CCLE only,44,F46,0.600898673337631
+Source Data 3,Data2,Use CCLE only,45,F47,0.549967674581124
+Source Data 3,Data2,Use CCLE only,46,F48,0.652024567571816
+Source Data 3,Data2,Use CCLE only,47,F49,0.63864802947233
+Source Data 3,Data2,Use CCLE only,48,F50,0.609980956298043
+Source Data 3,Data2,Use CCLE only,49,F51,0.665936058574726
+Source Data 3,Data2,Use CCLE only,50,F52,0.627306188501474
+Source Data 3,Data2,Use CCLE only,Mean,F53,0.6272610034963563
+Source Data 3,Data2,Use CCLE only,SD,F54,0.0436814022415302
+Source Data 3,Data2,Use combined GDSC and CCLE,1,G3,0.870037233480767
+Source Data 3,Data2,Use combined GDSC and CCLE,2,G4,0.856963186551213
+Source Data 3,Data2,Use combined GDSC and CCLE,3,G5,0.880542340238976
+Source Data 3,Data2,Use combined GDSC and CCLE,4,G6,0.800606057889941
+Source Data 3,Data2,Use combined GDSC and CCLE,5,G7,0.864377304188236
+Source Data 3,Data2,Use combined GDSC and CCLE,6,G8,0.807084150382602
+Source Data 3,Data2,Use combined GDSC and CCLE,7,G9,0.891295666585906
+Source Data 3,Data2,Use combined GDSC and CCLE,8,G10,0.840094444025591
+Source Data 3,Data2,Use combined GDSC and CCLE,9,G11,0.873133682238688
+Source Data 3,Data2,Use combined GDSC and CCLE,10,G12,0.883897322846565
+Source Data 3,Data2,Use combined GDSC and CCLE,11,G13,0.793523386995607
+Source Data 3,Data2,Use combined GDSC and CCLE,12,G14,0.839695451694666
+Source Data 3,Data2,Use combined GDSC and CCLE,13,G15,0.886306869010666
+Source Data 3,Data2,Use combined GDSC and CCLE,14,G16,0.929890082966903
+Source Data 3,Data2,Use combined GDSC and CCLE,15,G17,0.901407301853541
+Source Data 3,Data2,Use combined GDSC and CCLE,16,G18,0.82315472790677
+Source Data 3,Data2,Use combined GDSC and CCLE,17,G19,0.876693722707719
+Source Data 3,Data2,Use combined GDSC and CCLE,18,G20,0.899216516072251
+Source Data 3,Data2,Use combined GDSC and CCLE,19,G21,0.802193952244959
+Source Data 3,Data2,Use combined GDSC and CCLE,20,G22,0.90485381238636
+Source Data 3,Data2,Use combined GDSC and CCLE,21,G23,0.837071305532171
+Source Data 3,Data2,Use combined GDSC and CCLE,22,G24,0.84652421203857
+Source Data 3,Data2,Use combined GDSC and CCLE,23,G25,0.84486766030665
+Source Data 3,Data2,Use combined GDSC and CCLE,24,G26,0.854762110179743
+Source Data 3,Data2,Use combined GDSC and CCLE,25,G27,0.845764035669815
+Source Data 3,Data2,Use combined GDSC and CCLE,26,G28,0.86416355354243
+Source Data 3,Data2,Use combined GDSC and CCLE,27,G29,0.866116445218202
+Source Data 3,Data2,Use combined GDSC and CCLE,28,G30,0.860432077915077
+Source Data 3,Data2,Use combined GDSC and CCLE,29,G31,0.874229320886549
+Source Data 3,Data2,Use combined GDSC and CCLE,30,G32,0.873734462988809
+Source Data 3,Data2,Use combined GDSC and CCLE,31,G33,0.863765589028707
+Source Data 3,Data2,Use combined GDSC and CCLE,32,G34,0.8630852878287
+Source Data 3,Data2,Use combined GDSC and CCLE,33,G35,0.857433716072084
+Source Data 3,Data2,Use combined GDSC and CCLE,34,G36,0.884180486355185
+Source Data 3,Data2,Use combined GDSC and CCLE,35,G37,0.86291622522919
+Source Data 3,Data2,Use combined GDSC and CCLE,36,G38,0.855250278038803
+Source Data 3,Data2,Use combined GDSC and CCLE,37,G39,0.881951615508275
+Source Data 3,Data2,Use combined GDSC and CCLE,38,G40,0.837301862056304
+Source Data 3,Data2,Use combined GDSC and CCLE,39,G41,0.804560432408931
+Source Data 3,Data2,Use combined GDSC and CCLE,40,G42,0.870906569766062
+Source Data 3,Data2,Use combined GDSC and CCLE,41,G43,0.916334006040175
+Source Data 3,Data2,Use combined GDSC and CCLE,42,G44,0.862527068752368
+Source Data 3,Data2,Use combined GDSC and CCLE,43,G45,0.890411081488077
+Source Data 3,Data2,Use combined GDSC and CCLE,44,G46,0.906422154263373
+Source Data 3,Data2,Use combined GDSC and CCLE,45,G47,0.896839463049892
+Source Data 3,Data2,Use combined GDSC and CCLE,46,G48,0.854099351699413
+Source Data 3,Data2,Use combined GDSC and CCLE,47,G49,0.884306116875274
+Source Data 3,Data2,Use combined GDSC and CCLE,48,G50,0.886316284295888
+Source Data 3,Data2,Use combined GDSC and CCLE,49,G51,0.866315999585565
+Source Data 3,Data2,Use combined GDSC and CCLE,50,G52,0.886538633030767
+Source Data 3,Data2,Use combined GDSC and CCLE,Mean,G53,0.8644818923583796
+Source Data 3,Data2,Use combined GDSC and CCLE,SD,G54,0.029923658514524828
+Source Data 3,Data3,Use GDSC only,1,H3,0.876063326159432
+Source Data 3,Data3,Use GDSC only,2,H4,0.89886029914552
+Source Data 3,Data3,Use GDSC only,3,H5,0.899175870331661
+Source Data 3,Data3,Use GDSC only,4,H6,0.892632037825058
+Source Data 3,Data3,Use GDSC only,5,H7,0.880117372173132
+Source Data 3,Data3,Use GDSC only,6,H8,0.887953567615012
+Source Data 3,Data3,Use GDSC only,7,H9,0.876562443949246
+Source Data 3,Data3,Use GDSC only,8,H10,0.890604156673985
+Source Data 3,Data3,Use GDSC only,9,H11,0.877110754652622
+Source Data 3,Data3,Use GDSC only,10,H12,0.869752610397113
+Source Data 3,Data3,Use GDSC only,11,H13,0.853065041427932
+Source Data 3,Data3,Use GDSC only,12,H14,0.897603850856292
+Source Data 3,Data3,Use GDSC only,13,H15,0.885183494384298
+Source Data 3,Data3,Use GDSC only,14,H16,0.87972026364165
+Source Data 3,Data3,Use GDSC only,15,H17,0.884723454516039
+Source Data 3,Data3,Use GDSC only,16,H18,0.862697935763011
+Source Data 3,Data3,Use GDSC only,17,H19,0.908024184009643
+Source Data 3,Data3,Use GDSC only,18,H20,0.894426956002163
+Source Data 3,Data3,Use GDSC only,19,H21,0.892469784648912
+Source Data 3,Data3,Use GDSC only,20,H22,0.898083280539072
+Source Data 3,Data3,Use GDSC only,21,H23,0.920017720631519
+Source Data 3,Data3,Use GDSC only,22,H24,0.883791072913566
+Source Data 3,Data3,Use GDSC only,23,H25,0.870044830368109
+Source Data 3,Data3,Use GDSC only,24,H26,0.900375176463608
+Source Data 3,Data3,Use GDSC only,25,H27,0.888512814204965
+Source Data 3,Data3,Use GDSC only,26,H28,0.901691106081209
+Source Data 3,Data3,Use GDSC only,27,H29,0.895625137766821
+Source Data 3,Data3,Use GDSC only,28,H30,0.911954896865174
+Source Data 3,Data3,Use GDSC only,29,H31,0.874333625615436
+Source Data 3,Data3,Use GDSC only,30,H32,0.856969351716421
+Source Data 3,Data3,Use GDSC only,31,H33,0.867054345629164
+Source Data 3,Data3,Use GDSC only,32,H34,0.862782941519469
+Source Data 3,Data3,Use GDSC only,33,H35,0.869187298297454
+Source Data 3,Data3,Use GDSC only,34,H36,0.874021949391972
+Source Data 3,Data3,Use GDSC only,35,H37,0.870984567131926
+Source Data 3,Data3,Use GDSC only,36,H38,0.879044699227548
+Source Data 3,Data3,Use GDSC only,37,H39,0.86985240089479
+Source Data 3,Data3,Use GDSC only,38,H40,0.87829946226589
+Source Data 3,Data3,Use GDSC only,39,H41,0.886617614276663
+Source Data 3,Data3,Use GDSC only,40,H42,0.876706287583522
+Source Data 3,Data3,Use GDSC only,41,H43,0.897351687654742
+Source Data 3,Data3,Use GDSC only,42,H44,0.8907878424333
+Source Data 3,Data3,Use GDSC only,43,H45,0.916192045933785
+Source Data 3,Data3,Use GDSC only,44,H46,0.901997277496434
+Source Data 3,Data3,Use GDSC only,45,H47,0.897837996890481
+Source Data 3,Data3,Use GDSC only,46,H48,0.883953913940421
+Source Data 3,Data3,Use GDSC only,47,H49,0.89075500198786
+Source Data 3,Data3,Use GDSC only,48,H50,0.873019905343888
+Source Data 3,Data3,Use GDSC only,49,H51,0.883633152859925
+Source Data 3,Data3,Use GDSC only,50,H52,0.879724947707606
+Source Data 3,Data3,Use GDSC only,Mean,H53,0.8851590351161096
+Source Data 3,Data3,Use GDSC only,SD,H54,0.014704734667535541
+Source Data 3,Data3,Use CCLE only,1,I3,0.613290699941547
+Source Data 3,Data3,Use CCLE only,2,I4,0.654390247995963
+Source Data 3,Data3,Use CCLE only,3,I5,0.670337474933525
+Source Data 3,Data3,Use CCLE only,4,I6,0.634019915833671
+Source Data 3,Data3,Use CCLE only,5,I7,0.694753062009206
+Source Data 3,Data3,Use CCLE only,6,I8,0.733060623793641
+Source Data 3,Data3,Use CCLE only,7,I9,0.628348419668973
+Source Data 3,Data3,Use CCLE only,8,I10,0.653496834395406
+Source Data 3,Data3,Use CCLE only,9,I11,0.668901045472919
+Source Data 3,Data3,Use CCLE only,10,I12,0.604460352532225
+Source Data 3,Data3,Use CCLE only,11,I13,0.631823317645571
+Source Data 3,Data3,Use CCLE only,12,I14,0.648471031126676
+Source Data 3,Data3,Use CCLE only,13,I15,0.569071525242621
+Source Data 3,Data3,Use CCLE only,14,I16,0.658547518521483
+Source Data 3,Data3,Use CCLE only,15,I17,0.674814558353731
+Source Data 3,Data3,Use CCLE only,16,I18,0.704913768674685
+Source Data 3,Data3,Use CCLE only,17,I19,0.6262297156147
+Source Data 3,Data3,Use CCLE only,18,I20,0.650263616011511
+Source Data 3,Data3,Use CCLE only,19,I21,0.654702162880676
+Source Data 3,Data3,Use CCLE only,20,I22,0.717256737829891
+Source Data 3,Data3,Use CCLE only,21,I23,0.557673637969519
+Source Data 3,Data3,Use CCLE only,22,I24,0.737267138959761
+Source Data 3,Data3,Use CCLE only,23,I25,0.664352779423551
+Source Data 3,Data3,Use CCLE only,24,I26,0.596217700865307
+Source Data 3,Data3,Use CCLE only,25,I27,0.614840989952948
+Source Data 3,Data3,Use CCLE only,26,I28,0.500737320240214
+Source Data 3,Data3,Use CCLE only,27,I29,0.60959597169517
+Source Data 3,Data3,Use CCLE only,28,I30,0.62331888683502
+Source Data 3,Data3,Use CCLE only,29,I31,0.620117660318795
+Source Data 3,Data3,Use CCLE only,30,I32,0.643452633632031
+Source Data 3,Data3,Use CCLE only,31,I33,0.701870503525367
+Source Data 3,Data3,Use CCLE only,32,I34,0.662777211012471
+Source Data 3,Data3,Use CCLE only,33,I35,0.674708739442925
+Source Data 3,Data3,Use CCLE only,34,I36,0.7624934696539
+Source Data 3,Data3,Use CCLE only,35,I37,0.673975889086587
+Source Data 3,Data3,Use CCLE only,36,I38,0.684158840359511
+Source Data 3,Data3,Use CCLE only,37,I39,0.613742828271184
+Source Data 3,Data3,Use CCLE only,38,I40,0.691193059831819
+Source Data 3,Data3,Use CCLE only,39,I41,0.662576126158442
+Source Data 3,Data3,Use CCLE only,40,I42,0.659199940459455
+Source Data 3,Data3,Use CCLE only,41,I43,0.595261456600591
+Source Data 3,Data3,Use CCLE only,42,I44,0.70485983679084
+Source Data 3,Data3,Use CCLE only,43,I45,0.584950573975115
+Source Data 3,Data3,Use CCLE only,44,I46,0.542165269736554
+Source Data 3,Data3,Use CCLE only,45,I47,0.637375221157458
+Source Data 3,Data3,Use CCLE only,46,I48,0.610024901449519
+Source Data 3,Data3,Use CCLE only,47,I49,0.707623362478794
+Source Data 3,Data3,Use CCLE only,48,I50,0.587927244842552
+Source Data 3,Data3,Use CCLE only,49,I51,0.632466999063594
+Source Data 3,Data3,Use CCLE only,50,I52,0.69060304282011
+Source Data 3,Data3,Use CCLE only,Mean,I53,0.6467736373017544
+Source Data 3,Data3,Use CCLE only,SD,I54,0.05077953754339023
+Source Data 3,Data3,Use combined GDSC and CCLE,1,J3,0.852416038119386
+Source Data 3,Data3,Use combined GDSC and CCLE,2,J4,0.71894110310244
+Source Data 3,Data3,Use combined GDSC and CCLE,3,J5,0.781306852666663
+Source Data 3,Data3,Use combined GDSC and CCLE,4,J6,0.773523823578518
+Source Data 3,Data3,Use combined GDSC and CCLE,5,J7,0.775260520426145
+Source Data 3,Data3,Use combined GDSC and CCLE,6,J8,0.84603375174785
+Source Data 3,Data3,Use combined GDSC and CCLE,7,J9,0.716064790786506
+Source Data 3,Data3,Use combined GDSC and CCLE,8,J10,0.859961120922532
+Source Data 3,Data3,Use combined GDSC and CCLE,9,J11,0.664872630157562
+Source Data 3,Data3,Use combined GDSC and CCLE,10,J12,0.784368220204228
+Source Data 3,Data3,Use combined GDSC and CCLE,11,J13,0.843164307979036
+Source Data 3,Data3,Use combined GDSC and CCLE,12,J14,0.782956628301991
+Source Data 3,Data3,Use combined GDSC and CCLE,13,J15,0.723950403045923
+Source Data 3,Data3,Use combined GDSC and CCLE,14,J16,0.774162170101235
+Source Data 3,Data3,Use combined GDSC and CCLE,15,J17,0.803124077347015
+Source Data 3,Data3,Use combined GDSC and CCLE,16,J18,0.799096353901055
+Source Data 3,Data3,Use combined GDSC and CCLE,17,J19,0.70373570403324
+Source Data 3,Data3,Use combined GDSC and CCLE,18,J20,0.755106704007994
+Source Data 3,Data3,Use combined GDSC and CCLE,19,J21,0.824400121116646
+Source Data 3,Data3,Use combined GDSC and CCLE,20,J22,0.725614733119232
+Source Data 3,Data3,Use combined GDSC and CCLE,21,J23,0.768442901557533
+Source Data 3,Data3,Use combined GDSC and CCLE,22,J24,0.769260876872863
+Source Data 3,Data3,Use combined GDSC and CCLE,23,J25,0.75358164576276
+Source Data 3,Data3,Use combined GDSC and CCLE,24,J26,0.808344517555587
+Source Data 3,Data3,Use combined GDSC and CCLE,25,J27,0.785395326596789
+Source Data 3,Data3,Use combined GDSC and CCLE,26,J28,0.725518752027949
+Source Data 3,Data3,Use combined GDSC and CCLE,27,J29,0.773102858740159
+Source Data 3,Data3,Use combined GDSC and CCLE,28,J30,0.756641047506496
+Source Data 3,Data3,Use combined GDSC and CCLE,29,J31,0.822623743945476
+Source Data 3,Data3,Use combined GDSC and CCLE,30,J32,0.627215207245554
+Source Data 3,Data3,Use combined GDSC and CCLE,31,J33,0.753240400379492
+Source Data 3,Data3,Use combined GDSC and CCLE,32,J34,0.781255775747995
+Source Data 3,Data3,Use combined GDSC and CCLE,33,J35,0.851165990293637
+Source Data 3,Data3,Use combined GDSC and CCLE,34,J36,0.698969119163398
+Source Data 3,Data3,Use combined GDSC and CCLE,35,J37,0.819614583359438
+Source Data 3,Data3,Use combined GDSC and CCLE,36,J38,0.814291497283996
+Source Data 3,Data3,Use combined GDSC and CCLE,37,J39,0.709568378650153
+Source Data 3,Data3,Use combined GDSC and CCLE,38,J40,0.729394239739441
+Source Data 3,Data3,Use combined GDSC and CCLE,39,J41,0.691497914961001
+Source Data 3,Data3,Use combined GDSC and CCLE,40,J42,0.750267196487218
+Source Data 3,Data3,Use combined GDSC and CCLE,41,J43,0.752671001560609
+Source Data 3,Data3,Use combined GDSC and CCLE,42,J44,0.740655844789451
+Source Data 3,Data3,Use combined GDSC and CCLE,43,J45,0.817989171488763
+Source Data 3,Data3,Use combined GDSC and CCLE,44,J46,0.666815159081797
+Source Data 3,Data3,Use combined GDSC and CCLE,45,J47,0.85608301722503
+Source Data 3,Data3,Use combined GDSC and CCLE,46,J48,0.721699153836755
+Source Data 3,Data3,Use combined GDSC and CCLE,47,J49,0.750415257814971
+Source Data 3,Data3,Use combined GDSC and CCLE,48,J50,0.706732738814031
+Source Data 3,Data3,Use combined GDSC and CCLE,49,J51,0.764991825970863
+Source Data 3,Data3,Use combined GDSC and CCLE,50,J52,0.783844209932386
+Source Data 3,Data3,Use combined GDSC and CCLE,Mean,J53,0.7651869881811356
+Source Data 3,Data3,Use combined GDSC and CCLE,SD,J54,0.05285323970970431
+Source Data 3,Data4,Use GDSC only,1,K3,0.389648377071836
+Source Data 3,Data4,Use GDSC only,2,K4,0.34281159147312
+Source Data 3,Data4,Use GDSC only,3,K5,0.208228317748332
+Source Data 3,Data4,Use GDSC only,4,K6,0.376846081886588
+Source Data 3,Data4,Use GDSC only,5,K7,0.229584470397231
+Source Data 3,Data4,Use GDSC only,6,K8,0.382949321047698
+Source Data 3,Data4,Use GDSC only,7,K9,0.306532718908629
+Source Data 3,Data4,Use GDSC only,8,K10,0.253267259398359
+Source Data 3,Data4,Use GDSC only,9,K11,0.390792542428232
+Source Data 3,Data4,Use GDSC only,10,K12,0.319691528837937
+Source Data 3,Data4,Use GDSC only,11,K13,0.246790031878282
+Source Data 3,Data4,Use GDSC only,12,K14,0.396281682931223
+Source Data 3,Data4,Use GDSC only,13,K15,0.228906915941661
+Source Data 3,Data4,Use GDSC only,14,K16,0.26387466518702
+Source Data 3,Data4,Use GDSC only,15,K17,0.407100116164922
+Source Data 3,Data4,Use GDSC only,16,K18,0.466918411101733
+Source Data 3,Data4,Use GDSC only,17,K19,0.332094250819873
+Source Data 3,Data4,Use GDSC only,18,K20,0.265050717312488
+Source Data 3,Data4,Use GDSC only,19,K21,0.377094657447875
+Source Data 3,Data4,Use GDSC only,20,K22,0.234970452253798
+Source Data 3,Data4,Use GDSC only,21,K23,0.193989250159764
+Source Data 3,Data4,Use GDSC only,22,K24,0.380486143276437
+Source Data 3,Data4,Use GDSC only,23,K25,0.360782818118019
+Source Data 3,Data4,Use GDSC only,24,K26,0.261086051279824
+Source Data 3,Data4,Use GDSC only,25,K27,0.417502262423952
+Source Data 3,Data4,Use GDSC only,26,K28,0.434987357193458
+Source Data 3,Data4,Use GDSC only,27,K29,0.279609636154396
+Source Data 3,Data4,Use GDSC only,28,K30,0.343269341690956
+Source Data 3,Data4,Use GDSC only,29,K31,0.339371706629438
+Source Data 3,Data4,Use GDSC only,30,K32,0.404450449235713
+Source Data 3,Data4,Use GDSC only,31,K33,0.179201673281469
+Source Data 3,Data4,Use GDSC only,32,K34,0.526785842906338
+Source Data 3,Data4,Use GDSC only,33,K35,0.44949616910444
+Source Data 3,Data4,Use GDSC only,34,K36,0.397279202881426
+Source Data 3,Data4,Use GDSC only,35,K37,0.396530632969723
+Source Data 3,Data4,Use GDSC only,36,K38,0.336824882369757
+Source Data 3,Data4,Use GDSC only,37,K39,0.318499523166774
+Source Data 3,Data4,Use GDSC only,38,K40,0.339056680972669
+Source Data 3,Data4,Use GDSC only,39,K41,0.351562159398327
+Source Data 3,Data4,Use GDSC only,40,K42,0.548299198652684
+Source Data 3,Data4,Use GDSC only,41,K43,0.381698260664115
+Source Data 3,Data4,Use GDSC only,42,K44,0.338386463962341
+Source Data 3,Data4,Use GDSC only,43,K45,0.19968487787059
+Source Data 3,Data4,Use GDSC only,44,K46,0.321334963765929
+Source Data 3,Data4,Use GDSC only,45,K47,0.306175337212731
+Source Data 3,Data4,Use GDSC only,46,K48,0.368718419827709
+Source Data 3,Data4,Use GDSC only,47,K49,0.227268558685408
+Source Data 3,Data4,Use GDSC only,48,K50,0.286462820079081
+Source Data 3,Data4,Use GDSC only,49,K51,0.374319757057063
+Source Data 3,Data4,Use GDSC only,50,K52,0.390689548808287
+Source Data 3,Data4,Use GDSC only,Mean,K53,0.33746488200071306
+Source Data 3,Data4,Use GDSC only,SD,K54,0.08172741447367128
+Source Data 3,Data4,Use CCLE only,1,L3,0.12115969264023
+Source Data 3,Data4,Use CCLE only,2,L4,0.366608594150638
+Source Data 3,Data4,Use CCLE only,3,L5,0.383777621250874
+Source Data 3,Data4,Use CCLE only,4,L6,0.347149550805926
+Source Data 3,Data4,Use CCLE only,5,L7,0.31931922724036
+Source Data 3,Data4,Use CCLE only,6,L8,0.276529011236032
+Source Data 3,Data4,Use CCLE only,7,L9,0.222010407899977
+Source Data 3,Data4,Use CCLE only,8,L10,0.444221478796799
+Source Data 3,Data4,Use CCLE only,9,L11,0.382240881915512
+Source Data 3,Data4,Use CCLE only,10,L12,0.408033728723634
+Source Data 3,Data4,Use CCLE only,11,L13,0.423825414284483
+Source Data 3,Data4,Use CCLE only,12,L14,0.384607528759564
+Source Data 3,Data4,Use CCLE only,13,L15,0.208239950568386
+Source Data 3,Data4,Use CCLE only,14,L16,0.338822849366652
+Source Data 3,Data4,Use CCLE only,15,L17,0.398801359771841
+Source Data 3,Data4,Use CCLE only,16,L18,0.306994560301269
+Source Data 3,Data4,Use CCLE only,17,L19,0.429761522230843
+Source Data 3,Data4,Use CCLE only,18,L20,0.275056842562279
+Source Data 3,Data4,Use CCLE only,19,L21,0.343399814262416
+Source Data 3,Data4,Use CCLE only,20,L22,0.408255440921053
+Source Data 3,Data4,Use CCLE only,21,L23,0.494963214447959
+Source Data 3,Data4,Use CCLE only,22,L24,0.163278305830224
+Source Data 3,Data4,Use CCLE only,23,L25,0.325770038248981
+Source Data 3,Data4,Use CCLE only,24,L26,0.317253834195285
+Source Data 3,Data4,Use CCLE only,25,L27,0.39735676536098
+Source Data 3,Data4,Use CCLE only,26,L28,0.486263935106615
+Source Data 3,Data4,Use CCLE only,27,L29,0.261456734256635
+Source Data 3,Data4,Use CCLE only,28,L30,0.261617117258686
+Source Data 3,Data4,Use CCLE only,29,L31,0.334924753267432
+Source Data 3,Data4,Use CCLE only,30,L32,0.263903627820677
+Source Data 3,Data4,Use CCLE only,31,L33,0.374340465638128
+Source Data 3,Data4,Use CCLE only,32,L34,0.233067555713286
+Source Data 3,Data4,Use CCLE only,33,L35,0.424957034033534
+Source Data 3,Data4,Use CCLE only,34,L36,0.41118315418018
+Source Data 3,Data4,Use CCLE only,35,L37,0.284272353245203
+Source Data 3,Data4,Use CCLE only,36,L38,0.275493476614415
+Source Data 3,Data4,Use CCLE only,37,L39,0.321280360515667
+Source Data 3,Data4,Use CCLE only,38,L40,0.452038788567908
+Source Data 3,Data4,Use CCLE only,39,L41,0.248424467846287
+Source Data 3,Data4,Use CCLE only,40,L42,0.301095508230591
+Source Data 3,Data4,Use CCLE only,41,L43,0.183622417144362
+Source Data 3,Data4,Use CCLE only,42,L44,0.315133926557913
+Source Data 3,Data4,Use CCLE only,43,L45,0.292488486789343
+Source Data 3,Data4,Use CCLE only,44,L46,0.320838198947939
+Source Data 3,Data4,Use CCLE only,45,L47,0.284650363490672
+Source Data 3,Data4,Use CCLE only,46,L48,0.29882275684242
+Source Data 3,Data4,Use CCLE only,47,L49,0.403979071941688
+Source Data 3,Data4,Use CCLE only,48,L50,0.182021946567882
+Source Data 3,Data4,Use CCLE only,49,L51,0.212303262798488
+Source Data 3,Data4,Use CCLE only,50,L52,0.314681496849709
+Source Data 3,Data4,Use CCLE only,Mean,L53,0.32460597791995704
+Source Data 3,Data4,Use CCLE only,SD,L54,0.0841949499066535
+Source Data 3,Data4,Use combined GDSC and CCLE,1,M3,0.737414826186998
+Source Data 3,Data4,Use combined GDSC and CCLE,2,M4,0.662740374524818
+Source Data 3,Data4,Use combined GDSC and CCLE,3,M5,0.769223228148068
+Source Data 3,Data4,Use combined GDSC and CCLE,4,M6,0.684545360136632
+Source Data 3,Data4,Use combined GDSC and CCLE,5,M7,0.750776949061508
+Source Data 3,Data4,Use combined GDSC and CCLE,6,M8,0.663902278209664
+Source Data 3,Data4,Use combined GDSC and CCLE,7,M9,0.697611862061079
+Source Data 3,Data4,Use combined GDSC and CCLE,8,M10,0.687126632083147
+Source Data 3,Data4,Use combined GDSC and CCLE,9,M11,0.724692765520685
+Source Data 3,Data4,Use combined GDSC and CCLE,10,M12,0.606632864103598
+Source Data 3,Data4,Use combined GDSC and CCLE,11,M13,0.735157182749674
+Source Data 3,Data4,Use combined GDSC and CCLE,12,M14,0.650103168761903
+Source Data 3,Data4,Use combined GDSC and CCLE,13,M15,0.669384970761524
+Source Data 3,Data4,Use combined GDSC and CCLE,14,M16,0.766051751360454
+Source Data 3,Data4,Use combined GDSC and CCLE,15,M17,0.69289854724839
+Source Data 3,Data4,Use combined GDSC and CCLE,16,M18,0.756840220743374
+Source Data 3,Data4,Use combined GDSC and CCLE,17,M19,0.698825882030878
+Source Data 3,Data4,Use combined GDSC and CCLE,18,M20,0.76919973201619
+Source Data 3,Data4,Use combined GDSC and CCLE,19,M21,0.732188816245126
+Source Data 3,Data4,Use combined GDSC and CCLE,20,M22,0.657856516407489
+Source Data 3,Data4,Use combined GDSC and CCLE,21,M23,0.741131497586791
+Source Data 3,Data4,Use combined GDSC and CCLE,22,M24,0.649855975667926
+Source Data 3,Data4,Use combined GDSC and CCLE,23,M25,0.749397314653868
+Source Data 3,Data4,Use combined GDSC and CCLE,24,M26,0.682215161037169
+Source Data 3,Data4,Use combined GDSC and CCLE,25,M27,0.64026802251073
+Source Data 3,Data4,Use combined GDSC and CCLE,26,M28,0.668157942215966
+Source Data 3,Data4,Use combined GDSC and CCLE,27,M29,0.728683717914873
+Source Data 3,Data4,Use combined GDSC and CCLE,28,M30,0.64437985829083
+Source Data 3,Data4,Use combined GDSC and CCLE,29,M31,0.735730226222997
+Source Data 3,Data4,Use combined GDSC and CCLE,30,M32,0.713006838164404
+Source Data 3,Data4,Use combined GDSC and CCLE,31,M33,0.66616416185194
+Source Data 3,Data4,Use combined GDSC and CCLE,32,M34,0.661078309463452
+Source Data 3,Data4,Use combined GDSC and CCLE,33,M35,0.67271964773985
+Source Data 3,Data4,Use combined GDSC and CCLE,34,M36,0.714817521286874
+Source Data 3,Data4,Use combined GDSC and CCLE,35,M37,0.700189232279418
+Source Data 3,Data4,Use combined GDSC and CCLE,36,M38,0.690962689004841
+Source Data 3,Data4,Use combined GDSC and CCLE,37,M39,0.784476485328461
+Source Data 3,Data4,Use combined GDSC and CCLE,38,M40,0.63674286980581
+Source Data 3,Data4,Use combined GDSC and CCLE,39,M41,0.72496764443619
+Source Data 3,Data4,Use combined GDSC and CCLE,40,M42,0.641774611027317
+Source Data 3,Data4,Use combined GDSC and CCLE,41,M43,0.704333155051538
+Source Data 3,Data4,Use combined GDSC and CCLE,42,M44,0.662659046762345
+Source Data 3,Data4,Use combined GDSC and CCLE,43,M45,0.765300630984586
+Source Data 3,Data4,Use combined GDSC and CCLE,44,M46,0.72158458172096
+Source Data 3,Data4,Use combined GDSC and CCLE,45,M47,0.708365791399558
+Source Data 3,Data4,Use combined GDSC and CCLE,46,M48,0.705959108969992
+Source Data 3,Data4,Use combined GDSC and CCLE,47,M49,0.692002087010179
+Source Data 3,Data4,Use combined GDSC and CCLE,48,M50,0.731548998831296
+Source Data 3,Data4,Use combined GDSC and CCLE,49,M51,0.734673910865881
+Source Data 3,Data4,Use combined GDSC and CCLE,50,M52,0.65498553760264
+Source Data 3,Data4,Use combined GDSC and CCLE,Mean,M53,0.7008261300809977
+Source Data 3,Data4,Use combined GDSC and CCLE,SD,M54,0.04180279217354429
+Source Data 3,Data 5,Use GDSC only,1,N3,0.127402549266129
+Source Data 3,Data 5,Use GDSC only,2,N4,0.159277208478707
+Source Data 3,Data 5,Use GDSC only,3,N5,0.177055884022087
+Source Data 3,Data 5,Use GDSC only,4,N6,0.123661055046506
+Source Data 3,Data 5,Use GDSC only,5,N7,0.144514184826297
+Source Data 3,Data 5,Use GDSC only,6,N8,0.183428259937351
+Source Data 3,Data 5,Use GDSC only,7,N9,0.145144172859015
+Source Data 3,Data 5,Use GDSC only,8,N10,0.116881627099901
+Source Data 3,Data 5,Use GDSC only,9,N11,0.101566449641395
+Source Data 3,Data 5,Use GDSC only,10,N12,0.166276496445113
+Source Data 3,Data 5,Use GDSC only,11,N13,0.119066648006628
+Source Data 3,Data 5,Use GDSC only,12,N14,0.129517449136847
+Source Data 3,Data 5,Use GDSC only,13,N15,0.144542800713284
+Source Data 3,Data 5,Use GDSC only,14,N16,0.161556545989894
+Source Data 3,Data 5,Use GDSC only,15,N17,0.165288307573636
+Source Data 3,Data 5,Use GDSC only,16,N18,0.163023361280916
+Source Data 3,Data 5,Use GDSC only,17,N19,0.173392654368906
+Source Data 3,Data 5,Use GDSC only,18,N20,0.173069686869131
+Source Data 3,Data 5,Use GDSC only,19,N21,0.116327151709121
+Source Data 3,Data 5,Use GDSC only,20,N22,0.142248628797069
+Source Data 3,Data 5,Use GDSC only,21,N23,0.221619388162325
+Source Data 3,Data 5,Use GDSC only,22,N24,0.114831199859331
+Source Data 3,Data 5,Use GDSC only,23,N25,0.181267359169899
+Source Data 3,Data 5,Use GDSC only,24,N26,0.14907452523303
+Source Data 3,Data 5,Use GDSC only,25,N27,0.152940473013431
+Source Data 3,Data 5,Use GDSC only,26,N28,0.108369113259197
+Source Data 3,Data 5,Use GDSC only,27,N29,0.156291230831283
+Source Data 3,Data 5,Use GDSC only,28,N30,0.140295266411175
+Source Data 3,Data 5,Use GDSC only,29,N31,0.164328636663782
+Source Data 3,Data 5,Use GDSC only,30,N32,0.201919666585427
+Source Data 3,Data 5,Use GDSC only,31,N33,0.198575112165593
+Source Data 3,Data 5,Use GDSC only,32,N34,0.157057519536491
+Source Data 3,Data 5,Use GDSC only,33,N35,0.162246856495496
+Source Data 3,Data 5,Use GDSC only,34,N36,0.17482882490822
+Source Data 3,Data 5,Use GDSC only,35,N37,0.0994868372659737
+Source Data 3,Data 5,Use GDSC only,36,N38,0.147391055299714
+Source Data 3,Data 5,Use GDSC only,37,N39,0.127675519005291
+Source Data 3,Data 5,Use GDSC only,38,N40,0.116301374378952
+Source Data 3,Data 5,Use GDSC only,39,N41,0.147373117360567
+Source Data 3,Data 5,Use GDSC only,40,N42,0.152739456692393
+Source Data 3,Data 5,Use GDSC only,41,N43,0.178761958280104
+Source Data 3,Data 5,Use GDSC only,42,N44,0.124715899938701
+Source Data 3,Data 5,Use GDSC only,43,N45,0.17380762250062
+Source Data 3,Data 5,Use GDSC only,44,N46,0.152365897721559
+Source Data 3,Data 5,Use GDSC only,45,N47,0.138870217597044
+Source Data 3,Data 5,Use GDSC only,46,N48,0.165329685161035
+Source Data 3,Data 5,Use GDSC only,47,N49,0.112969588844392
+Source Data 3,Data 5,Use GDSC only,48,N50,0.176651615005138
+Source Data 3,Data 5,Use GDSC only,49,N51,0.140220128299942
+Source Data 3,Data 5,Use GDSC only,50,N52,0.156298236035163
+Source Data 3,Data 5,Use GDSC only,Mean,N53,0.150556890074984
+Source Data 3,Data 5,Use GDSC only,SD,N54,0.026540740419920945
+Source Data 3,Data 5,Use CCLE only,1,O3,0.626715731764441
+Source Data 3,Data 5,Use CCLE only,2,O4,0.67881907691467
+Source Data 3,Data 5,Use CCLE only,3,O5,0.52575980699476
+Source Data 3,Data 5,Use CCLE only,4,O6,0.577961069595659
+Source Data 3,Data 5,Use CCLE only,5,O7,0.640816259741372
+Source Data 3,Data 5,Use CCLE only,6,O8,0.586356338678537
+Source Data 3,Data 5,Use CCLE only,7,O9,0.538638311746116
+Source Data 3,Data 5,Use CCLE only,8,O10,0.587726870068139
+Source Data 3,Data 5,Use CCLE only,9,O11,0.603255331459804
+Source Data 3,Data 5,Use CCLE only,10,O12,0.704076577626879
+Source Data 3,Data 5,Use CCLE only,11,O13,0.565938707585172
+Source Data 3,Data 5,Use CCLE only,12,O14,0.582819065517446
+Source Data 3,Data 5,Use CCLE only,13,O15,0.466318362864301
+Source Data 3,Data 5,Use CCLE only,14,O16,0.481379184816458
+Source Data 3,Data 5,Use CCLE only,15,O17,0.5614480183423
+Source Data 3,Data 5,Use CCLE only,16,O18,0.558922642878745
+Source Data 3,Data 5,Use CCLE only,17,O19,0.588791298102467
+Source Data 3,Data 5,Use CCLE only,18,O20,0.530181623653412
+Source Data 3,Data 5,Use CCLE only,19,O21,0.580887569043817
+Source Data 3,Data 5,Use CCLE only,20,O22,0.703610769263014
+Source Data 3,Data 5,Use CCLE only,21,O23,0.675429048853807
+Source Data 3,Data 5,Use CCLE only,22,O24,0.473048994549025
+Source Data 3,Data 5,Use CCLE only,23,O25,0.549834969990607
+Source Data 3,Data 5,Use CCLE only,24,O26,0.403774349964357
+Source Data 3,Data 5,Use CCLE only,25,O27,0.566325874876259
+Source Data 3,Data 5,Use CCLE only,26,O28,0.597321323307077
+Source Data 3,Data 5,Use CCLE only,27,O29,0.670234414346653
+Source Data 3,Data 5,Use CCLE only,28,O30,0.442171279994248
+Source Data 3,Data 5,Use CCLE only,29,O31,0.619572702418603
+Source Data 3,Data 5,Use CCLE only,30,O32,0.716901730778328
+Source Data 3,Data 5,Use CCLE only,31,O33,0.62292273369962
+Source Data 3,Data 5,Use CCLE only,32,O34,0.514611018511108
+Source Data 3,Data 5,Use CCLE only,33,O35,0.420036937692236
+Source Data 3,Data 5,Use CCLE only,34,O36,0.505057863452461
+Source Data 3,Data 5,Use CCLE only,35,O37,0.588713773921803
+Source Data 3,Data 5,Use CCLE only,36,O38,0.477653847273876
+Source Data 3,Data 5,Use CCLE only,37,O39,0.644090747035587
+Source Data 3,Data 5,Use CCLE only,38,O40,0.325048821069314
+Source Data 3,Data 5,Use CCLE only,39,O41,0.643239147334081
+Source Data 3,Data 5,Use CCLE only,40,O42,0.575223270339385
+Source Data 3,Data 5,Use CCLE only,41,O43,0.351766268055874
+Source Data 3,Data 5,Use CCLE only,42,O44,0.60299154330731
+Source Data 3,Data 5,Use CCLE only,43,O45,0.519994072128751
+Source Data 3,Data 5,Use CCLE only,44,O46,0.632389934654979
+Source Data 3,Data 5,Use CCLE only,45,O47,0.559659034390968
+Source Data 3,Data 5,Use CCLE only,46,O48,0.701730340843282
+Source Data 3,Data 5,Use CCLE only,47,O49,0.561536157652352
+Source Data 3,Data 5,Use CCLE only,48,O50,0.517714482001316
+Source Data 3,Data 5,Use CCLE only,49,O51,0.517580925791845
+Source Data 3,Data 5,Use CCLE only,50,O52,0.603356954515877
+Source Data 3,Data 5,Use CCLE only,Mean,O53,0.56580710358817
+Source Data 3,Data 5,Use CCLE only,SD,O54,0.08626202776158738
+Source Data 3,Data 5,Use combined GDSC and CCLE,1,P3,0.941364752632471
+Source Data 3,Data 5,Use combined GDSC and CCLE,2,P4,0.942012477911087
+Source Data 3,Data 5,Use combined GDSC and CCLE,3,P5,0.941233217398005
+Source Data 3,Data 5,Use combined GDSC and CCLE,4,P6,0.929238986835807
+Source Data 3,Data 5,Use combined GDSC and CCLE,5,P7,0.950141191690289
+Source Data 3,Data 5,Use combined GDSC and CCLE,6,P8,0.937678293108175
+Source Data 3,Data 5,Use combined GDSC and CCLE,7,P9,0.945473915676555
+Source Data 3,Data 5,Use combined GDSC and CCLE,8,P10,0.940475830583889
+Source Data 3,Data 5,Use combined GDSC and CCLE,9,P11,0.934223963586696
+Source Data 3,Data 5,Use combined GDSC and CCLE,10,P12,0.936973758370807
+Source Data 3,Data 5,Use combined GDSC and CCLE,11,P13,0.934042678321053
+Source Data 3,Data 5,Use combined GDSC and CCLE,12,P14,0.943306191337721
+Source Data 3,Data 5,Use combined GDSC and CCLE,13,P15,0.934110314160473
+Source Data 3,Data 5,Use combined GDSC and CCLE,14,P16,0.943482598532375
+Source Data 3,Data 5,Use combined GDSC and CCLE,15,P17,0.933988827036699
+Source Data 3,Data 5,Use combined GDSC and CCLE,16,P18,0.94154608862508
+Source Data 3,Data 5,Use combined GDSC and CCLE,17,P19,0.93626407025697
+Source Data 3,Data 5,Use combined GDSC and CCLE,18,P20,0.935724191621453
+Source Data 3,Data 5,Use combined GDSC and CCLE,19,P21,0.930164737862747
+Source Data 3,Data 5,Use combined GDSC and CCLE,20,P22,0.938134177459031
+Source Data 3,Data 5,Use combined GDSC and CCLE,21,P23,0.942867463674344
+Source Data 3,Data 5,Use combined GDSC and CCLE,22,P24,0.927617105405562
+Source Data 3,Data 5,Use combined GDSC and CCLE,23,P25,0.928532566924449
+Source Data 3,Data 5,Use combined GDSC and CCLE,24,P26,0.935167631880693
+Source Data 3,Data 5,Use combined GDSC and CCLE,25,P27,0.930330690074525
+Source Data 3,Data 5,Use combined GDSC and CCLE,26,P28,0.934526264139254
+Source Data 3,Data 5,Use combined GDSC and CCLE,27,P29,0.93770236328361
+Source Data 3,Data 5,Use combined GDSC and CCLE,28,P30,0.935175030777387
+Source Data 3,Data 5,Use combined GDSC and CCLE,29,P31,0.936458711041895
+Source Data 3,Data 5,Use combined GDSC and CCLE,30,P32,0.928358339659643
+Source Data 3,Data 5,Use combined GDSC and CCLE,31,P33,0.938393802437439
+Source Data 3,Data 5,Use combined GDSC and CCLE,32,P34,0.938035054797229
+Source Data 3,Data 5,Use combined GDSC and CCLE,33,P35,0.927007100138383
+Source Data 3,Data 5,Use combined GDSC and CCLE,34,P36,0.934067301342912
+Source Data 3,Data 5,Use combined GDSC and CCLE,35,P37,0.934760844384606
+Source Data 3,Data 5,Use combined GDSC and CCLE,36,P38,0.932911007387917
+Source Data 3,Data 5,Use combined GDSC and CCLE,37,P39,0.934229989779453
+Source Data 3,Data 5,Use combined GDSC and CCLE,38,P40,0.934962961797033
+Source Data 3,Data 5,Use combined GDSC and CCLE,39,P41,0.945189636723652
+Source Data 3,Data 5,Use combined GDSC and CCLE,40,P42,0.944310048291278
+Source Data 3,Data 5,Use combined GDSC and CCLE,41,P43,0.943700102837478
+Source Data 3,Data 5,Use combined GDSC and CCLE,42,P44,0.938462453181128
+Source Data 3,Data 5,Use combined GDSC and CCLE,43,P45,0.937685912427276
+Source Data 3,Data 5,Use combined GDSC and CCLE,44,P46,0.933379284833032
+Source Data 3,Data 5,Use combined GDSC and CCLE,45,P47,0.929466254328436
+Source Data 3,Data 5,Use combined GDSC and CCLE,46,P48,0.948040908416207
+Source Data 3,Data 5,Use combined GDSC and CCLE,47,P49,0.941972648724257
+Source Data 3,Data 5,Use combined GDSC and CCLE,48,P50,0.948268451886037
+Source Data 3,Data 5,Use combined GDSC and CCLE,49,P51,0.927549291407586
+Source Data 3,Data 5,Use combined GDSC and CCLE,50,P52,0.93388549587168
+Source Data 3,Data 5,Use combined GDSC and CCLE,Mean,P53,0.9370518996172353
+Source Data 3,Data 5,Use combined GDSC and CCLE,SD,P54,0.00574139628997025
+Source Data 3,Data 6,Use GDSC only,1,Q3,0.528907232128186
+Source Data 3,Data 6,Use GDSC only,2,Q4,0.665162925018295
+Source Data 3,Data 6,Use GDSC only,3,Q5,0.486714293467744
+Source Data 3,Data 6,Use GDSC only,4,Q6,0.629307249954876
+Source Data 3,Data 6,Use GDSC only,5,Q7,0.549282899920478
+Source Data 3,Data 6,Use GDSC only,6,Q8,0.584772756731844
+Source Data 3,Data 6,Use GDSC only,7,Q9,0.595101513191594
+Source Data 3,Data 6,Use GDSC only,8,Q10,0.584372047718685
+Source Data 3,Data 6,Use GDSC only,9,Q11,0.734134715739512
+Source Data 3,Data 6,Use GDSC only,10,Q12,0.41963382391172
+Source Data 3,Data 6,Use GDSC only,11,Q13,0.498606736797095
+Source Data 3,Data 6,Use GDSC only,12,Q14,0.404103497855083
+Source Data 3,Data 6,Use GDSC only,13,Q15,0.530769289209451
+Source Data 3,Data 6,Use GDSC only,14,Q16,0.582267519551258
+Source Data 3,Data 6,Use GDSC only,15,Q17,0.549724287369417
+Source Data 3,Data 6,Use GDSC only,16,Q18,0.414492081692721
+Source Data 3,Data 6,Use GDSC only,17,Q19,0.618666274814396
+Source Data 3,Data 6,Use GDSC only,18,Q20,0.475406635916595
+Source Data 3,Data 6,Use GDSC only,19,Q21,0.602219400685262
+Source Data 3,Data 6,Use GDSC only,20,Q22,0.498301713252366
+Source Data 3,Data 6,Use GDSC only,21,Q23,0.505661042994648
+Source Data 3,Data 6,Use GDSC only,22,Q24,0.493914362366941
+Source Data 3,Data 6,Use GDSC only,23,Q25,0.547965917970819
+Source Data 3,Data 6,Use GDSC only,24,Q26,0.541067311916336
+Source Data 3,Data 6,Use GDSC only,25,Q27,0.489190143330221
+Source Data 3,Data 6,Use GDSC only,26,Q28,0.499426495635265
+Source Data 3,Data 6,Use GDSC only,27,Q29,0.571995452996227
+Source Data 3,Data 6,Use GDSC only,28,Q30,0.563910797086996
+Source Data 3,Data 6,Use GDSC only,29,Q31,0.448319631226731
+Source Data 3,Data 6,Use GDSC only,30,Q32,0.494317256100906
+Source Data 3,Data 6,Use GDSC only,31,Q33,0.399187845845669
+Source Data 3,Data 6,Use GDSC only,32,Q34,0.536107862352045
+Source Data 3,Data 6,Use GDSC only,33,Q35,0.533234868958023
+Source Data 3,Data 6,Use GDSC only,34,Q36,0.643356647599069
+Source Data 3,Data 6,Use GDSC only,35,Q37,0.513336155319317
+Source Data 3,Data 6,Use GDSC only,36,Q38,0.511300469180006
+Source Data 3,Data 6,Use GDSC only,37,Q39,0.628213598847066
+Source Data 3,Data 6,Use GDSC only,38,Q40,0.679462774347307
+Source Data 3,Data 6,Use GDSC only,39,Q41,0.509268106396228
+Source Data 3,Data 6,Use GDSC only,40,Q42,0.521686261713248
+Source Data 3,Data 6,Use GDSC only,41,Q43,0.43670376052413
+Source Data 3,Data 6,Use GDSC only,42,Q44,0.339371247926209
+Source Data 3,Data 6,Use GDSC only,43,Q45,0.412857658380355
+Source Data 3,Data 6,Use GDSC only,44,Q46,0.40481754435898
+Source Data 3,Data 6,Use GDSC only,45,Q47,0.644041393539038
+Source Data 3,Data 6,Use GDSC only,46,Q48,0.518182923411989
+Source Data 3,Data 6,Use GDSC only,47,Q49,0.602303489144266
+Source Data 3,Data 6,Use GDSC only,48,Q50,0.426440694730519
+Source Data 3,Data 6,Use GDSC only,49,Q51,0.662605719069018
+Source Data 3,Data 6,Use GDSC only,50,Q52,0.549685280677929
+Source Data 3,Data 6,Use GDSC only,Mean,Q53,0.5315975921774414
+Source Data 3,Data 6,Use GDSC only,SD,Q54,0.08307619732567571
+Source Data 3,Data 6,Use CCLE only,1,R3,0.449994730865279
+Source Data 3,Data 6,Use CCLE only,2,R4,0.517374998096687
+Source Data 3,Data 6,Use CCLE only,3,R5,0.574202925925566
+Source Data 3,Data 6,Use CCLE only,4,R6,0.47504032370304
+Source Data 3,Data 6,Use CCLE only,5,R7,0.538700377937604
+Source Data 3,Data 6,Use CCLE only,6,R8,0.606118229224045
+Source Data 3,Data 6,Use CCLE only,7,R9,0.542169246924921
+Source Data 3,Data 6,Use CCLE only,8,R10,0.539576747512098
+Source Data 3,Data 6,Use CCLE only,9,R11,0.514849224212775
+Source Data 3,Data 6,Use CCLE only,10,R12,0.583034478466608
+Source Data 3,Data 6,Use CCLE only,11,R13,0.520166974777796
+Source Data 3,Data 6,Use CCLE only,12,R14,0.622012190589737
+Source Data 3,Data 6,Use CCLE only,13,R15,0.569226969731509
+Source Data 3,Data 6,Use CCLE only,14,R16,0.551149143784378
+Source Data 3,Data 6,Use CCLE only,15,R17,0.572988956651326
+Source Data 3,Data 6,Use CCLE only,16,R18,0.556099927851048
+Source Data 3,Data 6,Use CCLE only,17,R19,0.604273053088186
+Source Data 3,Data 6,Use CCLE only,18,R20,0.57041283566062
+Source Data 3,Data 6,Use CCLE only,19,R21,0.663293263517015
+Source Data 3,Data 6,Use CCLE only,20,R22,0.613757522794425
+Source Data 3,Data 6,Use CCLE only,21,R23,0.523505259913446
+Source Data 3,Data 6,Use CCLE only,22,R24,0.551735658967293
+Source Data 3,Data 6,Use CCLE only,23,R25,0.488040793694868
+Source Data 3,Data 6,Use CCLE only,24,R26,0.49294338422339
+Source Data 3,Data 6,Use CCLE only,25,R27,0.527328506917631
+Source Data 3,Data 6,Use CCLE only,26,R28,0.553814305067353
+Source Data 3,Data 6,Use CCLE only,27,R29,0.565968538305947
+Source Data 3,Data 6,Use CCLE only,28,R30,0.638756448948916
+Source Data 3,Data 6,Use CCLE only,29,R31,0.539887107307336
+Source Data 3,Data 6,Use CCLE only,30,R32,0.529681428433867
+Source Data 3,Data 6,Use CCLE only,31,R33,0.568062764087244
+Source Data 3,Data 6,Use CCLE only,32,R34,0.608135635214414
+Source Data 3,Data 6,Use CCLE only,33,R35,0.531799082398631
+Source Data 3,Data 6,Use CCLE only,34,R36,0.530783660342675
+Source Data 3,Data 6,Use CCLE only,35,R37,0.485946059394845
+Source Data 3,Data 6,Use CCLE only,36,R38,0.519648100630125
+Source Data 3,Data 6,Use CCLE only,37,R39,0.563491346530914
+Source Data 3,Data 6,Use CCLE only,38,R40,0.609310410761053
+Source Data 3,Data 6,Use CCLE only,39,R41,0.624558653079929
+Source Data 3,Data 6,Use CCLE only,40,R42,0.546854586740158
+Source Data 3,Data 6,Use CCLE only,41,R43,0.461678105530051
+Source Data 3,Data 6,Use CCLE only,42,R44,0.559354121674658
+Source Data 3,Data 6,Use CCLE only,43,R45,0.596087689901327
+Source Data 3,Data 6,Use CCLE only,44,R46,0.555920437324259
+Source Data 3,Data 6,Use CCLE only,45,R47,0.52519204207174
+Source Data 3,Data 6,Use CCLE only,46,R48,0.587860164532706
+Source Data 3,Data 6,Use CCLE only,47,R49,0.552463932149998
+Source Data 3,Data 6,Use CCLE only,48,R50,0.574529807693796
+Source Data 3,Data 6,Use CCLE only,49,R51,0.503344733750026
+Source Data 3,Data 6,Use CCLE only,50,R52,0.614295910017912
+Source Data 3,Data 6,Use CCLE only,Mean,R53,0.5543084159384235
+Source Data 3,Data 6,Use CCLE only,SD,R54,0.045624698467154286
+Source Data 3,Data 6,Use combined GDSC and CCLE,1,S3,0.802977696445972
+Source Data 3,Data 6,Use combined GDSC and CCLE,2,S4,0.802361707784073
+Source Data 3,Data 6,Use combined GDSC and CCLE,3,S5,0.826547083574524
+Source Data 3,Data 6,Use combined GDSC and CCLE,4,S6,0.774847023317532
+Source Data 3,Data 6,Use combined GDSC and CCLE,5,S7,0.833637958614061
+Source Data 3,Data 6,Use combined GDSC and CCLE,6,S8,0.816064305296938
+Source Data 3,Data 6,Use combined GDSC and CCLE,7,S9,0.822251645078039
+Source Data 3,Data 6,Use combined GDSC and CCLE,8,S10,0.817911162607293
+Source Data 3,Data 6,Use combined GDSC and CCLE,9,S11,0.831669443013492
+Source Data 3,Data 6,Use combined GDSC and CCLE,10,S12,0.825517352933729
+Source Data 3,Data 6,Use combined GDSC and CCLE,11,S13,0.831016890379551
+Source Data 3,Data 6,Use combined GDSC and CCLE,12,S14,0.807581180816549
+Source Data 3,Data 6,Use combined GDSC and CCLE,13,S15,0.813425714757716
+Source Data 3,Data 6,Use combined GDSC and CCLE,14,S16,0.803209182906
+Source Data 3,Data 6,Use combined GDSC and CCLE,15,S17,0.802759775226518
+Source Data 3,Data 6,Use combined GDSC and CCLE,16,S18,0.829657049297534
+Source Data 3,Data 6,Use combined GDSC and CCLE,17,S19,0.794792752676627
+Source Data 3,Data 6,Use combined GDSC and CCLE,18,S20,0.786973855726581
+Source Data 3,Data 6,Use combined GDSC and CCLE,19,S21,0.792659255563765
+Source Data 3,Data 6,Use combined GDSC and CCLE,20,S22,0.791160183721894
+Source Data 3,Data 6,Use combined GDSC and CCLE,21,S23,0.802436932458676
+Source Data 3,Data 6,Use combined GDSC and CCLE,22,S24,0.78398242773128
+Source Data 3,Data 6,Use combined GDSC and CCLE,23,S25,0.800542606266789
+Source Data 3,Data 6,Use combined GDSC and CCLE,24,S26,0.815925104366143
+Source Data 3,Data 6,Use combined GDSC and CCLE,25,S27,0.80368967740904
+Source Data 3,Data 6,Use combined GDSC and CCLE,26,S28,0.80472761276453
+Source Data 3,Data 6,Use combined GDSC and CCLE,27,S29,0.839946900705399
+Source Data 3,Data 6,Use combined GDSC and CCLE,28,S30,0.810608645963681
+Source Data 3,Data 6,Use combined GDSC and CCLE,29,S31,0.807414329905761
+Source Data 3,Data 6,Use combined GDSC and CCLE,30,S32,0.790252956151126
+Source Data 3,Data 6,Use combined GDSC and CCLE,31,S33,0.798746553300137
+Source Data 3,Data 6,Use combined GDSC and CCLE,32,S34,0.799532424268311
+Source Data 3,Data 6,Use combined GDSC and CCLE,33,S35,0.798699633333072
+Source Data 3,Data 6,Use combined GDSC and CCLE,34,S36,0.870424574310063
+Source Data 3,Data 6,Use combined GDSC and CCLE,35,S37,0.806727048287384
+Source Data 3,Data 6,Use combined GDSC and CCLE,36,S38,0.794137079891274
+Source Data 3,Data 6,Use combined GDSC and CCLE,37,S39,0.782476024117898
+Source Data 3,Data 6,Use combined GDSC and CCLE,38,S40,0.820096157303346
+Source Data 3,Data 6,Use combined GDSC and CCLE,39,S41,0.819393665155552
+Source Data 3,Data 6,Use combined GDSC and CCLE,40,S42,0.792479045504864
+Source Data 3,Data 6,Use combined GDSC and CCLE,41,S43,0.790201469123473
+Source Data 3,Data 6,Use combined GDSC and CCLE,42,S44,0.831621657249621
+Source Data 3,Data 6,Use combined GDSC and CCLE,43,S45,0.791203090326052
+Source Data 3,Data 6,Use combined GDSC and CCLE,44,S46,0.799865590773202
+Source Data 3,Data 6,Use combined GDSC and CCLE,45,S47,0.822691942164174
+Source Data 3,Data 6,Use combined GDSC and CCLE,46,S48,0.836937884470708
+Source Data 3,Data 6,Use combined GDSC and CCLE,47,S49,0.803508396801749
+Source Data 3,Data 6,Use combined GDSC and CCLE,48,S50,0.828610149953309
+Source Data 3,Data 6,Use combined GDSC and CCLE,49,S51,0.843345191853133
+Source Data 3,Data 6,Use combined GDSC and CCLE,50,S52,0.849954634432811
+Source Data 3,Data 6,Use combined GDSC and CCLE,Mean,S53,0.8109440125216189
+Source Data 3,Data 6,Use combined GDSC and CCLE,SD,S54,0.019237332175026774
+Source Data 4,Data 1,Use AE,1,B3,0.554555230614777
+Source Data 4,Data 1,Use AE,2,B4,0.691886886323038
+Source Data 4,Data 1,Use AE,3,B5,0.745731399921606
+Source Data 4,Data 1,Use AE,4,B6,0.624254282385093
+Source Data 4,Data 1,Use AE,5,B7,0.621300944984314
+Source Data 4,Data 1,Use AE,6,B8,0.738889114862239
+Source Data 4,Data 1,Use AE,7,B9,0.620531246973524
+Source Data 4,Data 1,Use AE,8,B10,0.651351061642694
+Source Data 4,Data 1,Use AE,9,B11,0.608634691369159
+Source Data 4,Data 1,Use AE,10,B12,0.582582537646934
+Source Data 4,Data 1,Use AE,11,B13,0.636914413677086
+Source Data 4,Data 1,Use AE,12,B14,0.605818051408068
+Source Data 4,Data 1,Use AE,13,B15,0.677587351194576
+Source Data 4,Data 1,Use AE,14,B16,0.58324276648264
+Source Data 4,Data 1,Use AE,15,B17,0.637350314257015
+Source Data 4,Data 1,Use AE,16,B18,0.619149048550097
+Source Data 4,Data 1,Use AE,17,B19,0.698956605570469
+Source Data 4,Data 1,Use AE,18,B20,0.629898752728477
+Source Data 4,Data 1,Use AE,19,B21,0.671558832141838
+Source Data 4,Data 1,Use AE,20,B22,0.832266469951203
+Source Data 4,Data 1,Use AE,21,B23,0.617399753651225
+Source Data 4,Data 1,Use AE,22,B24,0.688256741482897
+Source Data 4,Data 1,Use AE,23,B25,0.848841735901177
+Source Data 4,Data 1,Use AE,24,B26,0.600755385690054
+Source Data 4,Data 1,Use AE,25,B27,0.640894920315669
+Source Data 4,Data 1,Use AE,26,B28,0.607426462294586
+Source Data 4,Data 1,Use AE,27,B29,0.574184063927417
+Source Data 4,Data 1,Use AE,28,B30,0.709328315873856
+Source Data 4,Data 1,Use AE,29,B31,0.542921231399725
+Source Data 4,Data 1,Use AE,30,B32,0.57445793265036
+Source Data 4,Data 1,Use AE,31,B33,0.670316582703467
+Source Data 4,Data 1,Use AE,32,B34,0.556954870495487
+Source Data 4,Data 1,Use AE,33,B35,0.602164648086271
+Source Data 4,Data 1,Use AE,34,B36,0.521854608377694
+Source Data 4,Data 1,Use AE,35,B37,0.632378691589591
+Source Data 4,Data 1,Use AE,36,B38,0.68460808420112
+Source Data 4,Data 1,Use AE,37,B39,0.557437998775704
+Source Data 4,Data 1,Use AE,38,B40,0.702930667469725
+Source Data 4,Data 1,Use AE,39,B41,0.690465320457117
+Source Data 4,Data 1,Use AE,40,B42,0.586571050625313
+Source Data 4,Data 1,Use AE,41,B43,0.599548125126403
+Source Data 4,Data 1,Use AE,42,B44,0.584956559811475
+Source Data 4,Data 1,Use AE,43,B45,0.719460534755241
+Source Data 4,Data 1,Use AE,44,B46,0.687269027573179
+Source Data 4,Data 1,Use AE,45,B47,0.634751240293415
+Source Data 4,Data 1,Use AE,46,B48,0.601179996159461
+Source Data 4,Data 1,Use AE,47,B49,0.637069847938914
+Source Data 4,Data 1,Use AE,48,B50,0.697881173824309
+Source Data 4,Data 1,Use AE,49,B51,0.671588472387568
+Source Data 4,Data 1,Use AE,50,B52,0.59127033781809
+Source Data 4,Data 1,Use AE,Mean,B53,0.6413516876868273
+Source Data 4,Data 1,Use AE,SD,B54,0.06616137914595255
+Source Data 4,Data 1,Use DAE,1,C3,0.805114696910018
+Source Data 4,Data 1,Use DAE,2,C4,0.874953048212166
+Source Data 4,Data 1,Use DAE,3,C5,0.949575863774411
+Source Data 4,Data 1,Use DAE,4,C6,0.88310199548144
+Source Data 4,Data 1,Use DAE,5,C7,0.922364518294147
+Source Data 4,Data 1,Use DAE,6,C8,0.90695048079532
+Source Data 4,Data 1,Use DAE,7,C9,0.90246432153698
+Source Data 4,Data 1,Use DAE,8,C10,0.880606530771652
+Source Data 4,Data 1,Use DAE,9,C11,0.95146431306997
+Source Data 4,Data 1,Use DAE,10,C12,0.876324266057422
+Source Data 4,Data 1,Use DAE,11,C13,0.918438955128684
+Source Data 4,Data 1,Use DAE,12,C14,0.832314397127397
+Source Data 4,Data 1,Use DAE,13,C15,0.93354760117786
+Source Data 4,Data 1,Use DAE,14,C16,0.860556230619188
+Source Data 4,Data 1,Use DAE,15,C17,0.88492113340562
+Source Data 4,Data 1,Use DAE,16,C18,0.895235249840172
+Source Data 4,Data 1,Use DAE,17,C19,0.909974550884834
+Source Data 4,Data 1,Use DAE,18,C20,0.833248001396604
+Source Data 4,Data 1,Use DAE,19,C21,0.900112090557693
+Source Data 4,Data 1,Use DAE,20,C22,0.872874178466761
+Source Data 4,Data 1,Use DAE,21,C23,0.861482651042299
+Source Data 4,Data 1,Use DAE,22,C24,0.918814890623812
+Source Data 4,Data 1,Use DAE,23,C25,0.903124956577509
+Source Data 4,Data 1,Use DAE,24,C26,0.92006744607403
+Source Data 4,Data 1,Use DAE,25,C27,0.944839953585798
+Source Data 4,Data 1,Use DAE,26,C28,0.917794939176765
+Source Data 4,Data 1,Use DAE,27,C29,0.842721233227468
+Source Data 4,Data 1,Use DAE,28,C30,0.858351884799552
+Source Data 4,Data 1,Use DAE,29,C31,0.887108952591338
+Source Data 4,Data 1,Use DAE,30,C32,0.91394954923888
+Source Data 4,Data 1,Use DAE,31,C33,0.87408859093012
+Source Data 4,Data 1,Use DAE,32,C34,0.908451959079961
+Source Data 4,Data 1,Use DAE,33,C35,0.83217912777211
+Source Data 4,Data 1,Use DAE,34,C36,0.898637957957694
+Source Data 4,Data 1,Use DAE,35,C37,0.85034297182162
+Source Data 4,Data 1,Use DAE,36,C38,0.875289338132386
+Source Data 4,Data 1,Use DAE,37,C39,0.9365455799235
+Source Data 4,Data 1,Use DAE,38,C40,0.840814071457523
+Source Data 4,Data 1,Use DAE,39,C41,0.850735833010196
+Source Data 4,Data 1,Use DAE,40,C42,0.937350543156483
+Source Data 4,Data 1,Use DAE,41,C43,0.877583140832229
+Source Data 4,Data 1,Use DAE,42,C44,0.819739638182034
+Source Data 4,Data 1,Use DAE,43,C45,0.880018631327581
+Source Data 4,Data 1,Use DAE,44,C46,0.872710616637616
+Source Data 4,Data 1,Use DAE,45,C47,0.926470835771636
+Source Data 4,Data 1,Use DAE,46,C48,0.878503619542514
+Source Data 4,Data 1,Use DAE,47,C49,0.948153504896326
+Source Data 4,Data 1,Use DAE,48,C50,0.841528629292213
+Source Data 4,Data 1,Use DAE,49,C51,0.923255735410979
+Source Data 4,Data 1,Use DAE,50,C52,0.830666996174294
+Source Data 4,Data 1,Use DAE,Mean,C53,0.8873093240350961
+Source Data 4,Data 1,Use DAE,SD,C54,0.03714196112549199
+Source Data 4,Data 1,Use DAE + cell type regularization,1,D3,0.880453452029401
+Source Data 4,Data 1,Use DAE + cell type regularization,2,D4,0.906875553062032
+Source Data 4,Data 1,Use DAE + cell type regularization,3,D5,0.886311942830341
+Source Data 4,Data 1,Use DAE + cell type regularization,4,D6,0.961866521245739
+Source Data 4,Data 1,Use DAE + cell type regularization,5,D7,0.908123781025903
+Source Data 4,Data 1,Use DAE + cell type regularization,6,D8,0.961897847638557
+Source Data 4,Data 1,Use DAE + cell type regularization,7,D9,0.941103851477926
+Source Data 4,Data 1,Use DAE + cell type regularization,8,D10,0.925955743768261
+Source Data 4,Data 1,Use DAE + cell type regularization,9,D11,0.923362124837815
+Source Data 4,Data 1,Use DAE + cell type regularization,10,D12,0.946955296875754
+Source Data 4,Data 1,Use DAE + cell type regularization,11,D13,0.936411091644683
+Source Data 4,Data 1,Use DAE + cell type regularization,12,D14,0.940535213144986
+Source Data 4,Data 1,Use DAE + cell type regularization,13,D15,0.948654508371638
+Source Data 4,Data 1,Use DAE + cell type regularization,14,D16,0.94728325232015
+Source Data 4,Data 1,Use DAE + cell type regularization,15,D17,0.925281963234082
+Source Data 4,Data 1,Use DAE + cell type regularization,16,D18,0.87343353325774
+Source Data 4,Data 1,Use DAE + cell type regularization,17,D19,0.913796274550323
+Source Data 4,Data 1,Use DAE + cell type regularization,18,D20,0.932394138285858
+Source Data 4,Data 1,Use DAE + cell type regularization,19,D21,0.92738981461916
+Source Data 4,Data 1,Use DAE + cell type regularization,20,D22,0.931322016473574
+Source Data 4,Data 1,Use DAE + cell type regularization,21,D23,0.93447182531711
+Source Data 4,Data 1,Use DAE + cell type regularization,22,D24,0.940483723386688
+Source Data 4,Data 1,Use DAE + cell type regularization,23,D25,0.902127622834724
+Source Data 4,Data 1,Use DAE + cell type regularization,24,D26,0.945547205084648
+Source Data 4,Data 1,Use DAE + cell type regularization,25,D27,0.923734837650938
+Source Data 4,Data 1,Use DAE + cell type regularization,26,D28,0.869565530170272
+Source Data 4,Data 1,Use DAE + cell type regularization,27,D29,0.934260779724796
+Source Data 4,Data 1,Use DAE + cell type regularization,28,D30,0.918155260299976
+Source Data 4,Data 1,Use DAE + cell type regularization,29,D31,0.945462408673413
+Source Data 4,Data 1,Use DAE + cell type regularization,30,D32,0.975236256258767
+Source Data 4,Data 1,Use DAE + cell type regularization,31,D33,0.933375977583485
+Source Data 4,Data 1,Use DAE + cell type regularization,32,D34,0.908127308047356
+Source Data 4,Data 1,Use DAE + cell type regularization,33,D35,0.909929794543985
+Source Data 4,Data 1,Use DAE + cell type regularization,34,D36,0.906045958909995
+Source Data 4,Data 1,Use DAE + cell type regularization,35,D37,0.914126949472538
+Source Data 4,Data 1,Use DAE + cell type regularization,36,D38,0.895439690004882
+Source Data 4,Data 1,Use DAE + cell type regularization,37,D39,0.927062188965417
+Source Data 4,Data 1,Use DAE + cell type regularization,38,D40,0.973255681393053
+Source Data 4,Data 1,Use DAE + cell type regularization,39,D41,0.918334677055674
+Source Data 4,Data 1,Use DAE + cell type regularization,40,D42,0.886582139711572
+Source Data 4,Data 1,Use DAE + cell type regularization,41,D43,0.909103609269128
+Source Data 4,Data 1,Use DAE + cell type regularization,42,D44,0.886324175199817
+Source Data 4,Data 1,Use DAE + cell type regularization,43,D45,0.960767265170651
+Source Data 4,Data 1,Use DAE + cell type regularization,44,D46,0.915393750482856
+Source Data 4,Data 1,Use DAE + cell type regularization,45,D47,0.890538368000884
+Source Data 4,Data 1,Use DAE + cell type regularization,46,D48,0.953344826148052
+Source Data 4,Data 1,Use DAE + cell type regularization,47,D49,0.938316124120037
+Source Data 4,Data 1,Use DAE + cell type regularization,48,D50,0.919902597718526
+Source Data 4,Data 1,Use DAE + cell type regularization,49,D51,0.839208921516597
+Source Data 4,Data 1,Use DAE + cell type regularization,50,D52,0.911677208933784
+Source Data 4,Data 1,Use DAE + cell type regularization,Mean,D53,0.922106211646871
+Source Data 4,Data 1,Use DAE + cell type regularization,SD,D54,0.027392295276074653
+Source Data 4,Data2,Use AE,1,E3,0.708599645596431
+Source Data 4,Data2,Use AE,2,E4,0.714454190027672
+Source Data 4,Data2,Use AE,3,E5,0.677723867754334
+Source Data 4,Data2,Use AE,4,E6,0.727088207973336
+Source Data 4,Data2,Use AE,5,E7,0.713779403564071
+Source Data 4,Data2,Use AE,6,E8,0.795316122241309
+Source Data 4,Data2,Use AE,7,E9,0.685014759464119
+Source Data 4,Data2,Use AE,8,E10,0.796560157581269
+Source Data 4,Data2,Use AE,9,E11,0.722554682920932
+Source Data 4,Data2,Use AE,10,E12,0.751004242394736
+Source Data 4,Data2,Use AE,11,E13,0.800995094334953
+Source Data 4,Data2,Use AE,12,E14,0.694242946549636
+Source Data 4,Data2,Use AE,13,E15,0.710351596402186
+Source Data 4,Data2,Use AE,14,E16,0.703726725560698
+Source Data 4,Data2,Use AE,15,E17,0.767397936916121
+Source Data 4,Data2,Use AE,16,E18,0.738729753936392
+Source Data 4,Data2,Use AE,17,E19,0.696365940773631
+Source Data 4,Data2,Use AE,18,E20,0.764202747910785
+Source Data 4,Data2,Use AE,19,E21,0.729121132921515
+Source Data 4,Data2,Use AE,20,E22,0.686884359934231
+Source Data 4,Data2,Use AE,21,E23,0.750982129739585
+Source Data 4,Data2,Use AE,22,E24,0.662683423980504
+Source Data 4,Data2,Use AE,23,E25,0.757587559314353
+Source Data 4,Data2,Use AE,24,E26,0.702717579684762
+Source Data 4,Data2,Use AE,25,E27,0.725842890693208
+Source Data 4,Data2,Use AE,26,E28,0.738096100291663
+Source Data 4,Data2,Use AE,27,E29,0.82428253516401
+Source Data 4,Data2,Use AE,28,E30,0.669161151517009
+Source Data 4,Data2,Use AE,29,E31,0.613114863546651
+Source Data 4,Data2,Use AE,30,E32,0.823302207801276
+Source Data 4,Data2,Use AE,31,E33,0.69704641948283
+Source Data 4,Data2,Use AE,32,E34,0.776418878948213
+Source Data 4,Data2,Use AE,33,E35,0.743647278465604
+Source Data 4,Data2,Use AE,34,E36,0.759526527293293
+Source Data 4,Data2,Use AE,35,E37,0.702796916135867
+Source Data 4,Data2,Use AE,36,E38,0.724921956163513
+Source Data 4,Data2,Use AE,37,E39,0.769059534704053
+Source Data 4,Data2,Use AE,38,E40,0.686511092046088
+Source Data 4,Data2,Use AE,39,E41,0.66202797738225
+Source Data 4,Data2,Use AE,40,E42,0.666172703447612
+Source Data 4,Data2,Use AE,41,E43,0.745458223129378
+Source Data 4,Data2,Use AE,42,E44,0.66603124796573
+Source Data 4,Data2,Use AE,43,E45,0.740780813838229
+Source Data 4,Data2,Use AE,44,E46,0.795167249573069
+Source Data 4,Data2,Use AE,45,E47,0.695211923069543
+Source Data 4,Data2,Use AE,46,E48,0.808638657323648
+Source Data 4,Data2,Use AE,47,E49,0.667947612797189
+Source Data 4,Data2,Use AE,48,E50,0.721605909335415
+Source Data 4,Data2,Use AE,49,E51,0.863143887770924
+Source Data 4,Data2,Use AE,50,E52,0.819797217006496
+Source Data 4,Data2,Use AE,Mean,E53,0.7312759196474066
+Source Data 4,Data2,Use AE,SD,E54,0.05145167859204852
+Source Data 4,Data2,Use DAE,1,F3,0.851218394824882
+Source Data 4,Data2,Use DAE,2,F4,0.889059035760171
+Source Data 4,Data2,Use DAE,3,F5,0.852250990734461
+Source Data 4,Data2,Use DAE,4,F6,0.876052165467159
+Source Data 4,Data2,Use DAE,5,F7,0.808533545032301
+Source Data 4,Data2,Use DAE,6,F8,0.839654442102609
+Source Data 4,Data2,Use DAE,7,F9,0.8061424049965
+Source Data 4,Data2,Use DAE,8,F10,0.890039652835136
+Source Data 4,Data2,Use DAE,9,F11,0.885148805068559
+Source Data 4,Data2,Use DAE,10,F12,0.841021978806557
+Source Data 4,Data2,Use DAE,11,F13,0.911729781826542
+Source Data 4,Data2,Use DAE,12,F14,0.796367625377502
+Source Data 4,Data2,Use DAE,13,F15,0.865635971092335
+Source Data 4,Data2,Use DAE,14,F16,0.833213324308038
+Source Data 4,Data2,Use DAE,15,F17,0.892687706371907
+Source Data 4,Data2,Use DAE,16,F18,0.923399375242569
+Source Data 4,Data2,Use DAE,17,F19,0.874144377031725
+Source Data 4,Data2,Use DAE,18,F20,0.919659259860712
+Source Data 4,Data2,Use DAE,19,F21,0.83250598302035
+Source Data 4,Data2,Use DAE,20,F22,0.809683799611639
+Source Data 4,Data2,Use DAE,21,F23,0.903299437945402
+Source Data 4,Data2,Use DAE,22,F24,0.833084271550559
+Source Data 4,Data2,Use DAE,23,F25,0.904107690366778
+Source Data 4,Data2,Use DAE,24,F26,0.850953451240016
+Source Data 4,Data2,Use DAE,25,F27,0.854425329635847
+Source Data 4,Data2,Use DAE,26,F28,0.805656332415269
+Source Data 4,Data2,Use DAE,27,F29,0.891110193677229
+Source Data 4,Data2,Use DAE,28,F30,0.915953572296508
+Source Data 4,Data2,Use DAE,29,F31,0.859513898094729
+Source Data 4,Data2,Use DAE,30,F32,0.879824093851867
+Source Data 4,Data2,Use DAE,31,F33,0.867332978152734
+Source Data 4,Data2,Use DAE,32,F34,0.873032948762515
+Source Data 4,Data2,Use DAE,33,F35,0.893669477295965
+Source Data 4,Data2,Use DAE,34,F36,0.856864578598981
+Source Data 4,Data2,Use DAE,35,F37,0.803920951031943
+Source Data 4,Data2,Use DAE,36,F38,0.864359599251527
+Source Data 4,Data2,Use DAE,37,F39,0.861413191706416
+Source Data 4,Data2,Use DAE,38,F40,0.857499989376511
+Source Data 4,Data2,Use DAE,39,F41,0.804980230822605
+Source Data 4,Data2,Use DAE,40,F42,0.919389330083745
+Source Data 4,Data2,Use DAE,41,F43,0.855816368620698
+Source Data 4,Data2,Use DAE,42,F44,0.836056238081451
+Source Data 4,Data2,Use DAE,43,F45,0.845042199882593
+Source Data 4,Data2,Use DAE,44,F46,0.857968780626261
+Source Data 4,Data2,Use DAE,45,F47,0.887613277456989
+Source Data 4,Data2,Use DAE,46,F48,0.907165341862083
+Source Data 4,Data2,Use DAE,47,F49,0.848224009602221
+Source Data 4,Data2,Use DAE,48,F50,0.852940819768413
+Source Data 4,Data2,Use DAE,49,F51,0.872559719016017
+Source Data 4,Data2,Use DAE,50,F52,0.822265306325484
+Source Data 4,Data2,Use DAE,Mean,F53,0.8616838445354205
+Source Data 4,Data2,Use DAE,SD,F54,0.033863638916497484
+Source Data 4,Data2,Use DAE + cell type regularization,1,G3,0.870037233480767
+Source Data 4,Data2,Use DAE + cell type regularization,2,G4,0.856963186551213
+Source Data 4,Data2,Use DAE + cell type regularization,3,G5,0.880542340238976
+Source Data 4,Data2,Use DAE + cell type regularization,4,G6,0.800606057889941
+Source Data 4,Data2,Use DAE + cell type regularization,5,G7,0.864377304188236
+Source Data 4,Data2,Use DAE + cell type regularization,6,G8,0.807084150382602
+Source Data 4,Data2,Use DAE + cell type regularization,7,G9,0.891295666585906
+Source Data 4,Data2,Use DAE + cell type regularization,8,G10,0.840094444025591
+Source Data 4,Data2,Use DAE + cell type regularization,9,G11,0.873133682238688
+Source Data 4,Data2,Use DAE + cell type regularization,10,G12,0.883897322846565
+Source Data 4,Data2,Use DAE + cell type regularization,11,G13,0.793523386995607
+Source Data 4,Data2,Use DAE + cell type regularization,12,G14,0.839695451694666
+Source Data 4,Data2,Use DAE + cell type regularization,13,G15,0.886306869010666
+Source Data 4,Data2,Use DAE + cell type regularization,14,G16,0.929890082966903
+Source Data 4,Data2,Use DAE + cell type regularization,15,G17,0.901407301853541
+Source Data 4,Data2,Use DAE + cell type regularization,16,G18,0.82315472790677
+Source Data 4,Data2,Use DAE + cell type regularization,17,G19,0.876693722707719
+Source Data 4,Data2,Use DAE + cell type regularization,18,G20,0.899216516072251
+Source Data 4,Data2,Use DAE + cell type regularization,19,G21,0.802193952244959
+Source Data 4,Data2,Use DAE + cell type regularization,20,G22,0.90485381238636
+Source Data 4,Data2,Use DAE + cell type regularization,21,G23,0.837071305532171
+Source Data 4,Data2,Use DAE + cell type regularization,22,G24,0.84652421203857
+Source Data 4,Data2,Use DAE + cell type regularization,23,G25,0.84486766030665
+Source Data 4,Data2,Use DAE + cell type regularization,24,G26,0.854762110179743
+Source Data 4,Data2,Use DAE + cell type regularization,25,G27,0.845764035669815
+Source Data 4,Data2,Use DAE + cell type regularization,26,G28,0.86416355354243
+Source Data 4,Data2,Use DAE + cell type regularization,27,G29,0.866116445218202
+Source Data 4,Data2,Use DAE + cell type regularization,28,G30,0.860432077915077
+Source Data 4,Data2,Use DAE + cell type regularization,29,G31,0.874229320886549
+Source Data 4,Data2,Use DAE + cell type regularization,30,G32,0.873734462988809
+Source Data 4,Data2,Use DAE + cell type regularization,31,G33,0.863765589028707
+Source Data 4,Data2,Use DAE + cell type regularization,32,G34,0.8630852878287
+Source Data 4,Data2,Use DAE + cell type regularization,33,G35,0.857433716072084
+Source Data 4,Data2,Use DAE + cell type regularization,34,G36,0.884180486355185
+Source Data 4,Data2,Use DAE + cell type regularization,35,G37,0.86291622522919
+Source Data 4,Data2,Use DAE + cell type regularization,36,G38,0.855250278038803
+Source Data 4,Data2,Use DAE + cell type regularization,37,G39,0.881951615508275
+Source Data 4,Data2,Use DAE + cell type regularization,38,G40,0.837301862056304
+Source Data 4,Data2,Use DAE + cell type regularization,39,G41,0.804560432408931
+Source Data 4,Data2,Use DAE + cell type regularization,40,G42,0.870906569766062
+Source Data 4,Data2,Use DAE + cell type regularization,41,G43,0.916334006040175
+Source Data 4,Data2,Use DAE + cell type regularization,42,G44,0.862527068752368
+Source Data 4,Data2,Use DAE + cell type regularization,43,G45,0.890411081488077
+Source Data 4,Data2,Use DAE + cell type regularization,44,G46,0.906422154263373
+Source Data 4,Data2,Use DAE + cell type regularization,45,G47,0.896839463049892
+Source Data 4,Data2,Use DAE + cell type regularization,46,G48,0.854099351699413
+Source Data 4,Data2,Use DAE + cell type regularization,47,G49,0.884306116875274
+Source Data 4,Data2,Use DAE + cell type regularization,48,G50,0.886316284295888
+Source Data 4,Data2,Use DAE + cell type regularization,49,G51,0.866315999585565
+Source Data 4,Data2,Use DAE + cell type regularization,50,G52,0.886538633030767
+Source Data 4,Data2,Use DAE + cell type regularization,Mean,G53,0.8644818923583796
+Source Data 4,Data2,Use DAE + cell type regularization,SD,G54,0.029923658514524828
+Source Data 4,Data3,Use AE,1,H3,0.511638856720905
+Source Data 4,Data3,Use AE,2,H4,0.456704609089667
+Source Data 4,Data3,Use AE,3,H5,0.674084725253425
+Source Data 4,Data3,Use AE,4,H6,0.3806074188546
+Source Data 4,Data3,Use AE,5,H7,0.513229123101062
+Source Data 4,Data3,Use AE,6,H8,0.512881935855874
+Source Data 4,Data3,Use AE,7,H9,0.568979205847744
+Source Data 4,Data3,Use AE,8,H10,0.422247697704788
+Source Data 4,Data3,Use AE,9,H11,0.505417705694713
+Source Data 4,Data3,Use AE,10,H12,0.44294305325181
+Source Data 4,Data3,Use AE,11,H13,0.4751969023588
+Source Data 4,Data3,Use AE,12,H14,0.557286543239427
+Source Data 4,Data3,Use AE,13,H15,0.387632515186605
+Source Data 4,Data3,Use AE,14,H16,0.651491637121642
+Source Data 4,Data3,Use AE,15,H17,0.424381980871612
+Source Data 4,Data3,Use AE,16,H18,0.444771775626054
+Source Data 4,Data3,Use AE,17,H19,0.416974389442053
+Source Data 4,Data3,Use AE,18,H20,0.544278907606084
+Source Data 4,Data3,Use AE,19,H21,0.619942651551092
+Source Data 4,Data3,Use AE,20,H22,0.465130027205641
+Source Data 4,Data3,Use AE,21,H23,0.440999664317412
+Source Data 4,Data3,Use AE,22,H24,0.472903951502116
+Source Data 4,Data3,Use AE,23,H25,0.461925933561462
+Source Data 4,Data3,Use AE,24,H26,0.495465754167094
+Source Data 4,Data3,Use AE,25,H27,0.412203061339647
+Source Data 4,Data3,Use AE,26,H28,0.665542466032175
+Source Data 4,Data3,Use AE,27,H29,0.485330708892714
+Source Data 4,Data3,Use AE,28,H30,0.423132877803277
+Source Data 4,Data3,Use AE,29,H31,0.50385663771527
+Source Data 4,Data3,Use AE,30,H32,0.512808544150769
+Source Data 4,Data3,Use AE,31,H33,0.574721414976062
+Source Data 4,Data3,Use AE,32,H34,0.41822618004776
+Source Data 4,Data3,Use AE,33,H35,0.374314146219537
+Source Data 4,Data3,Use AE,34,H36,0.486102141145757
+Source Data 4,Data3,Use AE,35,H37,0.357735338857991
+Source Data 4,Data3,Use AE,36,H38,0.459948211743722
+Source Data 4,Data3,Use AE,37,H39,0.387876218513457
+Source Data 4,Data3,Use AE,38,H40,0.449359218645616
+Source Data 4,Data3,Use AE,39,H41,0.437212376977247
+Source Data 4,Data3,Use AE,40,H42,0.398427846118431
+Source Data 4,Data3,Use AE,41,H43,0.452066380726849
+Source Data 4,Data3,Use AE,42,H44,0.582633899508913
+Source Data 4,Data3,Use AE,43,H45,0.560071055981026
+Source Data 4,Data3,Use AE,44,H46,0.508098367411419
+Source Data 4,Data3,Use AE,45,H47,0.432040808855559
+Source Data 4,Data3,Use AE,46,H48,0.547101703919384
+Source Data 4,Data3,Use AE,47,H49,0.43857068379101
+Source Data 4,Data3,Use AE,48,H50,0.519833823135536
+Source Data 4,Data3,Use AE,49,H51,0.429200624055304
+Source Data 4,Data3,Use AE,50,H52,0.484623073434839
+Source Data 4,Data3,Use AE,Mean,H53,0.482963095502619
+Source Data 4,Data3,Use AE,SD,H54,0.07413998631924548
+Source Data 4,Data3,Use DAE,1,I3,0.610643540543449
+Source Data 4,Data3,Use DAE,2,I4,0.587368631422473
+Source Data 4,Data3,Use DAE,3,I5,0.629894223370209
+Source Data 4,Data3,Use DAE,4,I6,0.585112769938359
+Source Data 4,Data3,Use DAE,5,I7,0.567980204386184
+Source Data 4,Data3,Use DAE,6,I8,0.520193656132178
+Source Data 4,Data3,Use DAE,7,I9,0.59680132790149
+Source Data 4,Data3,Use DAE,8,I10,0.545431234608691
+Source Data 4,Data3,Use DAE,9,I11,0.707627358072684
+Source Data 4,Data3,Use DAE,10,I12,0.600271982144865
+Source Data 4,Data3,Use DAE,11,I13,0.55024362681992
+Source Data 4,Data3,Use DAE,12,I14,0.606710178506832
+Source Data 4,Data3,Use DAE,13,I15,0.579737347456108
+Source Data 4,Data3,Use DAE,14,I16,0.669522803310366
+Source Data 4,Data3,Use DAE,15,I17,0.562899168171179
+Source Data 4,Data3,Use DAE,16,I18,0.598652967782363
+Source Data 4,Data3,Use DAE,17,I19,0.605945142060059
+Source Data 4,Data3,Use DAE,18,I20,0.615438314805134
+Source Data 4,Data3,Use DAE,19,I21,0.582989165180681
+Source Data 4,Data3,Use DAE,20,I22,0.550226858443085
+Source Data 4,Data3,Use DAE,21,I23,0.568586369699796
+Source Data 4,Data3,Use DAE,22,I24,0.56421413816263
+Source Data 4,Data3,Use DAE,23,I25,0.590363460247966
+Source Data 4,Data3,Use DAE,24,I26,0.537847441206568
+Source Data 4,Data3,Use DAE,25,I27,0.53575498042158
+Source Data 4,Data3,Use DAE,26,I28,0.589788041594526
+Source Data 4,Data3,Use DAE,27,I29,0.568449542720649
+Source Data 4,Data3,Use DAE,28,I30,0.606240851624207
+Source Data 4,Data3,Use DAE,29,I31,0.584308896262168
+Source Data 4,Data3,Use DAE,30,I32,0.482511006744234
+Source Data 4,Data3,Use DAE,31,I33,0.578170764187063
+Source Data 4,Data3,Use DAE,32,I34,0.595825856653565
+Source Data 4,Data3,Use DAE,33,I35,0.568773351378414
+Source Data 4,Data3,Use DAE,34,I36,0.555864280283855
+Source Data 4,Data3,Use DAE,35,I37,0.522435911002213
+Source Data 4,Data3,Use DAE,36,I38,0.62369806715672
+Source Data 4,Data3,Use DAE,37,I39,0.593135148241948
+Source Data 4,Data3,Use DAE,38,I40,0.538180789164856
+Source Data 4,Data3,Use DAE,39,I41,0.626539742875892
+Source Data 4,Data3,Use DAE,40,I42,0.588692003210007
+Source Data 4,Data3,Use DAE,41,I43,0.645723044068898
+Source Data 4,Data3,Use DAE,42,I44,0.644019250730634
+Source Data 4,Data3,Use DAE,43,I45,0.561201376296318
+Source Data 4,Data3,Use DAE,44,I46,0.644865105278016
+Source Data 4,Data3,Use DAE,45,I47,0.608456341796376
+Source Data 4,Data3,Use DAE,46,I48,0.636608292406539
+Source Data 4,Data3,Use DAE,47,I49,0.621054965099296
+Source Data 4,Data3,Use DAE,48,I50,0.593707693968185
+Source Data 4,Data3,Use DAE,49,I51,0.645178343841334
+Source Data 4,Data3,Use DAE,50,I52,0.559770306459527
+Source Data 4,Data3,Use DAE,Mean,I53,0.5890731172768057
+Source Data 4,Data3,Use DAE,SD,I54,0.040719357561480325
+Source Data 4,Data3,Use DAE + cell type regularization,1,J3,0.852416038119386
+Source Data 4,Data3,Use DAE + cell type regularization,2,J4,0.71894110310244
+Source Data 4,Data3,Use DAE + cell type regularization,3,J5,0.781306852666663
+Source Data 4,Data3,Use DAE + cell type regularization,4,J6,0.773523823578518
+Source Data 4,Data3,Use DAE + cell type regularization,5,J7,0.775260520426145
+Source Data 4,Data3,Use DAE + cell type regularization,6,J8,0.84603375174785
+Source Data 4,Data3,Use DAE + cell type regularization,7,J9,0.716064790786506
+Source Data 4,Data3,Use DAE + cell type regularization,8,J10,0.859961120922532
+Source Data 4,Data3,Use DAE + cell type regularization,9,J11,0.664872630157562
+Source Data 4,Data3,Use DAE + cell type regularization,10,J12,0.784368220204228
+Source Data 4,Data3,Use DAE + cell type regularization,11,J13,0.843164307979036
+Source Data 4,Data3,Use DAE + cell type regularization,12,J14,0.782956628301991
+Source Data 4,Data3,Use DAE + cell type regularization,13,J15,0.723950403045923
+Source Data 4,Data3,Use DAE + cell type regularization,14,J16,0.774162170101235
+Source Data 4,Data3,Use DAE + cell type regularization,15,J17,0.803124077347015
+Source Data 4,Data3,Use DAE + cell type regularization,16,J18,0.799096353901055
+Source Data 4,Data3,Use DAE + cell type regularization,17,J19,0.70373570403324
+Source Data 4,Data3,Use DAE + cell type regularization,18,J20,0.755106704007994
+Source Data 4,Data3,Use DAE + cell type regularization,19,J21,0.824400121116646
+Source Data 4,Data3,Use DAE + cell type regularization,20,J22,0.725614733119232
+Source Data 4,Data3,Use DAE + cell type regularization,21,J23,0.768442901557533
+Source Data 4,Data3,Use DAE + cell type regularization,22,J24,0.769260876872863
+Source Data 4,Data3,Use DAE + cell type regularization,23,J25,0.75358164576276
+Source Data 4,Data3,Use DAE + cell type regularization,24,J26,0.808344517555587
+Source Data 4,Data3,Use DAE + cell type regularization,25,J27,0.785395326596789
+Source Data 4,Data3,Use DAE + cell type regularization,26,J28,0.725518752027949
+Source Data 4,Data3,Use DAE + cell type regularization,27,J29,0.773102858740159
+Source Data 4,Data3,Use DAE + cell type regularization,28,J30,0.756641047506496
+Source Data 4,Data3,Use DAE + cell type regularization,29,J31,0.822623743945476
+Source Data 4,Data3,Use DAE + cell type regularization,30,J32,0.627215207245554
+Source Data 4,Data3,Use DAE + cell type regularization,31,J33,0.753240400379492
+Source Data 4,Data3,Use DAE + cell type regularization,32,J34,0.781255775747995
+Source Data 4,Data3,Use DAE + cell type regularization,33,J35,0.851165990293637
+Source Data 4,Data3,Use DAE + cell type regularization,34,J36,0.698969119163398
+Source Data 4,Data3,Use DAE + cell type regularization,35,J37,0.819614583359438
+Source Data 4,Data3,Use DAE + cell type regularization,36,J38,0.814291497283996
+Source Data 4,Data3,Use DAE + cell type regularization,37,J39,0.709568378650153
+Source Data 4,Data3,Use DAE + cell type regularization,38,J40,0.729394239739441
+Source Data 4,Data3,Use DAE + cell type regularization,39,J41,0.691497914961001
+Source Data 4,Data3,Use DAE + cell type regularization,40,J42,0.750267196487218
+Source Data 4,Data3,Use DAE + cell type regularization,41,J43,0.752671001560609
+Source Data 4,Data3,Use DAE + cell type regularization,42,J44,0.740655844789451
+Source Data 4,Data3,Use DAE + cell type regularization,43,J45,0.817989171488763
+Source Data 4,Data3,Use DAE + cell type regularization,44,J46,0.666815159081797
+Source Data 4,Data3,Use DAE + cell type regularization,45,J47,0.85608301722503
+Source Data 4,Data3,Use DAE + cell type regularization,46,J48,0.721699153836755
+Source Data 4,Data3,Use DAE + cell type regularization,47,J49,0.750415257814971
+Source Data 4,Data3,Use DAE + cell type regularization,48,J50,0.706732738814031
+Source Data 4,Data3,Use DAE + cell type regularization,49,J51,0.764991825970863
+Source Data 4,Data3,Use DAE + cell type regularization,50,J52,0.783844209932386
+Source Data 4,Data3,Use DAE + cell type regularization,Mean,J53,0.7651869881811356
+Source Data 4,Data3,Use DAE + cell type regularization,SD,J54,0.05285323970970431
+Source Data 4,Data4,Use AE,1,K3,0.564565224640565
+Source Data 4,Data4,Use AE,2,K4,0.695682505161832
+Source Data 4,Data4,Use AE,3,K5,0.591415417180461
+Source Data 4,Data4,Use AE,4,K6,0.626517182798357
+Source Data 4,Data4,Use AE,5,K7,0.464071273699003
+Source Data 4,Data4,Use AE,6,K8,0.491601790951087
+Source Data 4,Data4,Use AE,7,K9,0.571005215394391
+Source Data 4,Data4,Use AE,8,K10,0.688373858500748
+Source Data 4,Data4,Use AE,9,K11,0.641279168011507
+Source Data 4,Data4,Use AE,10,K12,0.489286802286305
+Source Data 4,Data4,Use AE,11,K13,0.531967015986132
+Source Data 4,Data4,Use AE,12,K14,0.505878315807585
+Source Data 4,Data4,Use AE,13,K15,0.715899219027907
+Source Data 4,Data4,Use AE,14,K16,0.576532989806983
+Source Data 4,Data4,Use AE,15,K17,0.512054106788038
+Source Data 4,Data4,Use AE,16,K18,0.642176559338485
+Source Data 4,Data4,Use AE,17,K19,0.600836476690298
+Source Data 4,Data4,Use AE,18,K20,0.633465941542952
+Source Data 4,Data4,Use AE,19,K21,0.559447435609706
+Source Data 4,Data4,Use AE,20,K22,0.570424372631118
+Source Data 4,Data4,Use AE,21,K23,0.587741700864741
+Source Data 4,Data4,Use AE,22,K24,0.570411435239152
+Source Data 4,Data4,Use AE,23,K25,0.610308933018311
+Source Data 4,Data4,Use AE,24,K26,0.670821022210669
+Source Data 4,Data4,Use AE,25,K27,0.581071459529914
+Source Data 4,Data4,Use AE,26,K28,0.561186296986735
+Source Data 4,Data4,Use AE,27,K29,0.498286387070737
+Source Data 4,Data4,Use AE,28,K30,0.617714110396605
+Source Data 4,Data4,Use AE,29,K31,0.606345491776866
+Source Data 4,Data4,Use AE,30,K32,0.559515548959063
+Source Data 4,Data4,Use AE,31,K33,0.501163768544241
+Source Data 4,Data4,Use AE,32,K34,0.573291784524611
+Source Data 4,Data4,Use AE,33,K35,0.64145605401254
+Source Data 4,Data4,Use AE,34,K36,0.436233685298811
+Source Data 4,Data4,Use AE,35,K37,0.520735462797364
+Source Data 4,Data4,Use AE,36,K38,0.588980344174243
+Source Data 4,Data4,Use AE,37,K39,0.584567593504856
+Source Data 4,Data4,Use AE,38,K40,0.510350972779067
+Source Data 4,Data4,Use AE,39,K41,0.638170322338393
+Source Data 4,Data4,Use AE,40,K42,0.661326804256709
+Source Data 4,Data4,Use AE,41,K43,0.65051914651178
+Source Data 4,Data4,Use AE,42,K44,0.495176075131589
+Source Data 4,Data4,Use AE,43,K45,0.663565944054783
+Source Data 4,Data4,Use AE,44,K46,0.631139022363211
+Source Data 4,Data4,Use AE,45,K47,0.549356045408938
+Source Data 4,Data4,Use AE,46,K48,0.650926891325009
+Source Data 4,Data4,Use AE,47,K49,0.652973811659659
+Source Data 4,Data4,Use AE,48,K50,0.528032681755724
+Source Data 4,Data4,Use AE,49,K51,0.526254463270022
+Source Data 4,Data4,Use AE,50,K52,0.646725961221797
+Source Data 4,Data4,Use AE,Mean,K53,0.5837366018567921
+Source Data 4,Data4,Use AE,SD,K54,0.06480895177240172
+Source Data 4,Data4,Use DAE,1,L3,0.649410892280731
+Source Data 4,Data4,Use DAE,2,L4,0.587458746784745
+Source Data 4,Data4,Use DAE,3,L5,0.737059615291243
+Source Data 4,Data4,Use DAE,4,L6,0.698129024999631
+Source Data 4,Data4,Use DAE,5,L7,0.592201538756015
+Source Data 4,Data4,Use DAE,6,L8,0.68251024505541
+Source Data 4,Data4,Use DAE,7,L9,0.676152747329598
+Source Data 4,Data4,Use DAE,8,L10,0.664728964596197
+Source Data 4,Data4,Use DAE,9,L11,0.672756086738603
+Source Data 4,Data4,Use DAE,10,L12,0.657594713539261
+Source Data 4,Data4,Use DAE,11,L13,0.66389857797419
+Source Data 4,Data4,Use DAE,12,L14,0.647230580676713
+Source Data 4,Data4,Use DAE,13,L15,0.758524678215641
+Source Data 4,Data4,Use DAE,14,L16,0.629554173707401
+Source Data 4,Data4,Use DAE,15,L17,0.643376077620945
+Source Data 4,Data4,Use DAE,16,L18,0.65131968710519
+Source Data 4,Data4,Use DAE,17,L19,0.608573907876052
+Source Data 4,Data4,Use DAE,18,L20,0.684795592976508
+Source Data 4,Data4,Use DAE,19,L21,0.62336646221868
+Source Data 4,Data4,Use DAE,20,L22,0.641713980413767
+Source Data 4,Data4,Use DAE,21,L23,0.612266538360736
+Source Data 4,Data4,Use DAE,22,L24,0.627123861893158
+Source Data 4,Data4,Use DAE,23,L25,0.610291289980213
+Source Data 4,Data4,Use DAE,24,L26,0.707506752762786
+Source Data 4,Data4,Use DAE,25,L27,0.612285944382722
+Source Data 4,Data4,Use DAE,26,L28,0.721997009304688
+Source Data 4,Data4,Use DAE,27,L29,0.651446331206914
+Source Data 4,Data4,Use DAE,28,L30,0.65620997061755
+Source Data 4,Data4,Use DAE,29,L31,0.694437250845592
+Source Data 4,Data4,Use DAE,30,L32,0.693583499773756
+Source Data 4,Data4,Use DAE,31,L33,0.729803963779969
+Source Data 4,Data4,Use DAE,32,L34,0.629953764843128
+Source Data 4,Data4,Use DAE,33,L35,0.6534030485099
+Source Data 4,Data4,Use DAE,34,L36,0.721076767010542
+Source Data 4,Data4,Use DAE,35,L37,0.677776103199472
+Source Data 4,Data4,Use DAE,36,L38,0.616421472697385
+Source Data 4,Data4,Use DAE,37,L39,0.623117356562592
+Source Data 4,Data4,Use DAE,38,L40,0.65097116943145
+Source Data 4,Data4,Use DAE,39,L41,0.677363670918453
+Source Data 4,Data4,Use DAE,40,L42,0.674091105086177
+Source Data 4,Data4,Use DAE,41,L43,0.60088209248925
+Source Data 4,Data4,Use DAE,42,L44,0.612014246121278
+Source Data 4,Data4,Use DAE,43,L45,0.640135105939425
+Source Data 4,Data4,Use DAE,44,L46,0.697642586225582
+Source Data 4,Data4,Use DAE,45,L47,0.708019368022364
+Source Data 4,Data4,Use DAE,46,L48,0.617819273106974
+Source Data 4,Data4,Use DAE,47,L49,0.694132361413755
+Source Data 4,Data4,Use DAE,48,L50,0.616069268013013
+Source Data 4,Data4,Use DAE,49,L51,0.723435757035383
+Source Data 4,Data4,Use DAE,50,L52,0.537923656825192
+Source Data 4,Data4,Use DAE,Mean,L53,0.6571911376103183
+Source Data 4,Data4,Use DAE,SD,L54,0.04428492556987616
+Source Data 4,Data4,Use DAE + cell type regularization,1,M3,0.737414826186998
+Source Data 4,Data4,Use DAE + cell type regularization,2,M4,0.662740374524818
+Source Data 4,Data4,Use DAE + cell type regularization,3,M5,0.769223228148068
+Source Data 4,Data4,Use DAE + cell type regularization,4,M6,0.684545360136632
+Source Data 4,Data4,Use DAE + cell type regularization,5,M7,0.750776949061508
+Source Data 4,Data4,Use DAE + cell type regularization,6,M8,0.663902278209664
+Source Data 4,Data4,Use DAE + cell type regularization,7,M9,0.697611862061079
+Source Data 4,Data4,Use DAE + cell type regularization,8,M10,0.687126632083147
+Source Data 4,Data4,Use DAE + cell type regularization,9,M11,0.724692765520685
+Source Data 4,Data4,Use DAE + cell type regularization,10,M12,0.606632864103598
+Source Data 4,Data4,Use DAE + cell type regularization,11,M13,0.735157182749674
+Source Data 4,Data4,Use DAE + cell type regularization,12,M14,0.650103168761903
+Source Data 4,Data4,Use DAE + cell type regularization,13,M15,0.669384970761524
+Source Data 4,Data4,Use DAE + cell type regularization,14,M16,0.766051751360454
+Source Data 4,Data4,Use DAE + cell type regularization,15,M17,0.69289854724839
+Source Data 4,Data4,Use DAE + cell type regularization,16,M18,0.756840220743374
+Source Data 4,Data4,Use DAE + cell type regularization,17,M19,0.698825882030878
+Source Data 4,Data4,Use DAE + cell type regularization,18,M20,0.76919973201619
+Source Data 4,Data4,Use DAE + cell type regularization,19,M21,0.732188816245126
+Source Data 4,Data4,Use DAE + cell type regularization,20,M22,0.657856516407489
+Source Data 4,Data4,Use DAE + cell type regularization,21,M23,0.741131497586791
+Source Data 4,Data4,Use DAE + cell type regularization,22,M24,0.649855975667926
+Source Data 4,Data4,Use DAE + cell type regularization,23,M25,0.749397314653868
+Source Data 4,Data4,Use DAE + cell type regularization,24,M26,0.682215161037169
+Source Data 4,Data4,Use DAE + cell type regularization,25,M27,0.64026802251073
+Source Data 4,Data4,Use DAE + cell type regularization,26,M28,0.668157942215966
+Source Data 4,Data4,Use DAE + cell type regularization,27,M29,0.728683717914873
+Source Data 4,Data4,Use DAE + cell type regularization,28,M30,0.64437985829083
+Source Data 4,Data4,Use DAE + cell type regularization,29,M31,0.735730226222997
+Source Data 4,Data4,Use DAE + cell type regularization,30,M32,0.713006838164404
+Source Data 4,Data4,Use DAE + cell type regularization,31,M33,0.66616416185194
+Source Data 4,Data4,Use DAE + cell type regularization,32,M34,0.661078309463452
+Source Data 4,Data4,Use DAE + cell type regularization,33,M35,0.67271964773985
+Source Data 4,Data4,Use DAE + cell type regularization,34,M36,0.714817521286874
+Source Data 4,Data4,Use DAE + cell type regularization,35,M37,0.700189232279418
+Source Data 4,Data4,Use DAE + cell type regularization,36,M38,0.690962689004841
+Source Data 4,Data4,Use DAE + cell type regularization,37,M39,0.784476485328461
+Source Data 4,Data4,Use DAE + cell type regularization,38,M40,0.63674286980581
+Source Data 4,Data4,Use DAE + cell type regularization,39,M41,0.72496764443619
+Source Data 4,Data4,Use DAE + cell type regularization,40,M42,0.641774611027317
+Source Data 4,Data4,Use DAE + cell type regularization,41,M43,0.704333155051538
+Source Data 4,Data4,Use DAE + cell type regularization,42,M44,0.662659046762345
+Source Data 4,Data4,Use DAE + cell type regularization,43,M45,0.765300630984586
+Source Data 4,Data4,Use DAE + cell type regularization,44,M46,0.72158458172096
+Source Data 4,Data4,Use DAE + cell type regularization,45,M47,0.708365791399558
+Source Data 4,Data4,Use DAE + cell type regularization,46,M48,0.705959108969992
+Source Data 4,Data4,Use DAE + cell type regularization,47,M49,0.692002087010179
+Source Data 4,Data4,Use DAE + cell type regularization,48,M50,0.731548998831296
+Source Data 4,Data4,Use DAE + cell type regularization,49,M51,0.734673910865881
+Source Data 4,Data4,Use DAE + cell type regularization,50,M52,0.65498553760264
+Source Data 4,Data4,Use DAE + cell type regularization,Mean,M53,0.7008261300809977
+Source Data 4,Data4,Use DAE + cell type regularization,SD,M54,0.04180279217354429
+Source Data 4,Data 5,Use AE,1,N3,0.601311820099492
+Source Data 4,Data 5,Use AE,2,N4,0.592261318827923
+Source Data 4,Data 5,Use AE,3,N5,0.513088777318764
+Source Data 4,Data 5,Use AE,4,N6,0.524170774201657
+Source Data 4,Data 5,Use AE,5,N7,0.592264708886826
+Source Data 4,Data 5,Use AE,6,N8,0.603119887616338
+Source Data 4,Data 5,Use AE,7,N9,0.618734079386321
+Source Data 4,Data 5,Use AE,8,N10,0.571073467520443
+Source Data 4,Data 5,Use AE,9,N11,0.571525664680411
+Source Data 4,Data 5,Use AE,10,N12,0.62466945662563
+Source Data 4,Data 5,Use AE,11,N13,0.514864633477721
+Source Data 4,Data 5,Use AE,12,N14,0.611519313733517
+Source Data 4,Data 5,Use AE,13,N15,0.553578235061027
+Source Data 4,Data 5,Use AE,14,N16,0.5945030564291
+Source Data 4,Data 5,Use AE,15,N17,0.601289651561688
+Source Data 4,Data 5,Use AE,16,N18,0.607397156885834
+Source Data 4,Data 5,Use AE,17,N19,0.53619446702373
+Source Data 4,Data 5,Use AE,18,N20,0.532424146217873
+Source Data 4,Data 5,Use AE,19,N21,0.540166634875255
+Source Data 4,Data 5,Use AE,20,N22,0.585416568403681
+Source Data 4,Data 5,Use AE,21,N23,0.556220969769375
+Source Data 4,Data 5,Use AE,22,N24,0.569193521588837
+Source Data 4,Data 5,Use AE,23,N25,0.576716702750848
+Source Data 4,Data 5,Use AE,24,N26,0.494844662941067
+Source Data 4,Data 5,Use AE,25,N27,0.578976603112092
+Source Data 4,Data 5,Use AE,26,N28,0.531754447207156
+Source Data 4,Data 5,Use AE,27,N29,0.58831478885315
+Source Data 4,Data 5,Use AE,28,N30,0.552748699279839
+Source Data 4,Data 5,Use AE,29,N31,0.609218444472548
+Source Data 4,Data 5,Use AE,30,N32,0.55655836762805
+Source Data 4,Data 5,Use AE,31,N33,0.577010015534016
+Source Data 4,Data 5,Use AE,32,N34,0.586243922799341
+Source Data 4,Data 5,Use AE,33,N35,0.563867334597556
+Source Data 4,Data 5,Use AE,34,N36,0.517712064777341
+Source Data 4,Data 5,Use AE,35,N37,0.62663834099501
+Source Data 4,Data 5,Use AE,36,N38,0.536054273395367
+Source Data 4,Data 5,Use AE,37,N39,0.564539200093776
+Source Data 4,Data 5,Use AE,38,N40,0.554267413626207
+Source Data 4,Data 5,Use AE,39,N41,0.569511121040498
+Source Data 4,Data 5,Use AE,40,N42,0.511664323543164
+Source Data 4,Data 5,Use AE,41,N43,0.540699614909859
+Source Data 4,Data 5,Use AE,42,N44,0.526643895814056
+Source Data 4,Data 5,Use AE,43,N45,0.563615174124261
+Source Data 4,Data 5,Use AE,44,N46,0.579473656428056
+Source Data 4,Data 5,Use AE,45,N47,0.572925079259368
+Source Data 4,Data 5,Use AE,46,N48,0.551652893027297
+Source Data 4,Data 5,Use AE,47,N49,0.57919683766139
+Source Data 4,Data 5,Use AE,48,N50,0.558747521293623
+Source Data 4,Data 5,Use AE,49,N51,0.593142978296211
+Source Data 4,Data 5,Use AE,50,N52,0.572853694929194
+Source Data 4,Data 5,Use AE,Mean,N53,0.5670116076516357
+Source Data 4,Data 5,Use AE,SD,N54,0.0315898330225199
+Source Data 4,Data 5,Use DAE,1,O3,0.863953700135837
+Source Data 4,Data 5,Use DAE,2,O4,0.875885294285575
+Source Data 4,Data 5,Use DAE,3,O5,0.863384904685392
+Source Data 4,Data 5,Use DAE,4,O6,0.842720115284364
+Source Data 4,Data 5,Use DAE,5,O7,0.865001607331974
+Source Data 4,Data 5,Use DAE,6,O8,0.857638844969385
+Source Data 4,Data 5,Use DAE,7,O9,0.833661708519109
+Source Data 4,Data 5,Use DAE,8,O10,0.845411870818453
+Source Data 4,Data 5,Use DAE,9,O11,0.853752138231681
+Source Data 4,Data 5,Use DAE,10,O12,0.837508975432827
+Source Data 4,Data 5,Use DAE,11,O13,0.866081179240413
+Source Data 4,Data 5,Use DAE,12,O14,0.857959284515912
+Source Data 4,Data 5,Use DAE,13,O15,0.858362765643814
+Source Data 4,Data 5,Use DAE,14,O16,0.858867892216968
+Source Data 4,Data 5,Use DAE,15,O17,0.845756995206847
+Source Data 4,Data 5,Use DAE,16,O18,0.847553242574542
+Source Data 4,Data 5,Use DAE,17,O19,0.854714313437643
+Source Data 4,Data 5,Use DAE,18,O20,0.852680239982572
+Source Data 4,Data 5,Use DAE,19,O21,0.864621088293634
+Source Data 4,Data 5,Use DAE,20,O22,0.877138229572919
+Source Data 4,Data 5,Use DAE,21,O23,0.868975674260124
+Source Data 4,Data 5,Use DAE,22,O24,0.84690256336921
+Source Data 4,Data 5,Use DAE,23,O25,0.851309686865367
+Source Data 4,Data 5,Use DAE,24,O26,0.838284368522598
+Source Data 4,Data 5,Use DAE,25,O27,0.863599499014825
+Source Data 4,Data 5,Use DAE,26,O28,0.849418798887817
+Source Data 4,Data 5,Use DAE,27,O29,0.867522045772032
+Source Data 4,Data 5,Use DAE,28,O30,0.871877541275501
+Source Data 4,Data 5,Use DAE,29,O31,0.871687477631411
+Source Data 4,Data 5,Use DAE,30,O32,0.85289576220264
+Source Data 4,Data 5,Use DAE,31,O33,0.866428719265764
+Source Data 4,Data 5,Use DAE,32,O34,0.860399272249853
+Source Data 4,Data 5,Use DAE,33,O35,0.859599288110999
+Source Data 4,Data 5,Use DAE,34,O36,0.842368010846969
+Source Data 4,Data 5,Use DAE,35,O37,0.832740760877197
+Source Data 4,Data 5,Use DAE,36,O38,0.872932733802688
+Source Data 4,Data 5,Use DAE,37,O39,0.838581680480433
+Source Data 4,Data 5,Use DAE,38,O40,0.865957326515725
+Source Data 4,Data 5,Use DAE,39,O41,0.852072176907278
+Source Data 4,Data 5,Use DAE,40,O42,0.859956708003697
+Source Data 4,Data 5,Use DAE,41,O43,0.845036400024348
+Source Data 4,Data 5,Use DAE,42,O44,0.857247392135715
+Source Data 4,Data 5,Use DAE,43,O45,0.87506449658897
+Source Data 4,Data 5,Use DAE,44,O46,0.849471858445681
+Source Data 4,Data 5,Use DAE,45,O47,0.84694173480267
+Source Data 4,Data 5,Use DAE,46,O48,0.838473746161402
+Source Data 4,Data 5,Use DAE,47,O49,0.852843241369247
+Source Data 4,Data 5,Use DAE,48,O50,0.856560710448099
+Source Data 4,Data 5,Use DAE,49,O51,0.859498519783095
+Source Data 4,Data 5,Use DAE,50,O52,0.859675866638593
+Source Data 4,Data 5,Use DAE,Mean,O53,0.855939569032796
+Source Data 4,Data 5,Use DAE,SD,O54,0.01134063321769469
+Source Data 4,Data 5,Use DAE + cell type regularization,1,P3,0.941364752632471
+Source Data 4,Data 5,Use DAE + cell type regularization,2,P4,0.942012477911087
+Source Data 4,Data 5,Use DAE + cell type regularization,3,P5,0.941233217398005
+Source Data 4,Data 5,Use DAE + cell type regularization,4,P6,0.929238986835807
+Source Data 4,Data 5,Use DAE + cell type regularization,5,P7,0.950141191690289
+Source Data 4,Data 5,Use DAE + cell type regularization,6,P8,0.937678293108175
+Source Data 4,Data 5,Use DAE + cell type regularization,7,P9,0.945473915676555
+Source Data 4,Data 5,Use DAE + cell type regularization,8,P10,0.940475830583889
+Source Data 4,Data 5,Use DAE + cell type regularization,9,P11,0.934223963586696
+Source Data 4,Data 5,Use DAE + cell type regularization,10,P12,0.936973758370807
+Source Data 4,Data 5,Use DAE + cell type regularization,11,P13,0.934042678321053
+Source Data 4,Data 5,Use DAE + cell type regularization,12,P14,0.943306191337721
+Source Data 4,Data 5,Use DAE + cell type regularization,13,P15,0.934110314160473
+Source Data 4,Data 5,Use DAE + cell type regularization,14,P16,0.943482598532375
+Source Data 4,Data 5,Use DAE + cell type regularization,15,P17,0.933988827036699
+Source Data 4,Data 5,Use DAE + cell type regularization,16,P18,0.94154608862508
+Source Data 4,Data 5,Use DAE + cell type regularization,17,P19,0.93626407025697
+Source Data 4,Data 5,Use DAE + cell type regularization,18,P20,0.935724191621453
+Source Data 4,Data 5,Use DAE + cell type regularization,19,P21,0.930164737862747
+Source Data 4,Data 5,Use DAE + cell type regularization,20,P22,0.938134177459031
+Source Data 4,Data 5,Use DAE + cell type regularization,21,P23,0.942867463674344
+Source Data 4,Data 5,Use DAE + cell type regularization,22,P24,0.927617105405562
+Source Data 4,Data 5,Use DAE + cell type regularization,23,P25,0.928532566924449
+Source Data 4,Data 5,Use DAE + cell type regularization,24,P26,0.935167631880693
+Source Data 4,Data 5,Use DAE + cell type regularization,25,P27,0.930330690074525
+Source Data 4,Data 5,Use DAE + cell type regularization,26,P28,0.934526264139254
+Source Data 4,Data 5,Use DAE + cell type regularization,27,P29,0.93770236328361
+Source Data 4,Data 5,Use DAE + cell type regularization,28,P30,0.935175030777387
+Source Data 4,Data 5,Use DAE + cell type regularization,29,P31,0.936458711041895
+Source Data 4,Data 5,Use DAE + cell type regularization,30,P32,0.928358339659643
+Source Data 4,Data 5,Use DAE + cell type regularization,31,P33,0.938393802437439
+Source Data 4,Data 5,Use DAE + cell type regularization,32,P34,0.938035054797229
+Source Data 4,Data 5,Use DAE + cell type regularization,33,P35,0.927007100138383
+Source Data 4,Data 5,Use DAE + cell type regularization,34,P36,0.934067301342912
+Source Data 4,Data 5,Use DAE + cell type regularization,35,P37,0.934760844384606
+Source Data 4,Data 5,Use DAE + cell type regularization,36,P38,0.932911007387917
+Source Data 4,Data 5,Use DAE + cell type regularization,37,P39,0.934229989779453
+Source Data 4,Data 5,Use DAE + cell type regularization,38,P40,0.934962961797033
+Source Data 4,Data 5,Use DAE + cell type regularization,39,P41,0.945189636723652
+Source Data 4,Data 5,Use DAE + cell type regularization,40,P42,0.944310048291278
+Source Data 4,Data 5,Use DAE + cell type regularization,41,P43,0.943700102837478
+Source Data 4,Data 5,Use DAE + cell type regularization,42,P44,0.938462453181128
+Source Data 4,Data 5,Use DAE + cell type regularization,43,P45,0.937685912427276
+Source Data 4,Data 5,Use DAE + cell type regularization,44,P46,0.933379284833032
+Source Data 4,Data 5,Use DAE + cell type regularization,45,P47,0.929466254328436
+Source Data 4,Data 5,Use DAE + cell type regularization,46,P48,0.948040908416207
+Source Data 4,Data 5,Use DAE + cell type regularization,47,P49,0.941972648724257
+Source Data 4,Data 5,Use DAE + cell type regularization,48,P50,0.948268451886037
+Source Data 4,Data 5,Use DAE + cell type regularization,49,P51,0.927549291407586
+Source Data 4,Data 5,Use DAE + cell type regularization,50,P52,0.93388549587168
+Source Data 4,Data 5,Use DAE + cell type regularization,Mean,P53,0.9370518996172353
+Source Data 4,Data 5,Use DAE + cell type regularization,SD,P54,0.00574139628997025
+Source Data 4,Data 6,Use AE,1,Q3,0.677544276295843
+Source Data 4,Data 6,Use AE,2,Q4,0.708787445963893
+Source Data 4,Data 6,Use AE,3,Q5,0.715690111239859
+Source Data 4,Data 6,Use AE,4,Q6,0.679101799831669
+Source Data 4,Data 6,Use AE,5,Q7,0.767010235502245
+Source Data 4,Data 6,Use AE,6,Q8,0.749140634667803
+Source Data 4,Data 6,Use AE,7,Q9,0.669828019285756
+Source Data 4,Data 6,Use AE,8,Q10,0.794785337930382
+Source Data 4,Data 6,Use AE,9,Q11,0.781681015890422
+Source Data 4,Data 6,Use AE,10,Q12,0.603394767340137
+Source Data 4,Data 6,Use AE,11,Q13,0.697825500590558
+Source Data 4,Data 6,Use AE,12,Q14,0.665978983045955
+Source Data 4,Data 6,Use AE,13,Q15,0.835357157260667
+Source Data 4,Data 6,Use AE,14,Q16,0.754031522848074
+Source Data 4,Data 6,Use AE,15,Q17,0.720792547223508
+Source Data 4,Data 6,Use AE,16,Q18,0.762008435125317
+Source Data 4,Data 6,Use AE,17,Q19,0.725375271674275
+Source Data 4,Data 6,Use AE,18,Q20,0.795568033708204
+Source Data 4,Data 6,Use AE,19,Q21,0.704489124283757
+Source Data 4,Data 6,Use AE,20,Q22,0.729771656767067
+Source Data 4,Data 6,Use AE,21,Q23,0.709115904684133
+Source Data 4,Data 6,Use AE,22,Q24,0.771857702345835
+Source Data 4,Data 6,Use AE,23,Q25,0.770224902183979
+Source Data 4,Data 6,Use AE,24,Q26,0.690848999472927
+Source Data 4,Data 6,Use AE,25,Q27,0.704703832675859
+Source Data 4,Data 6,Use AE,26,Q28,0.737819409606966
+Source Data 4,Data 6,Use AE,27,Q29,0.798826072426761
+Source Data 4,Data 6,Use AE,28,Q30,0.763204050941602
+Source Data 4,Data 6,Use AE,29,Q31,0.579862276528055
+Source Data 4,Data 6,Use AE,30,Q32,0.701841900633302
+Source Data 4,Data 6,Use AE,31,Q33,0.729759486927948
+Source Data 4,Data 6,Use AE,32,Q34,0.820196621311917
+Source Data 4,Data 6,Use AE,33,Q35,0.746118277061339
+Source Data 4,Data 6,Use AE,34,Q36,0.773217588901844
+Source Data 4,Data 6,Use AE,35,Q37,0.794506909707876
+Source Data 4,Data 6,Use AE,36,Q38,0.68414048321968
+Source Data 4,Data 6,Use AE,37,Q39,0.840684007270847
+Source Data 4,Data 6,Use AE,38,Q40,0.633651510108482
+Source Data 4,Data 6,Use AE,39,Q41,0.804678144578353
+Source Data 4,Data 6,Use AE,40,Q42,0.701157039835912
+Source Data 4,Data 6,Use AE,41,Q43,0.720222349046553
+Source Data 4,Data 6,Use AE,42,Q44,0.779062148626321
+Source Data 4,Data 6,Use AE,43,Q45,0.709364108976178
+Source Data 4,Data 6,Use AE,44,Q46,0.750198791220995
+Source Data 4,Data 6,Use AE,45,Q47,0.686689326735388
+Source Data 4,Data 6,Use AE,46,Q48,0.746502790746141
+Source Data 4,Data 6,Use AE,47,Q49,0.765878917602615
+Source Data 4,Data 6,Use AE,48,Q50,0.715902166654789
+Source Data 4,Data 6,Use AE,49,Q51,0.723438327815798
+Source Data 4,Data 6,Use AE,50,Q52,0.658015041172301
+Source Data 4,Data 6,Use AE,Mean,Q53,0.7309970193099216
+Source Data 4,Data 6,Use AE,SD,Q54,0.05458438430509211
+Source Data 4,Data 6,Use DAE,1,R3,0.776462247646555
+Source Data 4,Data 6,Use DAE,2,R4,0.735679188898104
+Source Data 4,Data 6,Use DAE,3,R5,0.792361778034062
+Source Data 4,Data 6,Use DAE,4,R6,0.781623233612121
+Source Data 4,Data 6,Use DAE,5,R7,0.82904181480045
+Source Data 4,Data 6,Use DAE,6,R8,0.714656662916126
+Source Data 4,Data 6,Use DAE,7,R9,0.801114105126749
+Source Data 4,Data 6,Use DAE,8,R10,0.689754924878347
+Source Data 4,Data 6,Use DAE,9,R11,0.793425964882148
+Source Data 4,Data 6,Use DAE,10,R12,0.809510587358525
+Source Data 4,Data 6,Use DAE,11,R13,0.70523084907823
+Source Data 4,Data 6,Use DAE,12,R14,0.810286297707074
+Source Data 4,Data 6,Use DAE,13,R15,0.829250982619359
+Source Data 4,Data 6,Use DAE,14,R16,0.807688150207649
+Source Data 4,Data 6,Use DAE,15,R17,0.811403612024051
+Source Data 4,Data 6,Use DAE,16,R18,0.755966765328498
+Source Data 4,Data 6,Use DAE,17,R19,0.718751350258142
+Source Data 4,Data 6,Use DAE,18,R20,0.734620469967741
+Source Data 4,Data 6,Use DAE,19,R21,0.847284892306962
+Source Data 4,Data 6,Use DAE,20,R22,0.791485116645975
+Source Data 4,Data 6,Use DAE,21,R23,0.819856431629373
+Source Data 4,Data 6,Use DAE,22,R24,0.788948636578565
+Source Data 4,Data 6,Use DAE,23,R25,0.802952849352841
+Source Data 4,Data 6,Use DAE,24,R26,0.790770332005434
+Source Data 4,Data 6,Use DAE,25,R27,0.813190103380531
+Source Data 4,Data 6,Use DAE,26,R28,0.820686808861117
+Source Data 4,Data 6,Use DAE,27,R29,0.759705087508185
+Source Data 4,Data 6,Use DAE,28,R30,0.777678924048484
+Source Data 4,Data 6,Use DAE,29,R31,0.779917963099895
+Source Data 4,Data 6,Use DAE,30,R32,0.622185159185898
+Source Data 4,Data 6,Use DAE,31,R33,0.869126623814795
+Source Data 4,Data 6,Use DAE,32,R34,0.779518204314286
+Source Data 4,Data 6,Use DAE,33,R35,0.810882686018403
+Source Data 4,Data 6,Use DAE,34,R36,0.770391388610466
+Source Data 4,Data 6,Use DAE,35,R37,0.82131520046354
+Source Data 4,Data 6,Use DAE,36,R38,0.712718732472604
+Source Data 4,Data 6,Use DAE,37,R39,0.784944727880015
+Source Data 4,Data 6,Use DAE,38,R40,0.67258047892936
+Source Data 4,Data 6,Use DAE,39,R41,0.747313127042629
+Source Data 4,Data 6,Use DAE,40,R42,0.715053374949619
+Source Data 4,Data 6,Use DAE,41,R43,0.789202046092502
+Source Data 4,Data 6,Use DAE,42,R44,0.844583512887777
+Source Data 4,Data 6,Use DAE,43,R45,0.722586476084528
+Source Data 4,Data 6,Use DAE,44,R46,0.740905594867531
+Source Data 4,Data 6,Use DAE,45,R47,0.81878434708925
+Source Data 4,Data 6,Use DAE,46,R48,0.711731405540324
+Source Data 4,Data 6,Use DAE,47,R49,0.844884400853684
+Source Data 4,Data 6,Use DAE,48,R50,0.810694552681119
+Source Data 4,Data 6,Use DAE,49,R51,0.867647041333133
+Source Data 4,Data 6,Use DAE,50,R52,0.804272182708766
+Source Data 4,Data 6,Use DAE,Mean,R53,0.7790125478916307
+Source Data 4,Data 6,Use DAE,SD,R54,0.051237945025900525
+Source Data 4,Data 6,Use DAE + cell type regularization,1,S3,0.802977696445972
+Source Data 4,Data 6,Use DAE + cell type regularization,2,S4,0.802361707784073
+Source Data 4,Data 6,Use DAE + cell type regularization,3,S5,0.826547083574524
+Source Data 4,Data 6,Use DAE + cell type regularization,4,S6,0.774847023317532
+Source Data 4,Data 6,Use DAE + cell type regularization,5,S7,0.833637958614061
+Source Data 4,Data 6,Use DAE + cell type regularization,6,S8,0.816064305296938
+Source Data 4,Data 6,Use DAE + cell type regularization,7,S9,0.822251645078039
+Source Data 4,Data 6,Use DAE + cell type regularization,8,S10,0.817911162607293
+Source Data 4,Data 6,Use DAE + cell type regularization,9,S11,0.831669443013492
+Source Data 4,Data 6,Use DAE + cell type regularization,10,S12,0.825517352933729
+Source Data 4,Data 6,Use DAE + cell type regularization,11,S13,0.831016890379551
+Source Data 4,Data 6,Use DAE + cell type regularization,12,S14,0.807581180816549
+Source Data 4,Data 6,Use DAE + cell type regularization,13,S15,0.813425714757716
+Source Data 4,Data 6,Use DAE + cell type regularization,14,S16,0.803209182906
+Source Data 4,Data 6,Use DAE + cell type regularization,15,S17,0.802759775226518
+Source Data 4,Data 6,Use DAE + cell type regularization,16,S18,0.829657049297534
+Source Data 4,Data 6,Use DAE + cell type regularization,17,S19,0.794792752676627
+Source Data 4,Data 6,Use DAE + cell type regularization,18,S20,0.786973855726581
+Source Data 4,Data 6,Use DAE + cell type regularization,19,S21,0.792659255563765
+Source Data 4,Data 6,Use DAE + cell type regularization,20,S22,0.791160183721894
+Source Data 4,Data 6,Use DAE + cell type regularization,21,S23,0.802436932458676
+Source Data 4,Data 6,Use DAE + cell type regularization,22,S24,0.78398242773128
+Source Data 4,Data 6,Use DAE + cell type regularization,23,S25,0.800542606266789
+Source Data 4,Data 6,Use DAE + cell type regularization,24,S26,0.815925104366143
+Source Data 4,Data 6,Use DAE + cell type regularization,25,S27,0.80368967740904
+Source Data 4,Data 6,Use DAE + cell type regularization,26,S28,0.80472761276453
+Source Data 4,Data 6,Use DAE + cell type regularization,27,S29,0.839946900705399
+Source Data 4,Data 6,Use DAE + cell type regularization,28,S30,0.810608645963681
+Source Data 4,Data 6,Use DAE + cell type regularization,29,S31,0.807414329905761
+Source Data 4,Data 6,Use DAE + cell type regularization,30,S32,0.790252956151126
+Source Data 4,Data 6,Use DAE + cell type regularization,31,S33,0.798746553300137
+Source Data 4,Data 6,Use DAE + cell type regularization,32,S34,0.799532424268311
+Source Data 4,Data 6,Use DAE + cell type regularization,33,S35,0.798699633333072
+Source Data 4,Data 6,Use DAE + cell type regularization,34,S36,0.870424574310063
+Source Data 4,Data 6,Use DAE + cell type regularization,35,S37,0.806727048287384
+Source Data 4,Data 6,Use DAE + cell type regularization,36,S38,0.794137079891274
+Source Data 4,Data 6,Use DAE + cell type regularization,37,S39,0.782476024117898
+Source Data 4,Data 6,Use DAE + cell type regularization,38,S40,0.820096157303346
+Source Data 4,Data 6,Use DAE + cell type regularization,39,S41,0.819393665155552
+Source Data 4,Data 6,Use DAE + cell type regularization,40,S42,0.792479045504864
+Source Data 4,Data 6,Use DAE + cell type regularization,41,S43,0.790201469123473
+Source Data 4,Data 6,Use DAE + cell type regularization,42,S44,0.831621657249621
+Source Data 4,Data 6,Use DAE + cell type regularization,43,S45,0.791203090326052
+Source Data 4,Data 6,Use DAE + cell type regularization,44,S46,0.799865590773202
+Source Data 4,Data 6,Use DAE + cell type regularization,45,S47,0.822691942164174
+Source Data 4,Data 6,Use DAE + cell type regularization,46,S48,0.836937884470708
+Source Data 4,Data 6,Use DAE + cell type regularization,47,S49,0.803508396801749
+Source Data 4,Data 6,Use DAE + cell type regularization,48,S50,0.828610149953309
+Source Data 4,Data 6,Use DAE + cell type regularization,49,S51,0.843345191853133
+Source Data 4,Data 6,Use DAE + cell type regularization,50,S52,0.849954634432811
+Source Data 4,Data 6,Use DAE + cell type regularization,Mean,S53,0.8109440125216189
+Source Data 4,Data 6,Use DAE + cell type regularization,SD,S54,0.019237332175026774
