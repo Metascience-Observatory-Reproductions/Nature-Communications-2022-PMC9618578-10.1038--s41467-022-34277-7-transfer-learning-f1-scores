@@ -85,7 +85,7 @@ A bioRxiv preprint of the work (10.1101/2021.08.01.454654, posted 2 August 2021)
 
 - The 10,808 normal draws plus one uniform draw before position 10809 are not matched by any published column.
 - Positions 11409 to 11458 (exactly one 50-draw block, between Source Data 2's and Source Data 3's first new column) match no published column.
-- Nothing after position 12658 was found. The other numeric sheets (Source Data 1, 5, 6, 7, 8, 9, 10) are not stream matches: the original screen tested 239 sequences in the workbook and its hits are only the 48 columns above (`screen/original_screen_run_meta.json`), and a separate run on the Source Data 6 columns found no match (`screen/`).
+- Nothing after position 12658 was found. The other numeric sheets (Source Data 1, 5, 6, 7, 8, 9, 10) are not stream matches: the original screen tested 239 sequences in the workbook and its hits are only the 48 columns above (the screen's run record), and a separate run on the Source Data 6 columns found no match (`screen/`).
 - Why each column has its mean and SD, and how a generator seeded with 42 came to supply columns described as runs with "different seeds". Possible explanations (a placeholder or illustration left in the source data, a plotting test, or a different procedure than the one described) cannot be separated with the files available.
 - Whether the published bar plots (Fig. 2b to d) are drawn from these columns was not checked against the figure images.
 
